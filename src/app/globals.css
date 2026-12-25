@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root, [data-theme="dark"]{
+  --bg:#0A1020; --surface:#111C31; --surface2:#17253A; --text:#F2F6FF; --muted:#A7B4CC;
+  --border:#24344F; --blue:#2563EB; --violet:#7C5CFC; --success:#2FBF7F; --warning:#E3A93C; --error:#F06060;
+  --code-bg:#0D1626; --shadow:0 18px 44px rgba(0,0,0,.38);
+}
+[data-theme="light"]{
+  --bg:#F5F7FB; --surface:#FFFFFF; --surface2:#EEF2F9; --text:#172033; --muted:#5B6B84;
+  --border:#E2E8F0; --blue:#2563EB; --violet:#6D4DF2; --success:#12875A; --warning:#B97A14; --error:#C93A3A;
+  --code-bg:#0F1B30; --shadow:0 14px 36px rgba(23,32,51,.10);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-inter),system-ui,-apple-system,sans-serif;overflow-x:hidden;line-height:1.65}
+h1,h2,h3,h4,.font-display{font-family:var(--font-grotesk),system-ui,sans-serif;letter-spacing:-.015em;line-height:1.15}
+.mono,code,pre{font-family:var(--font-mono),ui-monospace,monospace}
+a{color:inherit}
+::selection{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:var(--shadow)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border:1px solid var(--border);border-radius:999px;font-size:.78rem;color:var(--muted);background:var(--surface2)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;background:var(--blue);color:#fff;border:1px solid var(--blue);transition:filter .15s ease,transform .15s ease;cursor:pointer}
+.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--blue);filter:none}
+.input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text)}
+.input::placeholder{color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:700;color:var(--violet)}
+.muted{color:var(--muted)}
+.hero-grid{background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:52px 52px;opacity:.16;mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,black,transparent)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rise{animation:rise .7s ease both}
+.rise-1{animation-delay:.08s}.rise-2{animation-delay:.16s}.rise-3{animation-delay:.24s}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.35}}
+.pulse-dot{animation:pulse-dot 1.8s ease infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.floaty{animation:floaty 6s ease-in-out infinite}
+.mega{opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .18s ease,transform .18s ease,visibility .18s}
+.mega-open{opacity:1;visibility:visible;transform:none}
+.prose-tech p{margin:0 0 1rem}
+.step-num{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+pre.code{background:var(--code-bg);color:#DCE8FF;border:1px solid var(--border);border-radius:12px;padding:16px;overflow-x:auto;font-size:.88rem;line-height:1.6}
+.progress-track{height:8px;border-radius:999px;background:var(--surface2);overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--violet));transition:width .3s ease}
+.reading-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--violet));z-index:80;transition:width .1s linear}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .rise,.floaty,.pulse-dot{animation:none}
+  .card:hover,.btn:hover{transform:none}
+  *{transition:none !important}
+}
+@media print{
+  header,footer,.no-print{display:none !important}
+  body{background:#fff;color:#000}
+}
