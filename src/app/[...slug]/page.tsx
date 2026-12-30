@@ -113,25 +113,32 @@ function resolve(slug: string[]) {
   return null;
 }
 
+const metaDesc = (desc: string, context: string) => {
+  let d = desc.trim();
+  if (d.length < 110) d = `${d.replace(/\.*$/, "")}. ${context} Step-by-step guidance, common mistakes and fixes, explained in plain English.`;
+  if (d.length > 165) { const cut = d.slice(0, 165); const dot = cut.lastIndexOf(". "); d = dot > 90 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(" ")); }
+  return d;
+};
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> {
   const { slug } = await params;
   const r = resolve(slug);
   if (!r) return { title: "Page not found" };
   const base = { alternates: { canonical: r.path }, openGraph: { url: r.path, siteName: site.name, images: [{ url: "/og-image.png", width: 1200, height: 630, alt: site.name }] } };
   switch (r.kind) {
-    case "article": return { ...base, title: r.article.title, description: r.article.excerpt, openGraph: { ...base.openGraph, type: "article", title: r.article.title, description: r.article.excerpt, images: [{ url: r.article.thumbnail || "/og-image.png", width: 1200, height: 630, alt: r.article.thumbnailAlt || r.article.title }] } };
-    case "hub": return { ...base, title: `${r.hub.name} Guides`, description: r.hub.intro.slice(0, 160) };
-    case "category": return { ...base, title: r.category.slug === HUB_OF_CATEGORY[r.category.slug] ? `${r.category.name} Topics and Subcategories` : `${r.category.name} Guides`, description: r.category.description.slice(0, 160) };
-    case "subcategory": return { ...base, title: `${r.sub.name} | ${r.category.name}`, description: r.sub.description };
-    case "howtosub": return { ...base, title: r.sub.name, description: r.sub.intro };
-    case "tool": return { ...base, title: `${r.tool.name} (Free, Private)`, description: r.tool.desc };
+    case "article": return { ...base, title: r.article.title, description: r.article.metaDescription || metaDesc(r.article.excerpt, `Guide: ${r.article.title}.`), openGraph: { ...base.openGraph, type: "article", title: r.article.title, description: r.article.metaDescription || metaDesc(r.article.excerpt, `Guide: ${r.article.title}.`), images: [{ url: r.article.thumbnail || "/og-image.png", width: 1200, height: 630, alt: r.article.thumbnailAlt || r.article.title }] } };
+    case "hub": return { ...base, title: `${r.hub.name} Guides`, description: metaDesc(r.hub.intro, `${r.hub.name} hub.`) };
+    case "category": return { ...base, title: r.category.slug === HUB_OF_CATEGORY[r.category.slug] ? `${r.category.name} Topics and Subcategories` : `${r.category.name} Guides`, description: metaDesc(r.category.description, `${r.category.name} guides.`) };
+    case "subcategory": return { ...base, title: `${r.sub.name} | ${r.category.name}`, description: metaDesc(r.sub.description, `${r.sub.name} in ${r.category.name}.`) };
+    case "howtosub": return { ...base, title: r.sub.name, description: metaDesc(r.sub.intro, `${r.sub.name} guides.`) };
+    case "tool": return { ...base, title: `${r.tool.name} (Free, Private)`, description: metaDesc(r.tool.desc, `Free private ${r.tool.name.toLowerCase()} that runs in your browser.`) };
     case "tools": return { ...base, title: "Free Online Tools", description: "Free browser tools: password strength checker, JSON formatter, Base64, colour converter, unit converter and more. Everything runs locally." };
-    case "term": return { ...base, title: `What Is ${r.term.term}? Definition and Examples`, description: r.term.short };
+    case "term": return { ...base, title: `What Is ${r.term.term}? Definition and Examples`, description: metaDesc(r.term.short, `Plain-English definition of ${r.term.term} with examples and related terms.`) };
     case "glossary": return { ...base, title: "Technology Glossary", description: `Plain-English definitions for ${glossary.length} technology terms, from API and cache to DNS, VPN and two-factor authentication.` };
-    case "path": return { ...base, title: `${r.pathObj.name} Learning Path`, description: r.pathObj.desc };
+    case "path": return { ...base, title: `${r.pathObj.name} Learning Path`, description: metaDesc(r.pathObj.desc, `${r.pathObj.name} learning path with ordered lessons.`) };
     case "paths": return { ...base, title: "Learning Paths", description: "Structured beginner learning paths: computer basics, web development, AI, cybersecurity and digital productivity." };
     case "assistant": return { ...base, title: "Site Assistant", description: "Search our published guides and glossary with the site assistant. Local search mode until an AI provider is connected." };
-    case "static": return { ...base, title: r.page.title, description: r.page.desc };
+    case "static": return { ...base, title: r.page.title, description: metaDesc(r.page.desc, `${r.page.title} on Tech / How-to.`) };
   }
 }
 
@@ -142,7 +149,7 @@ function Faqs({ faqs, id }: { faqs: { q: string; a: string }[]; id?: string }) {
       <h2 id={id} className="font-display font-bold text-2xl">Frequently asked questions</h2>
       <div className="mt-4 space-y-3">
         {faqs.map((f) => (
-          <details key={f.q} className="card p-5">
+          <details key={f.q} className="faq card p-5">
             <summary className="font-semibold cursor-pointer">{f.q}</summary>
             <p className="muted mt-2">{f.a}</p>
           </details>
@@ -247,7 +254,7 @@ function ArticlePage({ a }: { a: Article }) {
           </div>
           <h1 className="font-display font-bold text-4xl md:text-5xl mt-4">{a.title}</h1>
           <p className="muted mt-4 text-sm">By <Link className="underline" href="/authors/">{AUTHOR}</Link> · Published {publishedLabel(a)} · Updated {publishedLabel(a)} · Menus may vary by version; variations are noted in the steps.</p>
-          {a.thumbnail && <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} width={1200} height={630} className="w-full h-auto mt-7" style={{ borderRadius: 14, border: "1px solid var(--border)" }} />}
+          {a.thumbnail && <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} fetchPriority="high" width={1200} height={630} className="w-full h-auto mt-7" style={{ borderRadius: 14, border: "1px solid var(--border)" }} />}
           <p className="text-lg mt-6">{a.intro}</p>
           <div className="card p-5 mt-7" style={{ borderColor: "var(--blue)" }}>
             <p className="eyebrow">Quick answer</p>
@@ -318,11 +325,12 @@ function ArticlePage({ a }: { a: Article }) {
                   {a.troubleshooting.length > 0 && <li><a className="muted hover:underline" href="#troubleshooting">If it still does not work</a></li>}
                   {a.faqs.length > 0 && <li><a className="muted hover:underline" href="#faqs">Frequently asked questions</a></li>}
                   <li><a className="muted hover:underline" href="#sources">Sources and further reading</a></li>
+                  {related.length > 0 && <li><a className="muted hover:underline" href="#related-guides">Related guides</a></li>}
                 </ul>
               </nav>
             </details>
             <div className="card p-5">
-              <h2 className="font-display font-bold">Guide facts</h2>
+              <h3 className="font-display font-bold">Guide facts</h3>
               <dl className="text-sm mt-3 space-y-2">
                 <div className="flex justify-between gap-3"><dt className="muted">Type</dt><dd className="capitalize">{articleType(a)}</dd></div>
                 <div className="flex justify-between gap-3"><dt className="muted">Difficulty</dt><dd>{a.difficulty}</dd></div>
@@ -332,7 +340,7 @@ function ArticlePage({ a }: { a: Article }) {
               </dl>
             </div>
             <div className="card p-5 no-print">
-              <h2 className="font-display font-bold">Make Technology Easier to Understand</h2>
+              <h3 className="font-display font-bold">Make Technology Easier to Understand</h3>
               <p className="muted text-sm mt-2">Our newsletter opens when the email provider is connected.</p>
               <div className="mt-4"><NewsletterForm /></div>
             </div>
@@ -340,7 +348,7 @@ function ArticlePage({ a }: { a: Article }) {
         </aside>
       </div>
       {related.length > 0 && (
-        <section className="mt-16">
+        <section id="related-guides" className="mt-16 scroll-mt-28">
           <SectionHead eyebrow="Related guides" title="Keep going" />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">{related.map((r) => <ArticleCard key={r.slug} a={r} />)}</div>
         </section>

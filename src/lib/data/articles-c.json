@@ -96,7 +96,8 @@
    "how-to-convert-pdf-to-word",
    "how-to-compress-a-pdf",
    "how-to-organise-files-and-folders"
-  ]
+  ],
+  "metaDescription": "Sign a PDF without printing: use the signing tools built into your phone, Mac or Windows PC, place your signature, add the date and save a signed copy."
  },
  {
   "slug": "what-not-to-share-with-ai-chatbots",
@@ -198,7 +199,8 @@
    "how-to-write-better-ai-prompts",
    "how-to-fact-check-ai-answers",
    "how-to-spot-phishing-emails"
-  ]
+  ],
+  "metaDescription": "What not to share with AI chatbots: passwords, codes, ID and bank details, health records and other people's data, plus the settings to check today."
  },
  {
   "slug": "how-to-tame-phone-notifications-and-focus",
@@ -292,7 +294,8 @@
    "keyboard-shortcuts-everyone-should-know",
    "how-to-organise-files-and-folders",
    "how-to-extend-battery-life"
-  ]
+  ],
+  "metaDescription": "Tame phone notifications: sort apps into immediate, batched or off, let only key people through Focus or Do Not Disturb, and batch the rest on your schedule."
  },
  {
   "slug": "how-to-clean-your-phone-screen-and-charging-port",
@@ -387,7 +390,8 @@
    "phone-wont-charge-what-to-check",
    "how-to-extend-battery-life",
    "how-to-pair-wireless-earbuds"
-  ]
+  ],
+  "metaDescription": "Clean your phone screen and charging port safely: a barely damp microfibre cloth, a soft dry brush, and nothing metal, sharp or wet near the openings."
  },
  {
   "slug": "cloud-storage-compared",
@@ -490,7 +494,8 @@
    "what-is-cloud-computing",
    "how-to-back-up-iphone-photos",
    "password-managers-compared"
-  ]
+  ],
+  "metaDescription": "Cloud storage compared on documented features: Google Drive, OneDrive, iCloud and Dropbox, and which fits Windows, Apple or cross-platform households best."
  },
  {
   "slug": "how-to-speed-up-a-slow-mac",
@@ -581,7 +586,8 @@
    "how-to-free-up-storage-on-mac",
    "how-to-speed-up-windows",
    "how-to-use-split-view-mac"
-  ]
+  ],
+  "metaDescription": "Speed up a slow Mac safely: check Activity Monitor, storage and login items, then apply free reversible fixes in order before deleting anything."
  },
  {
   "slug": "how-to-fix-apps-that-keep-crashing",
@@ -680,7 +686,8 @@
    "how-to-clear-cache-android",
    "how-to-free-up-storage-android",
    "how-to-free-up-storage-iphone"
-  ]
+  ],
+  "metaDescription": "Fix apps that keep crashing: force close, restart, update, clear cache on Android or offload on iPhone, testing after each step before reinstalling."
  },
  {
   "slug": "how-to-check-if-your-email-was-in-a-data-breach",
@@ -779,7 +786,8 @@
    "how-to-create-strong-passwords",
    "how-to-set-up-two-factor-authentication",
    "how-to-spot-phishing-emails"
-  ]
+  ],
+  "metaDescription": "Check if your email was in a data breach with Have I Been Pwned, see what was exposed, then change reused passwords and turn on two-factor authentication."
  },
  {
   "slug": "how-to-record-your-screen-on-windows",
@@ -874,7 +882,8 @@
    "how-to-take-a-screenshot-on-windows",
    "how-to-split-screen-windows",
    "keyboard-shortcuts-everyone-should-know"
-  ]
+  ],
+  "metaDescription": "Record your screen on Windows with built-in tools: Snipping Tool on Windows 11, or Xbox Game Bar for one app or game. No installs or accounts needed."
  },
  {
   "slug": "which-apps-drain-your-android-battery",
@@ -964,6 +973,7 @@
    "how-to-extend-battery-life",
    "how-to-clear-cache-android",
    "how-to-free-up-storage-android"
-  ]
+  ],
+  "metaDescription": "Find which apps drain your Android battery: compare screen time with background use in Battery usage, restrict the culprit and recheck tomorrow."
  }
 ]

@@ -65,3 +65,5 @@ pre.code{background:var(--code-bg);color:#DCE8FF;border:1px solid var(--border);
 .toc-dropdown li ul{margin:.25rem 0 .5rem 1rem}
 h2[id],h3[id]{scroll-margin-top:7rem}
 @media (prefers-reduced-motion: reduce){.toc-arrow{transition:none}}
+
+details.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer}details.faq summary::-webkit-details-marker{display:none}details.faq summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--violet);flex:none}details.faq[open] summary::after{content:"\2212"}details.faq summary:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}

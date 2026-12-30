@@ -11,7 +11,7 @@ export type CodeBlock = { lang: string; text: string; output?: string };
 export type Step = { title: string; body: string; code?: CodeBlock };
 export type Article = {
   slug: string; title: string; category: string; subcategory: string; type?: string;
-  excerpt: string; intro: string; need: string[]; time: string; difficulty: string;
+  excerpt: string; metaDescription?: string; intro: string; need: string[]; time: string; difficulty: string;
   steps: Step[]; tips: string[]; troubleshooting: string[]; faqs: { q: string; a: string }[];
   thumbnail?: string; thumbnailAlt?: string; published?: string;
   sources?: { label: string; url: string }[]; related?: string[];
