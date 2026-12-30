@@ -55,3 +55,13 @@ pre.code{background:var(--code-bg);color:#DCE8FF;border:1px solid var(--border);
   header,footer,.no-print{display:none !important}
   body{background:#fff;color:#000}
 }
+
+.toc-dropdown summary{display:flex;align-items:center;justify-content:space-between;gap:.75rem;list-style:none;cursor:pointer}
+.toc-dropdown summary::-webkit-details-marker{display:none}
+.toc-dropdown summary:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+.toc-arrow{display:inline-block;transition:transform .25s ease;color:var(--violet)}
+.toc-dropdown[open] .toc-arrow{transform:rotate(180deg)}
+.toc-dropdown ul{list-style:none;margin:.75rem 0 0;padding:0}
+.toc-dropdown li ul{margin:.25rem 0 .5rem 1rem}
+h2[id],h3[id]{scroll-margin-top:7rem}
+@media (prefers-reduced-motion: reduce){.toc-arrow{transition:none}}

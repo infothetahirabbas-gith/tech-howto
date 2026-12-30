@@ -135,11 +135,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 }
 
-function Faqs({ faqs }: { faqs: { q: string; a: string }[] }) {
+function Faqs({ faqs, id }: { faqs: { q: string; a: string }[]; id?: string }) {
   if (!faqs.length) return null;
   return (
     <section className="mt-12">
-      <h2 className="font-display font-bold text-2xl">Frequently asked questions</h2>
+      <h2 id={id} className="font-display font-bold text-2xl">Frequently asked questions</h2>
       <div className="mt-4 space-y-3">
         {faqs.map((f) => (
           <details key={f.q} className="card p-5">
@@ -254,36 +254,36 @@ function ArticlePage({ a }: { a: Article }) {
             <p className="mt-2">{a.excerpt}</p>
           </div>
           <section className="mt-9" aria-label="What you need">
-            <h2 className="font-display font-bold text-2xl">What you need</h2>
+            <h2 id="what-you-need" className="font-display font-bold text-2xl">What you need</h2>
             <ul className="mt-3 space-y-2">
               {a.need.map((n) => <li key={n} className="flex gap-2"><span style={{ color: "var(--success)" }} aria-hidden="true">✓</span>{n}</li>)}
             </ul>
             <p className="muted text-sm mt-3">Safety: back up important data before system changes. Steps that can delete data are warned in place. Never share passwords or recovery codes with anyone.</p>
           </section>
           <section className="mt-10" aria-label="Steps">
-            <h2 className="font-display font-bold text-2xl mb-5">{isHowTo ? "Step by step" : "In detail"}</h2>
+            <h2 id="step-by-step" className="font-display font-bold text-2xl mb-5">{isHowTo ? "Step by step" : "In detail"}</h2>
             <StepList article={a} />
           </section>
           <section className="mt-10 card p-6">
-            <h2 className="font-display font-bold text-2xl">Expected outcome</h2>
+            <h2 id="expected-outcome" className="font-display font-bold text-2xl">Expected outcome</h2>
             <p className="mt-2">After the final step, verify the result directly: {a.excerpt.charAt(0).toLowerCase() + a.excerpt.slice(1)} If the result differs, the troubleshooting notes below cover the common causes in order.</p>
           </section>
           {a.tips.length > 0 && (
             <section className="mt-10">
-              <h2 className="font-display font-bold text-2xl">Tips and common mistakes</h2>
+              <h2 id="tips-and-common-mistakes" className="font-display font-bold text-2xl">Tips and common mistakes</h2>
               <ul className="mt-3 space-y-2">{a.tips.map((t) => <li key={t} className="flex gap-2"><span aria-hidden="true" style={{ color: "var(--violet)" }}>•</span>{t}</li>)}</ul>
             </section>
           )}
           {a.troubleshooting.length > 0 && (
             <section className="mt-10">
-              <h2 className="font-display font-bold text-2xl">If it still does not work</h2>
+              <h2 id="troubleshooting" className="font-display font-bold text-2xl">If it still does not work</h2>
               <ul className="mt-3 space-y-2">{a.troubleshooting.map((t) => <li key={t} className="flex gap-2"><span aria-hidden="true" style={{ color: "var(--warning)" }}>•</span>{t}</li>)}</ul>
               <p className="muted text-sm mt-4">Still stuck? Run the <Link className="underline" href="/troubleshooting/">troubleshooting wizard</Link> or search your exact error message in <Link className="underline" href="/search/">search</Link>.</p>
             </section>
           )}
-          <Faqs faqs={a.faqs} />
+          <Faqs faqs={a.faqs} id="faqs" />
           <section className="mt-10">
-            <h2 className="font-display font-bold text-2xl">Sources and further reading</h2>
+            <h2 id="sources" className="font-display font-bold text-2xl">Sources and further reading</h2>
             <ul className="mt-3 space-y-2">
               {sourcesFor(a).map((s) => <li key={s.url}><a className="underline" style={{ color: "var(--blue)" }} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} (official documentation)</a></li>)}
               <li><Link className="underline" style={{ color: "var(--blue)" }} href="/editorial-policy/">How we research and verify guides</Link></li>
@@ -300,12 +300,27 @@ function ArticlePage({ a }: { a: Article }) {
         </article>
         <aside className="lg:col-span-1">
           <div className="lg:sticky lg:top-28 space-y-5">
-            <nav className="card p-5 no-print" aria-label="Table of contents">
-              <h2 className="font-display font-bold">In this guide</h2>
-              <ol className="mt-3 space-y-2 text-sm">
-                {a.steps.map((s, i) => <li key={i}><a className="muted hover:underline" href={`#step-${i + 1}`}>{i + 1}. {s.title}</a></li>)}
-              </ol>
-            </nav>
+            <details className="toc-dropdown card p-5 no-print">
+              <summary className="font-display font-bold">
+                Table of Contents <span className="toc-arrow" aria-hidden="true">&#9662;</span>
+              </summary>
+              <nav aria-label="Table of contents">
+                <ul className="space-y-2 text-sm">
+                  <li><a className="muted hover:underline" href="#what-you-need">What you need</a></li>
+                  <li>
+                    <a className="muted hover:underline" href="#step-by-step">{isHowTo ? "Step by step" : "In detail"}</a>
+                    <ul className="space-y-2">
+                      {a.steps.map((s, i) => <li key={i}><a className="muted hover:underline" href={`#step-${i + 1}`}>{i + 1}. {s.title}</a></li>)}
+                    </ul>
+                  </li>
+                  <li><a className="muted hover:underline" href="#expected-outcome">Expected outcome</a></li>
+                  {a.tips.length > 0 && <li><a className="muted hover:underline" href="#tips-and-common-mistakes">Tips and common mistakes</a></li>}
+                  {a.troubleshooting.length > 0 && <li><a className="muted hover:underline" href="#troubleshooting">If it still does not work</a></li>}
+                  {a.faqs.length > 0 && <li><a className="muted hover:underline" href="#faqs">Frequently asked questions</a></li>}
+                  <li><a className="muted hover:underline" href="#sources">Sources and further reading</a></li>
+                </ul>
+              </nav>
+            </details>
             <div className="card p-5">
               <h2 className="font-display font-bold">Guide facts</h2>
               <dl className="text-sm mt-3 space-y-2">
