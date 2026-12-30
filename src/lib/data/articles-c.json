@@ -1,0 +1,969 @@
+[
+ {
+  "slug": "how-to-sign-a-pdf-without-printing",
+  "title": "How to Sign a PDF Without Printing It",
+  "category": "software-apps",
+  "subcategory": "pdf-documents",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "thumbnail": "/thumbnails/how-to-sign-a-pdf-without-printing.png",
+  "thumbnailAlt": "Illustration of a PDF document with a handwritten signature being added on screen, no printer needed",
+  "published": "2026-12-30",
+  "excerpt": "You do not need a printer or scanner to sign a PDF. Use the signing tools already built into your phone, Mac or Windows PC, place your signature on the line, add the date, and save a signed copy in about five minutes.",
+  "intro": "Quick answer: open the PDF in a tool you already have, create your signature once by drawing or typing it, place it on the signature line, add the date if asked, and save or share the signed copy. On a Mac that tool is Preview, on iPhone and iPad it is Markup, on Windows it is Microsoft Edge or Adobe Acrobat Reader, and on Android it is Adobe Acrobat Reader or Google Drive. This guide walks through each one, explains when an electronic signature is enough and when a document still needs ink, and shows how to keep private documents off random upload websites. If your PDF also needs shrinking before you email it back, our guide on how to compress a PDF for email covers that step.",
+  "need": [
+   "The PDF file, saved on your device",
+   "A phone, tablet, Mac or Windows PC",
+   "Your finger, mouse, trackpad or stylus to draw the signature",
+   "About 5 minutes"
+  ],
+  "steps": [
+   {
+    "title": "Decide whether an electronic signature is enough",
+    "body": "For most everyday documents, such as forms, agreements, permission slips and job paperwork, an electronic signature drawn or typed on screen is accepted. Some documents are different: wills, certain property and court papers, and anything that must be notarised usually need ink on paper or a certified digital signature service. If the sender gave instructions, follow them. If you are unsure, ask the sender before signing, because re-signing later is slower than asking once. Expected result: you know whether the on-screen method in this guide is acceptable for your document."
+   },
+   {
+    "title": "On a Mac, sign in Preview",
+    "body": "Open the PDF in Preview. Click the Markup button (the pen tip icon), then click the Sign button and choose Create Signature. Draw your signature on the trackpad with your finger, sign on paper and hold it up to the camera, or type your name. Click Done, then click where the signature belongs to place it. Drag to position it on the line and drag a corner to resize. Add the date with the Text tool if the form asks for one. Expected result: your signature sits on the line and can be moved or resized before you save."
+   },
+   {
+    "title": "On iPhone or iPad, sign with Markup",
+    "body": "Open the PDF from Mail or Files, tap the Markup button (the pen tip icon), tap the plus button, then tap Add Signature. Draw your signature with your finger, tap Done, then drag the signature onto the line and resize it with the corner handles. Tap Done again and choose where to save or send the signed copy. Expected result: a signed PDF saved in Files or attached to your reply, with no printing involved."
+   },
+   {
+    "title": "On Windows, sign in Edge or Acrobat Reader",
+    "body": "Open the PDF in Microsoft Edge, choose Draw from the toolbar, and draw your signature directly on the page with your mouse or pen. Edge drawing is simple but permanent once saved, so position carefully. For a reusable signature, open the PDF in the free Adobe Acrobat Reader, choose Fill and Sign, then Sign yourself, and draw, type or add an image of your signature. Place it, add the date if needed, and save. Adobe documents this flow in its official Fill and Sign help. Expected result: a signed copy saved as a new PDF, with your original untouched."
+   },
+   {
+    "title": "On Android, sign in Acrobat Reader or Drive",
+    "body": "Open the PDF in the free Adobe Acrobat Reader app, tap the pen icon, choose Fill and Sign, create your signature by drawing it, and tap the signature line to place it. If the file lives in Google Drive, open it there and use the pen or annotate option where available. Save a copy rather than overwriting the original, so you always keep a clean unsigned version. Expected result: the signed PDF is saved on your phone or in Drive, ready to send."
+   },
+   {
+    "title": "Save, name and send the signed copy",
+    "body": "Save the result with a clear name such as offer-letter-signed.pdf, then open it once to check the signature is on the right line, the date is correct, and every page is present. Send that file, not a screenshot of it, because a screenshot loses the selectable text and looks unprofessional. Keep your own copy until the other side confirms receipt. Expected result: the recipient gets a complete, readable signed PDF and you hold proof of exactly what you signed."
+   }
+  ],
+  "tips": [
+   "Never upload contracts, ID documents or bank forms to a free signing website you found in an ad. The built-in tools above keep the file on your device.",
+   "Draw slowly and larger than you think. A signature drawn big and shrunk down looks smoother than one drawn tiny.",
+   "Sign in dark blue or black. Light colours can disappear when the recipient prints in greyscale.",
+   "If the form has tick boxes, fill them before signing, so the signed copy shows your final answers.",
+   "A typed signature in a handwriting font is still an electronic signature, but a drawn one looks more personal and is harder to dispute casually."
+  ],
+  "troubleshooting": [
+   "The PDF will not let you add a signature: it may be password protected or locked for editing. Ask the sender for an unlocked copy, or print, sign and scan as a last resort.",
+   "Your signature looks shaky: use a stylus if you have one, rest your hand on the desk, and draw at a larger size, then shrink it into place.",
+   "The saved file is huge: that usually means a scanned page is inside. Compress the signed copy before emailing if it bounces.",
+   "The recipient says the signature is missing: you may have sent the original instead of the signed copy. Check the filename and resend the version you verified."
+  ],
+  "faqs": [
+   {
+    "q": "Is signing a PDF on screen legally valid?",
+    "a": "In many countries, including the US, UK and EU, a simple electronic signature is valid for most everyday documents and cannot be refused only because it is electronic. Exceptions exist for documents such as wills and some property or court papers, which may need ink or a certified service. This guide is general information, not legal advice."
+   },
+   {
+    "q": "Can I sign a PDF for free without an account?",
+    "a": "Yes. Preview on Mac, Markup on iPhone and iPad, Microsoft Edge on Windows and the free Adobe Acrobat Reader all sign PDFs without payment. Avoid sites that demand an account or payment just to download your own signed file."
+   },
+   {
+    "q": "How do I add the date next to my signature?",
+    "a": "Use the text tool in the same app: Markup on Apple devices, Fill and Sign in Acrobat, or the text option in Edge. Type the date in the format the form expects and place it beside the signature."
+   },
+   {
+    "q": "What is the difference between an electronic signature and a digital signature?",
+    "a": "An electronic signature is your signature applied electronically, such as a drawing on the page. A digital signature is a cryptographic certificate that also proves the document was not changed after signing. Most everyday forms only need the first."
+   },
+   {
+    "q": "Can I sign a Word document the same way?",
+    "a": "Save or export the Word document as a PDF first, then sign the PDF with the steps above. Signing the PDF locks the layout so it looks the same for the recipient."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Adobe Acrobat Fill and Sign help",
+    "url": "https://helpx.adobe.com/acrobat/desktop/work-with-pdf-forms/fill-sign-forms/fill-sign.html"
+   },
+   {
+    "label": "Apple Support",
+    "url": "https://support.apple.com"
+   },
+   {
+    "label": "Microsoft Support",
+    "url": "https://support.microsoft.com"
+   }
+  ],
+  "related": [
+   "how-to-convert-pdf-to-word",
+   "how-to-compress-a-pdf",
+   "how-to-organise-files-and-folders"
+  ]
+ },
+ {
+  "slug": "what-not-to-share-with-ai-chatbots",
+  "title": "What Not to Share With AI Chatbots: A Privacy Checklist",
+  "category": "ai-tools",
+  "subcategory": "ai-privacy",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "thumbnail": "/thumbnails/what-not-to-share-with-ai-chatbots.png",
+  "thumbnailAlt": "Illustration of a chat window with a shield blocking passwords, ID cards and bank details from being sent",
+  "published": "2026-12-30",
+  "excerpt": "Treat an AI chatbot like a helpful stranger, not a private diary. Keep passwords, codes, ID numbers, bank details, health records and other people's private data out of the chat, remove names before pasting, and check the training and history settings today.",
+  "intro": "Quick answer: never paste anything into an AI chatbot that unlocks an account, moves money, or identifies a person. That means passwords, one-time codes, card and bank numbers, government ID numbers, medical records with your name on them, and other people's private information. The UK National Cyber Security Centre gives a simple test: do not send a public chatbot anything that would cause problems if it became public. This checklist explains what happens to your prompt, the seven categories to keep out, how to anonymise a question so you still get a useful answer, and the settings to check in ChatGPT, Gemini and Claude. Pair it with our guide on how to fact-check AI answers, because privacy and accuracy are the two habits that make AI tools safe to use daily.",
+  "need": [
+   "Your AI chatbot account, such as ChatGPT, Gemini or Claude",
+   "10 minutes to check settings",
+   "No passwords or codes: this guide never asks for them"
+  ],
+  "steps": [
+   {
+    "title": "Understand what happens when you press send",
+    "body": "Your text, photos and files travel to the provider's servers to be processed. The conversation is usually saved in your account history, may be reviewed by people for safety or quality, and may be used to train future models depending on the provider and your settings. Encryption in transit protects you from someone on your Wi-Fi; it does not make the chat private from the provider itself. Expected result: you treat every prompt as something stored on someone else's computer, because it is."
+   },
+   {
+    "title": "Keep out passwords, codes and keys",
+    "body": "Never type account passwords, PINs, one-time codes, recovery codes, API keys or private keys into a chat, even old ones, and even if the chatbot asks. No legitimate assistant needs them to help you. If you already pasted a password, change it everywhere you used it and turn on two-factor authentication, following our setup guide. Expected result: nothing in your chat history can unlock your accounts if the account is ever compromised."
+   },
+   {
+    "title": "Keep out money and identity details",
+    "body": "Card numbers, CVV codes, bank account numbers, IBANs, salary slips, passport and national ID numbers, and photos of ID documents all belong outside the chat. The same applies to your full identity bundle in one message: full name plus home address plus date of birth plus phone number is exactly what identity thieves combine. Expected result: a leaked chat could not be used to impersonate you or spend your money."
+   },
+   {
+    "title": "Keep out health records and other people's data",
+    "body": "Medical reports, diagnoses and prescriptions with your name attached are among the most sensitive data you own. Ask about one term or value in general words instead of uploading the report. Other people's information needs the same care: client lists, customer emails, colleagues' details, private messages and photos of children were never yours to share. Expected result: you get general explanations without handing over records that cannot be taken back."
+   },
+   {
+    "title": "Anonymise before you paste",
+    "body": "The AI needs the situation, rarely the person. Replace names with placeholders such as [Customer] and [Address], remove account and ID numbers, generalise dates and places, and paste only the part you need help with, not the whole thread or spreadsheet. For work documents, check your employer's policy first, and never paste anything covered by a confidentiality agreement into a personal chatbot. Expected result: the answer is just as useful, and nothing identifiable left your device."
+   },
+   {
+    "title": "Check the privacy settings today",
+    "body": "In ChatGPT, open Settings, then Data Controls, and turn off the option to improve the model for everyone if you do not want chats used for training; use Temporary Chat for sensitive questions. In Gemini, review the Gemini Apps Activity setting that controls whether chats are saved to your account. In Claude, check Settings, then Privacy, for the model improvement option. Menus move, so confirm on each provider's own help pages. Expected result: training and history match your comfort level, while the keep-out list above still applies with every switch off."
+   },
+   {
+    "title": "Act fast if you already shared something",
+    "body": "Delete the chat, then fix the exposure itself: change any password or key you pasted, everywhere it was reused, and enable two-factor authentication. If you pasted card details, watch the account and contact your bank if anything looks wrong. Deleting the chat removes it from your history; it cannot un-send what was processed, which is why the password change matters more. Expected result: the shared secret no longer works anywhere."
+   }
+  ],
+  "tips": [
+   "Use the public test before sending: if this appeared publicly with my name on it, how bad would it be? If the answer is bad, anonymise or do not send.",
+   "Screenshots leak more than text. Check for notifications, names, account numbers and location details before uploading any image.",
+   "A setting changes how your words are used. It does not un-send them, so the keep-out list matters more than any toggle.",
+   "For genuinely private work, an employer-approved tool covered by a business agreement is different from a personal free chatbot. Know which one you are using.",
+   "Teach the same rule to family members. Children especially should know never to share their school, address or photos with a chatbot."
+  ],
+  "troubleshooting": [
+   "The chatbot asked for my password or code: stop. That is either a scam imitation or a misunderstanding, and no real assistant needs your credentials.",
+   "I cannot find the training setting: providers rename menus. Search the provider's help centre for data controls or privacy, and check again after major app updates.",
+   "My employer bans AI tools for work data: follow that rule even if anonymising feels safe. Policy breaches are about the act, not the outcome.",
+   "I pasted a client list last week: delete the chat, tell your manager or the affected people if your policy requires it, and change your workflow so placeholders become habit."
+  ],
+  "faqs": [
+   {
+    "q": "Is it safe to paste my CV or resume into an AI chatbot?",
+    "a": "Remove your phone number, home address and any ID numbers first, or use placeholders. The chatbot can improve wording and structure without your contact details."
+   },
+   {
+    "q": "Does turning off model training make chats fully private?",
+    "a": "No. It stops your chats being used to train future models, but conversations are still processed on the provider's servers and usually stored in your history until you delete them."
+   },
+   {
+    "q": "Can I ask a chatbot about my medical symptoms?",
+    "a": "You can ask general health questions, but avoid uploading named medical records, and treat answers as information only, not diagnosis. For anything serious, see a qualified professional."
+   },
+   {
+    "q": "What should I do instead of pasting a whole email thread?",
+    "a": "Summarise the situation in your own words, replace names with placeholders, and paste only the paragraph you need help rewriting."
+   },
+   {
+    "q": "Are temporary or incognito chats safer?",
+    "a": "They are not saved to your history and are not used for training, which helps. They are still processed by the provider, so the keep-out list still applies."
+   }
+  ],
+  "sources": [
+   {
+    "label": "UK National Cyber Security Centre",
+    "url": "https://www.ncsc.gov.uk"
+   },
+   {
+    "label": "OpenAI Help Center",
+    "url": "https://help.openai.com"
+   },
+   {
+    "label": "Google Gemini Help",
+    "url": "https://support.google.com/gemini"
+   }
+  ],
+  "related": [
+   "how-to-write-better-ai-prompts",
+   "how-to-fact-check-ai-answers",
+   "how-to-spot-phishing-emails"
+  ]
+ },
+ {
+  "slug": "how-to-tame-phone-notifications-and-focus",
+  "title": "How to Tame Phone Notifications and Focus Better",
+  "category": "productivity",
+  "subcategory": "focus",
+  "difficulty": "Easy",
+  "time": "20 minutes",
+  "thumbnail": "/thumbnails/how-to-tame-phone-notifications-and-focus.png",
+  "thumbnailAlt": "Illustration of a phone with notification bells being sorted into immediate, batched and off groups",
+  "published": "2026-12-30",
+  "excerpt": "Do not mute everything and hope. Sort every app into immediate, batched or off, let only a short list of people break through Focus or Do Not Disturb, and batch the rest into a summary you check on your schedule.",
+  "intro": "Quick answer: the setup that works is layered. Turn off alerts that never need an immediate response, batch low-priority notifications into a scheduled summary, protect work and sleep with a Focus or Do Not Disturb schedule, and allow only a short list of people and apps to break through. On iPhone that means Focus plus Scheduled Summary. On Android it means per-app notification controls plus Do Not Disturb exceptions, with Digital Wellbeing Focus mode pausing distracting apps entirely. This guide takes about twenty minutes once, and then your phone interrupts you far less every day. It pairs well with our keyboard shortcuts guide for calmer work on the computer too.",
+  "need": [
+   "Your iPhone or Android phone",
+   "20 minutes, once",
+   "A short list of people who must always reach you"
+  ],
+  "steps": [
+   {
+    "title": "Sort apps into three groups",
+    "body": "Before touching settings, decide the rule for each app. Immediate: calls and messages from close family, security alerts, and anything that loses value when delayed. Batched: email, news and updates that are useful but can wait for a summary. Off: shopping, games, social feeds and promotions that rarely lead to action. A simple rule covers most cases: people yes, feeds no. Expected result: every app has a delivery rule, so the settings steps below are just applying decisions you already made."
+   },
+   {
+    "title": "Turn off the off group, app by app",
+    "body": "On iPhone, open Settings, then Notifications, tap each app in your off group, and turn off Allow Notifications. On Android, open Settings, then Notifications, then App notifications, and switch off the same apps. You can also act on the alert itself: on iPhone, swipe left on a notification, tap Options, and choose Turn Off or mute it for an hour or a day. Expected result: the noisiest apps can no longer interrupt you at all, while the apps themselves still work when you open them."
+   },
+   {
+    "title": "Batch the middle group into a summary",
+    "body": "On iPhone, open Settings, then Notifications, then Scheduled Summary, turn it on, choose one or two delivery times such as morning and evening, and select your batched apps. Android does not batch in quite the same way, so instead set those apps to silent delivery: in App notifications, open the app and choose the silent option where offered, so alerts collect without sound or pop-ups. Expected result: useful information still arrives, but at times you chose instead of the moment it was sent."
+   },
+   {
+    "title": "Set up a Focus or Do Not Disturb schedule",
+    "body": "On iPhone, open Settings, then Focus, choose Do Not Disturb or create a Work focus, add a schedule for your work hours and sleep, and under People and Apps allow only your short list through. On Android, open Settings, then Notifications, then Do Not Disturb, set a schedule, and add exceptions for starred contacts and essential apps. Start it manually any time from Control Center on iPhone or Quick Settings on Android. Expected result: protected time runs itself, and genuine emergencies still get through."
+   },
+   {
+    "title": "Pause the apps themselves on Android",
+    "body": "Notifications are only half the pull; opening the app is the other half. On Android, open Settings, then Digital Wellbeing, then Focus mode, select your most distracting apps, and turn it on or schedule it for work blocks. Selected apps are paused and their notifications blocked while Focus mode runs. On iPhone, a Focus can also hide notification badges and dim the Lock Screen. Expected result: during focus time, the distraction is not one tap away."
+   },
+   {
+    "title": "Hide previews and review after a week",
+    "body": "In notification settings on either platform, set previews to show only when the phone is unlocked. That stops message text inviting instant replies and keeps private conversations off your Lock Screen. After a week, check which apps still interrupt you and move any repeat offenders down a group. Expected result: a system that keeps improving instead of slowly filling back up with noise."
+   }
+  ],
+  "tips": [
+   "Keep the breakthrough list short. If everyone can interrupt you, nobody is really prioritised.",
+   "Time-sensitive notifications can bypass a Focus on iPhone. If a delivery or shopping app abuses that, turn it off for that app.",
+   "Critical alerts from health and security apps break through silent modes by design. Decide about those deliberately rather than discovering them at 3 a.m.",
+   "Put the phone in another room during deep work. Even silenced, a phone on the desk pulls attention.",
+   "Check email and team chat at set times instead of living in them. Batching your checking matters as much as batching alerts."
+  ],
+  "troubleshooting": [
+   "I missed something important: check whether the sender is on your breakthrough list and whether the app is in the immediate group, then adjust that one case rather than abandoning the system.",
+   "Do Not Disturb keeps turning on by itself: a schedule is active. Review schedules in Focus or Do Not Disturb settings and edit the hours.",
+   "An app still buzzes during Focus: look for time-sensitive or critical alert permissions for that app and turn them off if it does not deserve them.",
+   "Android menus do not match: brands rename settings. Use the search bar at the top of Settings and search for notifications, focus or do not disturb."
+  ],
+  "faqs": [
+   {
+    "q": "Will turning off notifications delete messages?",
+    "a": "No. Notifications are only alerts. Messages, emails and updates still arrive inside the apps; you just see them when you choose to look."
+   },
+   {
+    "q": "What is the difference between silent mode and Do Not Disturb?",
+    "a": "Silent mode removes sound but banners and vibrations can still appear. Do Not Disturb, a Focus on iPhone, holds notifications back entirely except for people and apps you allow."
+   },
+   {
+    "q": "Can family still reach me in an emergency?",
+    "a": "Yes, if you add them to the allowed people list in your Focus or Do Not Disturb exceptions. Test it once with a family member so you know it works."
+   },
+   {
+    "q": "How often should a scheduled summary arrive?",
+    "a": "Once or twice a day suits most people, such as mid-morning and early evening. More often than that and batching stops helping."
+   },
+   {
+    "q": "Does this work on a computer too?",
+    "a": "Yes. Windows has Do Not Disturb under Settings, System, Notifications, and macOS Focus modes can sync with your iPhone. Browsers also let you remove site notification permissions you no longer want."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Apple Support",
+    "url": "https://support.apple.com"
+   },
+   {
+    "label": "Android Help",
+    "url": "https://support.google.com/android"
+   }
+  ],
+  "related": [
+   "keyboard-shortcuts-everyone-should-know",
+   "how-to-organise-files-and-folders",
+   "how-to-extend-battery-life"
+  ]
+ },
+ {
+  "slug": "how-to-clean-your-phone-screen-and-charging-port",
+  "title": "How to Clean Your Phone Screen and Charging Port Safely",
+  "category": "gadgets",
+  "subcategory": "cleaning-care",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "thumbnail": "/thumbnails/how-to-clean-your-phone-screen-and-charging-port.png",
+  "thumbnailAlt": "Illustration of a smartphone being wiped with a microfibre cloth beside a soft brush for the charging port",
+  "published": "2026-12-30",
+  "excerpt": "A dry or barely damp microfibre cloth for the screen, a soft dry brush for the charging port, and nothing metal, sharp or wet near the openings. Ten minutes, done safely, with no scratched glass or bent pins.",
+  "intro": "Quick answer: switch the phone off, unplug it, and clean the screen with a soft microfibre cloth, dry or very lightly damp, using gentle strokes. Clean the charging port dry, with a soft brush and the port facing down so lint falls out. Never spray liquid directly on the phone, never use paper towels or household cleaners on the glass, and never poke the port with pins, paperclips or anything metal. If your charger only works at an angle, packed pocket lint is a common cause, and this guide shows how to clear it without bending the delicate contacts inside. For charging problems that cleaning does not fix, see our guide on what to check when a phone will not charge.",
+  "need": [
+   "A clean microfibre cloth, the kind used for glasses",
+   "A soft, dry brush such as a clean toothbrush",
+   "Optional: 70 percent isopropyl alcohol wipes for disinfecting",
+   "Good light, and 10 minutes"
+  ],
+  "steps": [
+   {
+    "title": "Power off, unplug and remove the case",
+    "body": "Turn the phone completely off and unplug any cable or accessory. Remove the case so you clean the actual surfaces and the grime trapped at the edges. Cleaning a live charging port with anything is a bad idea, and a dark screen shows smudges clearly. Expected result: the phone is safe to clean and you can see exactly what needs attention."
+   },
+   {
+    "title": "Wipe the screen dry first",
+    "body": "Start with a dry microfibre cloth and gentle circular strokes from the centre outward. Most fingerprints and dust lift off with no liquid at all. Modern screens have a thin oleophobic coating that helps fingerprints wipe away; harsh chemicals and rough materials strip it, so paper towels, tissues and kitchen sponges are out. Expected result: a clear screen in under a minute, with the coating unharmed."
+   },
+   {
+    "title": "Disinfect carefully, only if needed",
+    "body": "If you want to disinfect, for example during flu season, use a 70 percent isopropyl alcohol wipe or a cloth lightly dampened with it. Squeeze out excess liquid first; the cloth should feel barely moist, never dripping. Wipe the screen, back and sides, and keep away from openings: charging port, speaker grilles, microphone holes and SIM tray. Never spray anything directly onto the phone, because liquid can run into seams even on water-resistant models, and water resistance weakens over time. Expected result: a disinfected phone with no liquid near its openings."
+   },
+   {
+    "title": "Clear the charging port, dry",
+    "body": "Shine a light into the port to see what is inside. Hold the phone with the port facing down and sweep gently with your soft dry brush so loosened lint falls out rather than packing deeper. Short bursts of compressed air from a distance, can held upright, can help. Warning: never use pins, needles, paperclips or SIM tools, and do not blow into the port, because breath adds moisture. Metal can scratch or short the tiny contacts, and force can bend them. If lint is packed hard and the brush cannot shift it, that is a repair-shop job, not a reason to push harder. Expected result: the cable clicks in fully and charging stops cutting out."
+   },
+   {
+    "title": "Brush speakers, buttons and lenses",
+    "body": "Brush speaker and microphone grilles gently with the dry brush, grille facing down; poking the mesh pushes dirt in or tears it. Run the brush along buttons and seams where grit collects. Wipe each camera lens with a clean, dry part of the cloth in small circles. Expected result: clearer sound, working buttons and photos without a hazy smudge in the corner."
+   },
+   {
+    "title": "Clean the case and reassemble",
+    "body": "Wipe the case inside and out; silicone and plastic cases can usually be washed with mild soap and water and dried fully before refitting, while leather cases should only be wiped. Make sure everything is dry, refit the case, switch the phone on and test charging and a photo. Expected result: a phone that looks, sounds and charges like it should, in about ten minutes."
+   }
+  ],
+  "tips": [
+   "Keep a microfibre cloth where you charge your phone. A ten-second dry wipe every day or two beats a deep clean every month.",
+   "Hand sanitiser gel is not a screen cleaner. It leaves a sticky film and can seep into ports.",
+   "Glass cleaner, bleach, ammonia, vinegar and acetone can damage screen coatings and plastics. Keep them away from phones entirely.",
+   "If you use a screen protector, clean it the same gentle way, and replace it when scratches make wiping ineffective.",
+   "Empty pocket lint from the case edges too. That is where tomorrow's charging-port lint comes from."
+  ],
+  "troubleshooting": [
+   "Charging still cuts out after cleaning: try a different cable and charger to isolate the fault, then follow our phone will not charge checklist before assuming the port is broken.",
+   "The screen looks streaky after wiping: buff with a dry section of the cloth. Streaks usually mean the cloth was too wet or dirty.",
+   "Speakers sound muffled: brush the grille again facing down. If it stays muffled after water exposure, let the phone dry fully and avoid charging until it does.",
+   "You can see something stuck in the port that will not move: stop. Forcing it risks bent pins, and a repair shop can remove it under magnification safely."
+  ],
+  "faqs": [
+   {
+    "q": "Can I use a wet wipe on my phone screen?",
+    "a": "Use only wipes made for electronics or 70 percent isopropyl alcohol wipes, squeezed so they are barely damp, and keep them away from openings. Household disinfecting wipes with bleach can damage coatings."
+   },
+   {
+    "q": "Is it safe to use a toothpick in the charging port?",
+    "a": "Manufacturers advise against sharp objects in ports. A soft dry brush and compressed air are the safe tools; if lint is packed beyond brushing, a repair shop is the safer choice than digging."
+   },
+   {
+    "q": "How often should I clean my phone?",
+    "a": "A quick dry wipe every day or two, and a fuller clean like this guide every few weeks or whenever charging starts to feel loose."
+   },
+   {
+    "q": "My phone is water resistant, so can I rinse it?",
+    "a": "No. Water resistance is for accidents, not cleaning, and it weakens over time. Rinsing under a tap risks forcing water and chemicals past seals."
+   },
+   {
+    "q": "What causes a charging cable to feel loose?",
+    "a": "Usually compacted pocket lint at the back of the port stops the plug seating fully. Cleaning the port dry, as in step 4, fixes most cases."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Apple Support",
+    "url": "https://support.apple.com"
+   },
+   {
+    "label": "Android Help",
+    "url": "https://support.google.com/android"
+   }
+  ],
+  "related": [
+   "phone-wont-charge-what-to-check",
+   "how-to-extend-battery-life",
+   "how-to-pair-wireless-earbuds"
+  ]
+ },
+ {
+  "slug": "cloud-storage-compared",
+  "title": "Cloud Storage Compared: Google Drive, OneDrive, iCloud and Dropbox",
+  "category": "comparisons",
+  "subcategory": "cloud-storage",
+  "type": "comparison",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "thumbnail": "/thumbnails/cloud-storage-compared.png",
+  "thumbnailAlt": "Illustration of a cloud with four labelled storage folders being compared side by side",
+  "published": "2026-12-30",
+  "excerpt": "Research-based comparison on documented features, not invented testing or prices. Google Drive gives the most free space and the strongest collaboration, OneDrive fits Windows and Microsoft 365, iCloud fits Apple households, and Dropbox is the neutral cross-platform sync specialist.",
+  "intro": "Quick answer: match the service to the ecosystem you already live in. Google Drive suits Gmail users and anyone who collaborates in documents, with 15 GB free shared across Drive, Gmail and Google Photos. Microsoft OneDrive suits Windows and Microsoft 365 users, with 5 GB free. Apple iCloud suits iPhone, iPad and Mac households, with 5 GB free. Dropbox suits people who want neutral sync that behaves the same on every platform, with 2 GB free. This is a research-based comparison built on documented features from each provider. We have not run hands-on speed tests, and we do not quote prices here because plans and regional pricing change often; check the provider's own page before paying. For the underlying concept, our explainer on what cloud computing really is sets the scene.",
+  "need": [
+   "A list of your devices: Windows, Mac, iPhone, Android",
+   "An idea of what you store: documents, photos, or both",
+   "10 minutes to compare before choosing"
+  ],
+  "steps": [
+   {
+    "title": "Google Drive: most free space, best collaboration",
+    "body": "Every Google account includes 15 GB free, the largest free tier of the four, but it is shared across Drive files, Gmail and Google Photos, so a full inbox eats into it. Drive's strength is collaboration: Docs, Sheets and Slides allow real-time editing with comments and version history, and sharing links are simple to control. It works on Windows, Mac, Android and iPhone. Choose Drive if you live in Gmail, share documents often, or want the most room before paying. Watch out for the shared quota: photos and email quietly consume the same 15 GB."
+   },
+   {
+    "title": "Microsoft OneDrive: the Windows and Office fit",
+    "body": "OneDrive includes 5 GB free and is built into Windows and Microsoft 365 apps, so Word, Excel and PowerPoint files save and sync with the least friction. Features such as Personal Vault add a protected folder for sensitive documents, and version history helps recover overwritten files. It also works on Mac, Android and iPhone. Choose OneDrive if your household runs Windows, you already pay for Microsoft 365, or your work documents are Office files. Watch out: without a Microsoft 365 subscription, the free tier is small for photo libraries."
+   },
+   {
+    "title": "Apple iCloud: effortless inside Apple devices",
+    "body": "iCloud includes 5 GB free and is woven into iPhone, iPad and Mac: device backups, Photos, Messages and files sync with almost no setup. iCloud+ adds features such as Hide My Email and Private Relay, and Advanced Data Protection offers end-to-end encryption for most iCloud data when enabled. Choose iCloud if every device you own is Apple and you want backups and photos handled automatically. Watch out: 5 GB fills quickly once iPhone backups and photos count against it, and Windows and Android support is limited compared with the others."
+   },
+   {
+    "title": "Dropbox: neutral sync across everything",
+    "body": "Dropbox includes 2 GB free, the smallest tier here, and its reputation rests on dependable file sync that behaves consistently across Windows, Mac, Android, iPhone and the web. It is platform neutral, which suits mixed-device households and teams that share folders with people outside one ecosystem. Choose Dropbox if reliable sync and sharing matter more than free space. Watch out: you will likely need a paid plan sooner than with the others, so compare current plan sizes on Dropbox's own site before committing."
+   },
+   {
+    "title": "How to choose in four questions",
+    "body": "First, which ecosystem are your devices: Apple points to iCloud, Windows and Office point to OneDrive, Gmail and Android point to Drive, and a true mix points to Dropbox or Drive. Second, what fills your storage: photo libraries grow fastest, so check whether photos count against the quota. Third, who do you share with: collaborators already on Google or Microsoft make that service easier. Fourth, what happens if you stop paying: know how you would export everything. Answer those four and the right choice is usually obvious."
+   },
+   {
+    "title": "Set up safely whichever you pick",
+    "body": "Turn on two-factor authentication for the account, because cloud storage concentrates your documents and photos in one place. Our two-factor setup guide takes a few minutes. Remember that sync is not the same as backup: deleting a file can sync the deletion everywhere, so keep version history on and consider a second copy of irreplaceable files. Test sharing settings with a harmless file before sharing anything sensitive, and review shared links every few months."
+   }
+  ],
+  "tips": [
+   "Free storage figures above are the documented free tiers at the time of writing. Providers can change them, so confirm on the provider's page.",
+   "Do not choose on price alone. The service your devices and collaborators already use saves more time than a small monthly saving.",
+   "One service used properly beats three half-used accounts with files scattered across all of them.",
+   "Check what counts against the quota. Email, photos and device backups quietly consume space on some services.",
+   "Before paying, upload a realistic folder and test sync and sharing on your slowest device."
+  ],
+  "troubleshooting": [
+   "Your free storage filled overnight: check whether photos, email or a device backup started counting against the quota, then decide what to move or delete.",
+   "Files are not syncing: confirm the app is signed in, not paused, and that the file is not larger than the service allows; then check the provider status page.",
+   "A shared link shows more than you intended: change it to specific people only, or turn link sharing off and resend invitations.",
+   "You want to switch services: download or transfer everything first, verify counts and folders, and only then cancel the old plan."
+  ],
+  "faqs": [
+   {
+    "q": "Which cloud storage has the most free space?",
+    "a": "Google Drive, with 15 GB free per Google account, shared across Drive, Gmail and Google Photos. OneDrive and iCloud include 5 GB free, and Dropbox includes 2 GB free."
+   },
+   {
+    "q": "Which is best for iPhone photos?",
+    "a": "iCloud is the most automatic for iPhone, iPad and Mac households. Google Photos through Drive is a strong alternative if you also use Android or Windows, but it shares the 15 GB quota."
+   },
+   {
+    "q": "Is cloud storage a backup?",
+    "a": "Not by itself. Sync mirrors deletions and corruption as faithfully as it mirrors good files. Version history and a second copy of important files turn storage into a safer system."
+   },
+   {
+    "q": "Why does this comparison not list prices?",
+    "a": "Prices and plan sizes change frequently and vary by region and currency. We compare documented features and free tiers, and tell you to verify current pricing on the provider's own page before buying."
+   },
+   {
+    "q": "Can I use two services at once?",
+    "a": "Yes, and many people do, for example iCloud for iPhone backup and Drive for shared documents. Just keep a clear rule for which files live where, so nothing exists only in a forgotten account."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Google Drive",
+    "url": "https://drive.google.com"
+   },
+   {
+    "label": "Microsoft OneDrive",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage"
+   },
+   {
+    "label": "Apple iCloud",
+    "url": "https://www.icloud.com"
+   },
+   {
+    "label": "Dropbox",
+    "url": "https://www.dropbox.com"
+   }
+  ],
+  "related": [
+   "what-is-cloud-computing",
+   "how-to-back-up-iphone-photos",
+   "password-managers-compared"
+  ]
+ },
+ {
+  "slug": "how-to-speed-up-a-slow-mac",
+  "title": "How to Speed Up a Slow Mac",
+  "category": "macos",
+  "subcategory": "performance",
+  "difficulty": "Easy",
+  "time": "20 minutes",
+  "thumbnail": "/thumbnails/how-to-speed-up-a-slow-mac.png",
+  "thumbnailAlt": "Illustration of a laptop with a speed gauge rising and startup apps being trimmed",
+  "published": "2026-12-30",
+  "excerpt": "Diagnose before you delete. Check Activity Monitor, storage headroom and login items, then apply free, reversible fixes in order: restart, quit hungry apps, trim what opens at login, free up space and update macOS.",
+  "intro": "Quick answer: a slow Mac almost always has a specific cause: one app using too much processor or memory, too many apps opening at login, a nearly full startup disk, or an out-of-date system. Work in order and test after each step: restart properly, check Activity Monitor, trim login items, free up storage, then install updates. Every step here is free and reversible, and none of them involves deleting system files or buying a cleaner app. Menu names match recent macOS versions using System Settings; on macOS Monterey and earlier, look in System Preferences instead. If storage turns out to be the problem, our guide on how to free up storage on a Mac goes deeper.",
+  "need": [
+   "Your Mac, plugged into power",
+   "About 20 minutes",
+   "An administrator account for settings changes",
+   "A backup before major changes, ideally Time Machine"
+  ],
+  "steps": [
+   {
+    "title": "Restart properly first",
+    "body": "Choose Apple menu, then Restart, and confirm. A restart clears memory, stops runaway processes and finishes pending update tasks. If the Mac feels normal afterwards, the cause was temporary and you can stop here. If slowness returns within a day, continue to the diagnosis steps. Expected result: a clean baseline, so later checks measure the real problem rather than accumulated clutter."
+   },
+   {
+    "title": "Find the hungry app in Activity Monitor",
+    "body": "Press Command and Space, type Activity Monitor, and open it. On the CPU tab, click the percent CPU column to sort the busiest processes to the top. Brief spikes are normal, especially Photos or Spotlight indexing after an update; an app holding a high percentage for many minutes while you are not using it is the suspect. On the Memory tab, read the Memory Pressure graph: green means coping, yellow means strain, and red with heavy swap used means demand exceeds memory. Save your work and quit apps you recognise with Command and Q. Expected result: you can name what is consuming the Mac, or rule apps out."
+   },
+   {
+    "title": "Trim what opens at login",
+    "body": "Open Apple menu, System Settings, General, then Login Items and Extensions. Under Open at Login, remove anything that does not need to start automatically; removing an item does not uninstall the app. Review the background activity list in the same pane and switch off non-essential helpers, starting with recently installed tools. A Mac that reaches the desktop but stays unusable for minutes is usually loading too many startup apps. Expected result: the Mac is ready to use sooner after login, with less running in the background all day."
+   },
+   {
+    "title": "Free up storage headroom",
+    "body": "Open System Settings, General, then Storage, and let the breakdown finish. macOS needs free room for updates, caches and swap; a nearly full disk slows everything and can make updates fail. Remove large files you no longer need, empty the Trash, and move archives to external or cloud storage. Avoid deleting files you do not recognise inside system folders. Expected result: comfortable free space, and updates and everyday tasks stop fighting for room."
+   },
+   {
+    "title": "Update macOS and your apps",
+    "body": "Open System Settings, General, then Software Update, plug into power, and install available updates, which include performance and security fixes. Then open the App Store, choose Updates, and update your apps, since an old app on a new system is a common cause of hangs. Expect the Mac to feel busy for a while after a big update while Spotlight re-indexes; judge speed the next day, not the next ten minutes. Expected result: known slowdowns and bugs fixed by the people who made the software."
+   },
+   {
+    "title": "Know when it is hardware, not settings",
+    "body": "If Memory Pressure stays red during normal work, the Mac needs more memory than it has, which only helps if your model allows an upgrade. If storage is healthy, login items are trimmed, software is current and the Mac still stalls on simple tasks, run Disk Utility First Aid and consider a hardware check, especially on older machines where a failing drive is possible. Back up first, before any repair. Expected result: an honest decision between settings, upgrade and repair, instead of random deleting."
+   }
+  ],
+  "tips": [
+   "Do not buy a Mac cleaner app as a first step. The built-in tools above cover the real causes, and aggressive cleaners can delete things macOS needs.",
+   "Browser tabs are memory. Dozens of open tabs can mimic a slow Mac; close what you are not reading.",
+   "Slow only in one app points at that app. Update it, then reinstall it, before changing system settings.",
+   "Keep some free storage permanently, not just during a cleanup. A disk that refills to the brim will slow down again.",
+   "Note what you changed and test after each step, so you learn which fix actually worked."
+  ],
+  "troubleshooting": [
+   "Slow boot but fine afterwards: login items are the usual cause. Remove them all, restart, then add back one at a time until the slowness returns, and leave that one off.",
+   "Fans loud and Mac hot: check Activity Monitor CPU while it happens. A single process pinned high explains both heat and slowness.",
+   "Slow right after an update: give Spotlight and Photos a day to finish indexing, keep the Mac plugged in, then reassess.",
+   "Beachball in every app: check storage headroom and Memory Pressure first; both cause system-wide stalls that look like everything failing at once."
+  ],
+  "faqs": [
+   {
+    "q": "Will removing login items break my apps?",
+    "a": "No. The apps still work when you open them manually; they just stop launching automatically at login. You can add any item back in the same settings pane."
+   },
+   {
+    "q": "How much free storage should a Mac have?",
+    "a": "There is no single official number, but a nearly full startup disk is a documented cause of slowness and failed updates. Keeping a comfortable margin, rather than a few gigabytes, avoids the problem."
+   },
+   {
+    "q": "Do Mac cleaner apps help?",
+    "a": "For most people, no. Restarting, Activity Monitor, login items, storage and updates address the real causes. Be cautious with tools that promise one-click speed or delete system files."
+   },
+   {
+    "q": "Why is my Mac slow after updating macOS?",
+    "a": "Indexing and photo analysis run in the background after major updates. Keep the Mac plugged in, give it a day, and check Activity Monitor before changing anything."
+   },
+   {
+    "q": "When should I consider a new Mac instead?",
+    "a": "When memory pressure stays red in normal work, the model cannot be upgraded, and current software no longer supports it. Settings cannot fix a genuine hardware ceiling."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Apple Support: if your Mac runs slowly",
+    "url": "https://support.apple.com"
+   }
+  ],
+  "related": [
+   "how-to-free-up-storage-on-mac",
+   "how-to-speed-up-windows",
+   "how-to-use-split-view-mac"
+  ]
+ },
+ {
+  "slug": "how-to-fix-apps-that-keep-crashing",
+  "title": "How to Fix Apps That Keep Crashing on Your Phone",
+  "category": "troubleshooting",
+  "subcategory": "apps-crashing",
+  "difficulty": "Easy",
+  "time": "15 minutes",
+  "thumbnail": "/thumbnails/how-to-fix-apps-that-keep-crashing.png",
+  "thumbnailAlt": "Illustration of a phone with an app window closing and a wrench fixing the crash",
+  "published": "2026-12-30",
+  "excerpt": "Work from safe to destructive and test after each step: force close, restart, update the app and system, clear the cache on Android or offload on iPhone, and only then consider clearing data or reinstalling.",
+  "intro": "Quick answer: most app crashes stop after three moves: restart the phone, update the app, and clear its cache on Android or offload and reinstall it on iPhone. The order matters, because the later steps can erase sign-ins and unsynced data. This guide works from safe to destructive, tests after each step, and separates the two very different problems: one app crashing, which usually means that app, and many apps crashing at once, which points at storage, a system update, or shared components underneath. Brand menus differ, so Samsung and Pixel wording is noted where it matters. If storage turns out to be full, our Android and iPhone storage guides show what is safe to remove.",
+  "need": [
+   "Your Android phone or iPhone",
+   "15 minutes",
+   "Your app sign-in details, only if you reach the later steps",
+   "A backup before any step that erases data"
+  ],
+  "steps": [
+   {
+    "title": "Work out whether it is one app or many",
+    "body": "Open two or three unrelated apps. If only one crashes, the problem is almost certainly that app: a bad update, damaged temporary files, or a bug. If many apps crash at once, think phone-wide: nearly full storage, a system update that needs finishing, or on Android a shared component such as Android System WebView. This one check saves you reinstalling apps that were never the problem. Expected result: you know which half of this guide applies to you."
+   },
+   {
+    "title": "Force close the app and reopen it",
+    "body": "On Android, open Settings, Apps, See all apps, tap the app, then Force stop and confirm. On iPhone, swipe up from the bottom, find the app card, and swipe it away. Reopen the app and test the exact action that crashed before. Expected result: a stuck process is cleared, and many one-off crashes end here."
+   },
+   {
+    "title": "Restart the phone properly",
+    "body": "Restart, do not just lock the screen. A reboot frees temporary memory, kills stuck background processes and clears minor system glitches. On many Android phones, hold Power, or Power and Volume up, and tap Restart. On iPhone, use the side and volume buttons, slide to power off, wait half a minute, and switch back on. Expected result: a clean system state, so the next test means something."
+   },
+   {
+    "title": "Update the app, then the system",
+    "body": "Open Google Play or the App Store, check for updates, and install the latest version of the crashing app. A crash that began after a recent change often means the app and system are out of step. Then check for a system update: Settings, System, System update on Android, or Settings, General, Software Update on iPhone. On Android, also update Android System WebView and Chrome, because many apps borrow them to display web content. Expected result: known crash bugs fixed by the developer or the platform."
+   },
+   {
+    "title": "Check storage, then clear the cache",
+    "body": "A full phone leaves apps no room to write temporary files, so they freeze or quit. Check free space in Settings and free some if the phone is nearly full. On Android, open Settings, Apps, the app, Storage and cache, then Clear cache. Clearing cache removes temporary files only; your account and files stay. iPhone has no cache button, so use Settings, General, iPhone Storage, the app, then Offload App, which removes the app while keeping its documents and data, then reinstall it from the same screen. Expected result: damaged temporary files gone, with nothing important lost."
+   },
+   {
+    "title": "Clear data or reinstall, with warnings",
+    "body": "Warning: these steps erase. On Android, Clear storage or Clear data in the same screen resets the app to a fresh install, removing sign-ins, settings, offline files and unsynced chats. Uninstalling and reinstalling does the same. Before either, make sure anything important is synced or backed up and that you know how to sign in again. Reinstall only from Google Play or the App Store, never from a random APK site. For built-in apps you cannot uninstall, use Uninstall updates from the app info menu instead. Expected result: a clean copy of the app, at the cost of setting it up again."
+   },
+   {
+    "title": "If many apps still crash, isolate the cause",
+    "body": "On Android, restart in Safe mode, usually by holding Power, then long-pressing Power off and choosing Safe mode. If crashes stop, a recently installed app is interfering; uninstall recent additions one at a time. Also check that date and time are set automatically, because wrong time breaks secure connections inside apps. A factory reset is the last resort and erases everything, so back up photos, contacts and chats first and make sure you know the account password on the phone. Expected result: the interfering app or system fault identified, without jumping straight to erasing the phone."
+   }
+  ],
+  "tips": [
+   "Test after each step and change one thing at a time. That is how you learn which fix worked, instead of guessing next time.",
+   "Clear cache and clear data sound similar and do very different things. Cache is safe; data is a reset.",
+   "A crash that started right after an app update may need the next update. Check the store page for recent reviews mentioning crashes before erasing anything.",
+   "Beta versions crash more. If you joined an app beta, leaving it and reinstalling the stable version is a legitimate fix.",
+   "Keep a little free storage permanently. Phones at the edge of full develop strange app behaviour."
+  ],
+  "troubleshooting": [
+   "The app crashes only when opening the camera or files: check its permissions in Settings and allow the ones the feature needs.",
+   "One built-in app such as Phone or Messages crashes: uninstall its updates, restart, then update it again from the store.",
+   "Crashes began after a system update: finish any pending system updates, update all apps, restart, and give the phone a day of indexing before deeper steps.",
+   "Nothing works for one app: reinstall it cleanly, and if it still crashes, report it to the developer from the store page with your phone model and system version."
+  ],
+  "faqs": [
+   {
+    "q": "Will clearing cache log me out?",
+    "a": "No. Clearing cache deletes temporary files and keeps your account and data. Clearing storage or data is the step that signs you out and resets the app."
+   },
+   {
+    "q": "Why do many apps crash at the same time on Android?",
+    "a": "Shared components are the usual cause, especially Android System WebView or Google Play services, along with nearly full storage or an unfinished system update. Update those first."
+   },
+   {
+    "q": "Does iPhone have a clear cache button?",
+    "a": "No. The equivalent is Offload App in iPhone Storage settings, which removes the app while keeping its documents and data, then reinstalling it."
+   },
+   {
+    "q": "Should I factory reset my phone for crashing apps?",
+    "a": "Only as a last resort after updates, cache clearing, reinstalling and Safe mode checks. A reset erases all data, so back up first and know your account password."
+   },
+   {
+    "q": "Can a full phone really crash apps?",
+    "a": "Yes. Apps need room for temporary files and updates. A nearly full device is a common, easily missed cause of freezes and crashes."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Android Help",
+    "url": "https://support.google.com/android"
+   },
+   {
+    "label": "Apple Support",
+    "url": "https://support.apple.com"
+   }
+  ],
+  "related": [
+   "how-to-clear-cache-android",
+   "how-to-free-up-storage-android",
+   "how-to-free-up-storage-iphone"
+  ]
+ },
+ {
+  "slug": "how-to-check-if-your-email-was-in-a-data-breach",
+  "title": "How to Check If Your Email Was in a Data Breach",
+  "category": "security-privacy",
+  "subcategory": "backup-privacy",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "thumbnail": "/thumbnails/how-to-check-if-your-email-was-in-a-data-breach.png",
+  "thumbnailAlt": "Illustration of an envelope being checked against a database with a warning shield",
+  "published": "2026-12-30",
+  "excerpt": "Type haveibeenpwned.com yourself, enter your email address, and read what each breach exposed. Then change reused passwords first, turn on two-factor authentication, and set up alerts so the next breach finds you.",
+  "intro": "Quick answer: go to haveibeenpwned.com by typing the address yourself, enter your email address, and press Check. The free service, run by security researcher Troy Hunt, lists every known breach that included your address and what kinds of data were exposed. A clean result means your address was not in the breaches loaded into the service, not that you are invulnerable. A hit is not a reason to panic; it is a to-do list, and the order matters: passwords first, then two-factor authentication, then alerts. This guide shows how to read the result, what each kind of exposed data means, and the exact fixes, using our strong passwords and two-factor guides for the detailed steps.",
+  "need": [
+   "Your email addresses, including old ones you still use",
+   "10 minutes",
+   "A password manager, or readiness to set one up",
+   "Never your password for the check itself: no genuine check asks for it"
+  ],
+  "steps": [
+   {
+    "title": "Go to the real site, typed by you",
+    "body": "Type haveibeenpwned.com into your browser address bar yourself. Do not follow a link from an email or text claiming your account was breached, because breach warnings are a favourite phishing costume. Be equally careful with lookalike checker sites that ask for an email address and a password together; no genuine check needs both in the same form, and you should never enter your password into a checker. Expected result: you are on the real service, not an imitation harvesting addresses."
+   },
+   {
+    "title": "Run the check for every address you use",
+    "body": "Enter your email address and press Check. Repeat for your other addresses: the old one, the work one, the one you only use for shopping. The service FAQ states that searches are not logged and addresses are not collected for the search, and results show breach names and data types, never your actual password or other stolen details. Expected result: a list of breaches per address, or a clean result you understand the limits of."
+   },
+   {
+    "title": "Read what was exposed, not just the headline",
+    "body": "Each breach entry names the service, describes what happened, and lists the compromised data. Email address only is the lowest-risk hit; nobody can sign in as you with just an address, though phishing may increase. Passwords in the list are serious and time-sensitive. Phone numbers, dates of birth and addresses raise impersonation risk. Some sensitive breaches are not shown in public search at all and appear only after you verify ownership of the address, so a clean public result is not always the whole picture. Expected result: you know which hits need action today and which need awareness."
+   },
+   {
+    "title": "Change passwords in the right order",
+    "body": "If a breach exposed a password, change it on that service first if you still have the account, then change it everywhere else you reused it. Reuse is the real danger: attackers automatically try leaked email and password pairs on other sites, a technique called credential stuffing. Make each new password unique, ideally generated and stored by a password manager; our comparison of password managers explains the options. Also run your password manager or browser checkup, such as Google Password Checkup, to find which saved passwords are compromised, reused or weak. Expected result: leaked passwords no longer work anywhere."
+   },
+   {
+    "title": "Turn on two-factor authentication",
+    "body": "Enable two-factor authentication on email first, because email resets everything else, then banking, shopping and social accounts. An authenticator app or passkey is stronger than text codes where offered. Our step-by-step two-factor guide covers the setup. Expected result: even a correct leaked password is not enough to sign in as you."
+   },
+   {
+    "title": "Set up alerts and a second opinion",
+    "body": "Use the Notify me option on Have I Been Pwned for each address you checked, and confirm the verification email it sends, so future breaches find you quickly. For a second opinion, Mozilla Monitor offers a free scan with guided fix steps. Then stay alert for phishing that references real services you use; our phishing spotting guide shows the tells. Expected result: the next breach becomes an email you act on in minutes, not a surprise months later."
+   }
+  ],
+  "tips": [
+   "Expect a hit. Long-used email addresses commonly appear in at least one breach. The fix list matters more than the count.",
+   "Never pay a site to remove you from breach data. The data is already copied; changing passwords and enabling two-factor is the real remedy.",
+   "Check addresses for family members only with their permission, and help them through the fixes rather than just delivering bad news.",
+   "An old account you no longer use still matters if its password was reused. Change the reused passwords, then close the account if you can.",
+   "Keep your password manager checkup on a schedule, for example every few months, alongside this breach check."
+  ],
+  "troubleshooting": [
+   "The result is clean but you still get scam mail: phishing does not need a breach. Addresses are guessed, bought and scraped. Judge each message on its own tells.",
+   "You do not recognise a breached service: it may be an old signup, a service that changed name, or a company whose data was held by a breached provider. Treat the exposed data type as the guide.",
+   "A breach exposed your phone number: watch for scam calls and texts, and never share one-time codes with anyone who contacts you.",
+   "You spot accounts or charges that are not yours: contact the bank or service immediately, change passwords from a clean device, and use your country's identity theft guidance, such as IdentityTheft.gov in the US."
+  ],
+  "faqs": [
+   {
+    "q": "Is Have I Been Pwned safe and free?",
+    "a": "Yes for personal checks. It is a long-running free service by security researcher Troy Hunt. Its FAQ states searches are not logged, and results show breach names and data types, not your stolen details."
+   },
+   {
+    "q": "Does a clean result mean I am safe?",
+    "a": "No. It means your address was not in the breaches loaded into the service. Unknown or unloaded breaches, and sensitive breaches hidden from public search, mean good password habits still matter."
+   },
+   {
+    "q": "What should I do first if my password was exposed?",
+    "a": "Change it on the breached service, then everywhere you reused it, making each new password unique. Then turn on two-factor authentication, starting with email."
+   },
+   {
+    "q": "Should I check my password itself anywhere?",
+    "a": "Only through your password manager or browser checkup, which checks saved passwords safely. Never type a current password into a random website that promises to test it."
+   },
+   {
+    "q": "How often should I recheck?",
+    "a": "Set up Notify me alerts so you do not have to remember, and run a manual check every few months or whenever a service you use announces a breach."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com"
+   },
+   {
+    "label": "Mozilla Monitor",
+    "url": "https://monitor.mozilla.org"
+   },
+   {
+    "label": "FTC IdentityTheft.gov",
+    "url": "https://www.identitytheft.gov"
+   }
+  ],
+  "related": [
+   "how-to-create-strong-passwords",
+   "how-to-set-up-two-factor-authentication",
+   "how-to-spot-phishing-emails"
+  ]
+ },
+ {
+  "slug": "how-to-record-your-screen-on-windows",
+  "title": "How to Record Your Screen on Windows",
+  "category": "windows",
+  "subcategory": "screenshots-screen",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "thumbnail": "/thumbnails/how-to-record-your-screen-on-windows.png",
+  "thumbnailAlt": "Illustration of a Windows desktop with a red record button and a selected capture area",
+  "published": "2026-12-30",
+  "excerpt": "Windows already includes two recorders. On Windows 11, press Windows, Shift and R to record any area with Snipping Tool. For one app or game, or on Windows 10, press Windows, Alt and R for Xbox Game Bar. No installs, no accounts.",
+  "intro": "Quick answer: on Windows 11, press Windows key, Shift and R, drag a box around the area you want, choose microphone and system audio, then Start and Stop. The clip saves as an MP4 in Videos, Screen Recordings. On Windows 10, or to record one app or game window, press Windows key, Alt and R to start and stop Xbox Game Bar recording, which saves to Videos, Captures. Picking the wrong tool is the most common reason a recording fails: Snipping Tool records any area including the desktop, while Game Bar records one active window and cannot capture the desktop or File Explorer. Microsoft documents both routes in its Windows learning centre. If you only need a still image, our Windows screenshot guide is faster.",
+  "need": [
+   "A Windows 11 PC for Snipping Tool recording, or Windows 10 or 11 for Game Bar",
+   "A microphone only if you want narration",
+   "Free disk space for the MP4 file",
+   "10 minutes including a test recording"
+  ],
+  "steps": [
+   {
+    "title": "Choose the right built-in recorder",
+    "body": "Use Snipping Tool on Windows 11 for tutorials, bug reports and anything spanning the desktop or several windows, because it records any rectangle you select. Use Xbox Game Bar for a single game or app window, and on Windows 10 where Snipping Tool is screenshot-only. Neither needs installation or an account. Expected result: the tool matches the job, which prevents most failed recordings before they start."
+   },
+   {
+    "title": "Record an area with Snipping Tool on Windows 11",
+    "body": "Press Windows key, Shift and R. The screen dims and the capture bar appears in recording mode; you can also open Snipping Tool from Start, select Record, then New. Drag a rectangle over the area to record, or drag corner to corner for the whole screen. Turn the microphone on for narration and leave system audio on to capture app sounds, then select Start and wait for the short countdown. Do your demonstration, then select Stop. Expected result: a preview opens, and the MP4 is saved in Videos, Screen Recordings on current versions."
+   },
+   {
+    "title": "Record one app or game with Xbox Game Bar",
+    "body": "Open the app or game and click inside its window so it is active. Press Windows key, Alt and R to start recording, and the same shortcut to stop. Press Windows key, Alt and M to mute or unmute your microphone mid-recording. Press Windows key and G to open the Game Bar overlay and check the Capture widget and settings. Remember Game Bar follows the active window; it will not record the desktop or File Explorer, and switching windows can stop or blank the capture. Expected result: an MP4 clip in Videos, Captures."
+   },
+   {
+    "title": "Check audio before the real take",
+    "body": "Record a ten-second test and play it back. Confirm your voice is present if you wanted narration, app sound is audible, and nothing private is visible or audible: notifications, email previews, account names and chat windows love to appear in recordings. Turn on Do Not Disturb in Windows notification settings for important recordings. Expected result: no silent tutorial, and no accidental personal data in the final clip."
+   },
+   {
+    "title": "Find, rename and share the file",
+    "body": "Snipping Tool recordings live in Videos, Screen Recordings; Game Bar clips live in Videos, Captures. Rename the file to something meaningful before sending, and check its size: long recordings grow quickly, so compress or trim before emailing if it bounces. Watch the whole clip once before sharing, especially the first and last seconds where countdowns and desktop glimpses hide. Expected result: the recipient gets a clean, correctly named MP4 that plays anywhere."
+   },
+   {
+    "title": "Know the limits and the upgrade path",
+    "body": "Built-in recorders are simple by design: no webcam bubble, no scene switching, no separate audio tracks. Game Bar also has a maximum recording length you can adjust under Settings, Gaming, Captures, along with quality and frame rate. If you outgrow these tools, Microsoft Clipchamp covers full-desktop recording and basic editing, and OBS Studio is the free step up for scenes and overlays. Expected result: you use the simplest tool that does the job, and know what to install only when you truly need more."
+   }
+  ],
+  "tips": [
+   "Record a short test every time you change microphone or speakers. Audio settings are the number one silent failure.",
+   "Close or minimise anything private before recording, including browser tabs with account pages and chat apps.",
+   "For tutorials, record a smaller area than the full screen. Text stays readable when the video is watched on a phone.",
+   "Keep recordings short and purposeful. Three focused clips beat one long wandering one for bug reports and teaching.",
+   "Name files with the date and topic. Future you will thank present you when searching the Videos folder."
+  ],
+  "troubleshooting": [
+   "No Record option in Snipping Tool: you are likely on Windows 10, or the app needs updating from the Microsoft Store. Use Game Bar meanwhile.",
+   "Game Bar will not start: open Settings, search for Xbox, and make sure Xbox Game Bar is enabled, then click inside the app window before pressing the shortcut.",
+   "The video is black or blank: protected content, such as some streaming video, cannot be recorded, and Game Bar blanks when you switch away from the captured window.",
+   "No sound in the clip: check the microphone and system audio toggles before starting, and confirm Windows is using the microphone you think it is."
+  ],
+  "faqs": [
+   {
+    "q": "How do I screen record on Windows 11 without installing anything?",
+    "a": "Press Windows key, Shift and R for Snipping Tool, drag to select the area, choose audio, then Start and Stop. The MP4 saves to Videos, Screen Recordings."
+   },
+   {
+    "q": "How do I record my screen on Windows 10?",
+    "a": "Use Xbox Game Bar: open the app, press Windows key, Alt and R to start and stop. Clips save to Videos, Captures. Clipchamp is the built-in option for full-desktop recording on Windows 10."
+   },
+   {
+    "q": "Where do Windows screen recordings save?",
+    "a": "Snipping Tool saves to Videos, Screen Recordings. Xbox Game Bar saves to Videos, Captures. Both are MP4 files."
+   },
+   {
+    "q": "Can I record my voice over the screen?",
+    "a": "Yes. Turn on the microphone toggle in Snipping Tool before starting, or unmute with Windows key, Alt and M in Game Bar. Always test audio first."
+   },
+   {
+    "q": "Why can I not record Netflix or similar video?",
+    "a": "Protected content is blocked from capture by design, so recordings of it come out black. That is a rights protection feature, not a fault with your PC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Microsoft Windows learning centre: record your screen",
+    "url": "https://www.microsoft.com/en-us/windows/learning-center/how-to-record-screen-windows-11"
+   },
+   {
+    "label": "Microsoft Support",
+    "url": "https://support.microsoft.com"
+   }
+  ],
+  "related": [
+   "how-to-take-a-screenshot-on-windows",
+   "how-to-split-screen-windows",
+   "keyboard-shortcuts-everyone-should-know"
+  ]
+ },
+ {
+  "slug": "which-apps-drain-your-android-battery",
+  "title": "Which Apps Drain Your Android Battery? How to Check and Fix It",
+  "category": "android",
+  "subcategory": "battery",
+  "difficulty": "Easy",
+  "time": "15 minutes",
+  "thumbnail": "/thumbnails/which-apps-drain-your-android-battery.png",
+  "thumbnailAlt": "Illustration of an Android phone battery with app icons ranked by battery use",
+  "published": "2026-12-30",
+  "excerpt": "Open Settings, Battery, Battery usage and compare screen time with background time. The culprit is usually an app with high background use and little screen time. Restrict it, fix location permissions, and recheck tomorrow.",
+  "intro": "Quick answer: open Settings, then Battery, then Battery usage, and look for an app that used a lot of battery even though you barely opened it. High background time with little screen time is the signature of a draining app, often a social, shopping, messaging or utility app syncing, tracking location or holding the phone awake. Tap the app and set its background usage to Optimised, change always-on location permission to while-in-use, and recheck after a normal day. Menu names differ by brand, so Pixel and Samsung paths are both given. For wider battery habits beyond one bad app, see our guide on making your phone battery last longer.",
+  "need": [
+   "Your Android phone, used normally for at least a few hours since charging",
+   "15 minutes",
+   "No downloads: the built-in battery screen is the right first tool"
+  ],
+  "steps": [
+   {
+    "title": "Open the battery usage list",
+    "body": "On Pixel, open Settings, Battery or Battery and charging, then Battery usage, and view by apps. On Samsung, open Settings, Battery, or Battery and device care then Battery, and tap View details or the usage graph. Other brands use similar wording; the search bar at the top of Settings finds battery usage quickly. You will see how much battery each app used since the last full charge, with screen time and background time. Expected result: a ranked list based on your real usage, not guesses."
+   },
+   {
+    "title": "Spot the suspicious pattern",
+    "body": "Video, navigation and game apps legitimately sit near the top while you use them, because the screen, GPS and processor are working hard. The suspect is different: high battery percentage, hours of background time, and only minutes on screen. That pattern means the app is syncing, checking location, refreshing feeds or keeping the phone awake when you are not using it. Tap the app to see its foreground and background split before changing anything. Expected result: one or two named suspects, with evidence."
+   },
+   {
+    "title": "Restrict background usage for the culprit",
+    "body": "Tap the app in the battery list, or open Settings, Apps, the app, App battery usage. Set Allow background usage to Optimised, which lets Android decide when the app may run and suits most apps. Turning background usage off entirely is stronger and can delay notifications, so reserve it for apps you rarely open. Unrestricted should be kept for apps you genuinely need running at all times, such as a messaging app for urgent messages or a health tracker. On Samsung, you can also add rarely used apps to Sleeping apps or Deep sleeping apps under Battery, Background usage limits. Expected result: the app stops working when you are not using it, while still opening normally."
+   },
+   {
+    "title": "Fix always-on location permission",
+    "body": "Apps that track location all the time drain battery quickly. Open Settings, Location, App location permissions, and review the Allowed all the time group. Most apps do not need background location; change them to Allow only while using the app. Keep always-on only for apps with a real reason, such as finding a lost phone or a fitness tracker you rely on. Expected result: fewer silent location checks through the day and night."
+   },
+   {
+    "title": "Update, clear cache, or remove the app",
+    "body": "Update the problem app from Google Play, because battery bugs are often fixed in updates. If it still misbehaves, clear its cache in Settings, Apps, the app, Storage and cache, Clear cache; this keeps your account and data. If you barely use the app, uninstalling it is the cleanest fix. Our crashing apps guide covers the deeper steps if the app is also unstable. Expected result: the drain fixed at its source, or the app gone."
+   },
+   {
+    "title": "Recheck after a normal day",
+    "body": "Charge normally, use the phone normally, and check Battery usage again the next day. Compare the same app: background time should fall sharply. Change one or two apps at a time so you know what worked. Also rule out non-app causes: a recent system update can raise drain for a few days while the phone re-indexes, weak mobile signal makes the radio work harder, and an ageing battery simply holds less. Expected result: proof the fix worked, or a clear signal the cause is not an app."
+   }
+  ],
+  "tips": [
+   "Judge apps by background time versus screen time, not percentage alone. A video app you watched for an hour is not a problem.",
+   "Optimised is the right default for almost every app. Unrestricted is an exception you grant deliberately.",
+   "Autoplay video in social apps burns battery and data. Turn it off inside those apps where the setting exists.",
+   "Restricting a messaging app too hard delays its notifications. Test after changing, especially for apps family rely on.",
+   "Check battery usage after installing new apps. A drain that starts with an install usually ends with its removal."
+  ],
+  "troubleshooting": [
+   "Battery drains overnight with no app standing out: check signal strength and recent updates, and try one night in airplane mode to see whether the drain is connection or app related.",
+   "The top entry is a system component: that often reflects screen, network or an update finishing. Recheck after a normal day before changing system settings.",
+   "Notifications stopped after restricting an app: set it back to Optimised, which balances battery with timely alerts.",
+   "Drain started after a system update: update all apps, restart, and give it a few days. Persistent heavy drain after that deserves the app-by-app check in this guide."
+  ],
+  "faqs": [
+   {
+    "q": "How do I see which apps use the most battery on Android?",
+    "a": "Open Settings, Battery, Battery usage, and view by apps. On Samsung, use Battery, then View details. Tap any app to see screen time versus background time."
+   },
+   {
+    "q": "What background time is normal?",
+    "a": "Messaging and email apps run some background activity to deliver notifications. Hours of background time from an app you barely open is the abnormal pattern to act on."
+   },
+   {
+    "q": "Will restricting background usage break an app?",
+    "a": "Optimised mode is safe for most apps. Fully blocking background usage can delay notifications and sync until you open the app, so test apps you depend on."
+   },
+   {
+    "q": "Which app types drain battery most?",
+    "a": "Video and social apps with autoplay, navigation using GPS, games, and any app with always-on location or constant syncing. Your own battery list is the evidence that matters."
+   },
+   {
+    "q": "When is it the battery itself, not an app?",
+    "a": "If no app stands out, drain is even across light use, and the phone is several years old, battery wear is likely. A repair shop can test battery health."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Android Help",
+    "url": "https://support.google.com/android"
+   }
+  ],
+  "related": [
+   "how-to-extend-battery-life",
+   "how-to-clear-cache-android",
+   "how-to-free-up-storage-android"
+  ]
+ }
+]

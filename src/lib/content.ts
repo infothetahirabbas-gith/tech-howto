@@ -1,7 +1,8 @@
 import categoriesJson from "./data/categories.json";
 import articlesA from "./data/articles-a.json";
 import articlesB from "./data/articles-b.json";
-const articlesJson = [...articlesA, ...articlesB];
+import articlesC from "./data/articles-c.json";
+const articlesJson = [...articlesA, ...articlesB, ...articlesC];
 import glossaryJson from "./data/glossary.json";
 
 export type Subcategory = { slug: string; name: string; description: string; tasks: string[] };
@@ -12,6 +13,8 @@ export type Article = {
   slug: string; title: string; category: string; subcategory: string; type?: string;
   excerpt: string; intro: string; need: string[]; time: string; difficulty: string;
   steps: Step[]; tips: string[]; troubleshooting: string[]; faqs: { q: string; a: string }[];
+  thumbnail?: string; thumbnailAlt?: string; published?: string;
+  sources?: { label: string; url: string }[]; related?: string[];
 };
 export type GlossaryTerm = { term: string; slug: string; short: string; detail: string; example: string; related: string[] };
 
@@ -145,8 +148,12 @@ export const readingMinutes = (a: Article) => {
   return Math.max(2, Math.round(words / 200));
 };
 export const PUBLISHED = "2026-12-26";
+export const publishedOf = (a: Article) => a.published || PUBLISHED;
+export const publishedLabel = (a: Article) =>
+  new Date(publishedOf(a) + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 export const AUTHOR = "Tech / How-to Editorial Team";
 export const sourcesFor = (a: Article): { label: string; url: string }[] => {
+  if (a.sources && a.sources.length) return a.sources;
   const map: Record<string, { label: string; url: string }[]> = {
     windows: [{ label: "Microsoft Support", url: "https://support.microsoft.com" }],
     macos: [{ label: "Apple Support", url: "https://support.apple.com" }],
@@ -159,6 +166,8 @@ export const sourcesFor = (a: Article): { label: string; url: string }[] => {
   return map[a.category] || [{ label: "MDN Web Docs", url: "https://developer.mozilla.org" }];
 };
 export const relatedArticles = (a: Article, n = 3) => {
+  const chosen = (a.related || []).map(articleBySlug).filter(Boolean) as Article[];
+  if (chosen.length) return chosen.slice(0, n);
   const same = articles.filter((x) => x.slug !== a.slug && x.category === a.category);
   const hub = articles.filter((x) => x.slug !== a.slug && x.category !== a.category && HUB_OF_CATEGORY[x.category] === HUB_OF_CATEGORY[a.category]);
   return [...same, ...hub].slice(0, n);

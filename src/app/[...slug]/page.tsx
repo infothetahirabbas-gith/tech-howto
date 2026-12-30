@@ -5,7 +5,7 @@ import {
   articles, categories, categoryBySlug, articlesInCategory, articlesInSubcategory,
   hubs, hubBySlug, articlesInHub, howToSubs, tools, glossary, learningPaths,
   articleBySlug, articlePath, articleType, readingMinutes, relatedArticles, nextArticle,
-  sourcesFor, AUTHOR, PUBLISHED, HUB_OF_CATEGORY, type Article,
+  sourcesFor, AUTHOR, PUBLISHED, publishedOf, publishedLabel, HUB_OF_CATEGORY, type Article,
 } from "@/lib/content";
 import { site, abs } from "@/lib/site";
 import { ArticleCard, Breadcrumbs, SectionHead, JsonLd } from "@/components/ui";
@@ -119,7 +119,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!r) return { title: "Page not found" };
   const base = { alternates: { canonical: r.path }, openGraph: { url: r.path, siteName: site.name, images: [{ url: "/og-image.png", width: 1200, height: 630, alt: site.name }] } };
   switch (r.kind) {
-    case "article": return { ...base, title: r.article.title, description: r.article.excerpt, openGraph: { ...base.openGraph, type: "article", title: r.article.title, description: r.article.excerpt } };
+    case "article": return { ...base, title: r.article.title, description: r.article.excerpt, openGraph: { ...base.openGraph, type: "article", title: r.article.title, description: r.article.excerpt, images: [{ url: r.article.thumbnail || "/og-image.png", width: 1200, height: 630, alt: r.article.thumbnailAlt || r.article.title }] } };
     case "hub": return { ...base, title: `${r.hub.name} Guides`, description: r.hub.intro.slice(0, 160) };
     case "category": return { ...base, title: r.category.slug === HUB_OF_CATEGORY[r.category.slug] ? `${r.category.name} Topics and Subcategories` : `${r.category.name} Guides`, description: r.category.description.slice(0, 160) };
     case "subcategory": return { ...base, title: `${r.sub.name} | ${r.category.name}`, description: r.sub.description };
@@ -246,7 +246,8 @@ function ArticlePage({ a }: { a: Article }) {
             <span className="chip">Takes {a.time}</span>
           </div>
           <h1 className="font-display font-bold text-4xl md:text-5xl mt-4">{a.title}</h1>
-          <p className="muted mt-4 text-sm">By <Link className="underline" href="/authors/">{AUTHOR}</Link> · Published 26 Dec 2026 · Updated 26 Dec 2026 · Menus may vary by version; variations are noted in the steps.</p>
+          <p className="muted mt-4 text-sm">By <Link className="underline" href="/authors/">{AUTHOR}</Link> · Published {publishedLabel(a)} · Updated {publishedLabel(a)} · Menus may vary by version; variations are noted in the steps.</p>
+          {a.thumbnail && <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} width={1200} height={630} className="w-full h-auto mt-7" style={{ borderRadius: 14, border: "1px solid var(--border)" }} />}
           <p className="text-lg mt-6">{a.intro}</p>
           <div className="card p-5 mt-7" style={{ borderColor: "var(--blue)" }}>
             <p className="eyebrow">Quick answer</p>
@@ -312,7 +313,7 @@ function ArticlePage({ a }: { a: Article }) {
                 <div className="flex justify-between gap-3"><dt className="muted">Difficulty</dt><dd>{a.difficulty}</dd></div>
                 <div className="flex justify-between gap-3"><dt className="muted">Time needed</dt><dd>{a.time}</dd></div>
                 <div className="flex justify-between gap-3"><dt className="muted">Reading time</dt><dd>{readingMinutes(a)} min</dd></div>
-                <div className="flex justify-between gap-3"><dt className="muted">Updated</dt><dd>26 Dec 2026</dd></div>
+                <div className="flex justify-between gap-3"><dt className="muted">Updated</dt><dd>{publishedLabel(a)}</dd></div>
               </dl>
             </div>
             <div className="card p-5 no-print">
@@ -333,7 +334,7 @@ function ArticlePage({ a }: { a: Article }) {
         "@context": "https://schema.org",
         "@graph": [
           { "@type": isHowTo ? "HowTo" : "TechArticle", name: a.title, headline: a.title, description: a.excerpt,
-            author: { "@type": "Organization", name: AUTHOR }, datePublished: PUBLISHED, dateModified: PUBLISHED,
+            author: { "@type": "Organization", name: AUTHOR }, datePublished: publishedOf(a), dateModified: publishedOf(a), ...(a.thumbnail ? { image: abs(a.thumbnail) } : {}),
             mainEntityOfPage: abs(articlePath(a)),
             ...(isHowTo ? { totalTime: "PT15M", step: a.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s.title, text: s.body, url: `${abs(articlePath(a))}#step-${i + 1}` })) } : {}) },
           { "@type": "BreadcrumbList", itemListElement: [

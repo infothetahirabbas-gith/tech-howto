@@ -10,7 +10,7 @@ function CardRow({ slugs }: { slugs: string[] }) {
 }
 
 export default function Home() {
-  const latest = [...articles].slice(-6).reverse();
+  const latest = [...articles].sort((x, y) => (y.published || "2026-12-26").localeCompare(x.published || "2026-12-26")).slice(0, 6);
   return (
     <>
       {/* 1 Hero + 2 Smart search */}

@@ -21,6 +21,11 @@ export function ArticleCard({ a }: { a: Article }) {
   const cat = categoryBySlug(a.category);
   return (
     <article className="card p-5 flex flex-col h-full">
+      {a.thumbnail && (
+        <Link href={articlePath(a)} className="block -mx-5 -mt-5 mb-4 overflow-hidden" style={{ borderRadius: "14px 14px 0 0" }}>
+          <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} width={1200} height={630} loading="lazy" className="w-full h-auto block" />
+        </Link>
+      )}
       <div className="flex flex-wrap gap-2">
         <span className="chip" style={{ color: "var(--violet)", fontWeight: 600 }}>{cat?.name || a.category}</span>
         <span className="chip">{articleType(a)}</span>
