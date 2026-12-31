@@ -113,10 +113,26 @@ function resolve(slug: string[]) {
   return null;
 }
 
+const T = (title: string): string | { absolute: string } => {
+  if (title.length + 16 <= 65) return title;
+  if (title.length <= 65) return { absolute: title };
+  const cut = title.slice(0, 65);
+  return { absolute: cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:|\-]+$/, "").trim() };
+};
+
+function HeroImg({ seed, article }: { seed: string; article?: Article }) {
+  let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const pool = articles.filter((a) => a.thumbnail);
+  const pick = article?.thumbnail ? article : pool[h % pool.length];
+  if (!pick?.thumbnail) return null;
+  return <img src={pick.thumbnail} alt={pick.thumbnailAlt || pick.title} width={1200} height={630} loading="lazy" className="w-full h-auto mt-7" style={{ borderRadius: 14, border: "1px solid var(--border)" }} />;
+}
+
 const metaDesc = (desc: string, context: string) => {
   let d = desc.trim();
   if (d.length < 110) d = `${d.replace(/\.*$/, "")}. ${context} Step-by-step guidance, common mistakes and fixes, explained in plain English.`;
   if (d.length > 158) { const cut = d.slice(0, 158); const dot = cut.lastIndexOf(". "); d = dot > 90 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(" ")); }
+  if (d.length < 110) d = `${d.replace(/\.*$/, "")}. Clear steps, common mistakes and fixes, explained in plain English for every version.`.slice(0, 158);
   return d;
 };
 
@@ -126,19 +142,19 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!r) return { title: "Page not found" };
   const base = { alternates: { canonical: r.path }, openGraph: { url: r.path, siteName: site.name, images: [{ url: "/og-image.png", width: 1200, height: 630, alt: site.name }] } };
   switch (r.kind) {
-    case "article": return { ...base, title: r.article.title, description: metaDesc(r.article.metaDescription || r.article.excerpt, `Guide: ${r.article.title}.`), openGraph: { ...base.openGraph, type: "article", title: r.article.title, description: metaDesc(r.article.metaDescription || r.article.excerpt, `Guide: ${r.article.title}.`), images: [{ url: r.article.thumbnail || "/og-image.png", width: 1200, height: 630, alt: r.article.thumbnailAlt || r.article.title }] } };
-    case "hub": return { ...base, title: `${r.hub.name} Guides`, description: metaDesc(r.hub.intro, `${r.hub.name} hub.`) };
+    case "article": return { ...base, title: T(r.article.title), description: metaDesc(r.article.metaDescription || r.article.excerpt, `Guide: ${r.article.title}.`), openGraph: { ...base.openGraph, type: "article", title: T(r.article.title), description: metaDesc(r.article.metaDescription || r.article.excerpt, `Guide: ${r.article.title}.`), images: [{ url: r.article.thumbnail || "/og-image.png", width: 1200, height: 630, alt: r.article.thumbnailAlt || r.article.title }] } };
+    case "hub": return { ...base, title: T(`${r.hub.name} Guides`), description: metaDesc(r.hub.intro, `${r.hub.name} hub.`) };
     case "category": return { ...base, title: r.category.slug === HUB_OF_CATEGORY[r.category.slug] ? `${r.category.name} Topics and Subcategories` : `${r.category.name} Guides`, description: metaDesc(r.category.description, `${r.category.name} guides.`) };
-    case "subcategory": return { ...base, title: `${r.sub.name} | ${r.category.name}`, description: metaDesc(r.sub.description, `${r.sub.name} in ${r.category.name}.`) };
+    case "subcategory": return { ...base, title: T(`${r.sub.name} | ${r.category.name}`), description: metaDesc(r.sub.description, `${r.sub.name} in ${r.category.name}.`) };
     case "howtosub": return { ...base, title: r.sub.name, description: metaDesc(r.sub.intro, `${r.sub.name} guides.`) };
-    case "tool": return { ...base, title: `${r.tool.name} (Free, Private)`, description: metaDesc(r.tool.desc, `Free private ${r.tool.name.toLowerCase()} that runs in your browser.`) };
-    case "tools": return { ...base, title: "Free Online Tools", description: "Free browser tools: password strength checker, JSON formatter, Base64, colour converter, unit converter and more. Everything runs locally." };
-    case "term": return { ...base, title: `What Is ${r.term.term}? Definition and Examples`, description: metaDesc(r.term.short, `Plain-English definition of ${r.term.term} with examples and related terms.`) };
-    case "glossary": return { ...base, title: "Technology Glossary", description: `Plain-English definitions for ${glossary.length} technology terms, from API and cache to DNS, VPN and two-factor authentication.` };
-    case "path": return { ...base, title: `${r.pathObj.name} Learning Path`, description: metaDesc(r.pathObj.desc, `${r.pathObj.name} learning path with ordered lessons.`) };
-    case "paths": return { ...base, title: "Learning Paths", description: "Structured beginner learning paths: computer basics, web development, AI, cybersecurity and digital productivity." };
-    case "assistant": return { ...base, title: "Site Assistant", description: "Search our published guides and glossary with the site assistant. Local search mode until an AI provider is connected." };
-    case "static": return { ...base, title: r.page.title, description: metaDesc(r.page.desc, `${r.page.title} on Tech / How-to.`) };
+    case "tool": return { ...base, title: T(`${r.tool.name} (Free, Private)`), description: metaDesc(r.tool.desc, `Free private ${r.tool.name.toLowerCase()} that runs in your browser.`) };
+    case "tools": return { ...base, title: T("Free Online Tools"), description: "Free browser tools: password strength checker, JSON formatter, Base64, colour converter, unit converter and more. Everything runs locally." };
+    case "term": return { ...base, title: T(`What Is ${r.term.term}? Definition and Examples`), description: metaDesc(r.term.short, `Plain-English definition of ${r.term.term} with examples and related terms.`) };
+    case "glossary": return { ...base, title: T("Technology Glossary"), description: `Plain-English definitions for ${glossary.length} technology terms, from API and cache to DNS, VPN and two-factor authentication.` };
+    case "path": return { ...base, title: T(`${r.pathObj.name} Learning Path`), description: metaDesc(r.pathObj.desc, `${r.pathObj.name} learning path with ordered lessons.`) };
+    case "paths": return { ...base, title: T("Learning Paths"), description: "Structured beginner learning paths: computer basics, web development, AI, cybersecurity and digital productivity." };
+    case "assistant": return { ...base, title: T("Site Assistant"), description: "Search our published guides and glossary with the site assistant. Local search mode until an AI provider is connected." };
+    case "static": return { ...base, title: T(r.page.title), description: metaDesc(r.page.desc, `${r.page.title} on Tech / How-to.`) };
   }
 }
 
@@ -170,6 +186,7 @@ function HubPage({ hubSlug }: { hubSlug: string }) {
       <Breadcrumbs items={[[hub.name, `/${hub.slug}/`]]} />
       <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">{hub.name}</h1>
       <p className="muted text-lg mt-4 max-w-3xl">{hub.intro}</p>
+      <HeroImg seed={hub.slug} article={list[0]} />
       <form action="/search/" method="get" className="mt-7 max-w-xl flex gap-2" role="search">
         <label className="sr-only" htmlFor={`hub-search-${hub.slug}`}>Search {hub.name}</label>
         <input id={`hub-search-${hub.slug}`} name="q" className="input flex-1" placeholder={`Search ${hub.name.toLowerCase()} guides`} />
@@ -302,6 +319,33 @@ function ArticlePage({ a }: { a: Article }) {
               <p className="muted text-sm mt-4">Still stuck? Run the <Link className="underline" href="/troubleshooting/">troubleshooting wizard</Link> or search your exact error message in <Link className="underline" href="/search/">search</Link>.</p>
             </section>
           )}
+          {a.troubleshooting.length > 0 && (
+            <section className="mt-10">
+              <h2 id="diagnosis-table" className="font-display font-bold text-2xl">Diagnosis table: check in this order</h2>
+              <p className="muted text-sm mt-2">Work down the table and stop at the first check that changes the result. That tells you which step to repeat, instead of starting again from zero.</p>
+              <div className="mt-4 overflow-x-auto card">
+                <table className="w-full min-w-[480px] border-collapse text-left text-sm">
+                  <caption className="p-4 text-left font-display font-bold text-lg">Common causes for this guide, in check order</caption>
+                  <thead><tr style={{ borderBottom: "1px solid var(--border)" }}><th scope="col" className="p-4">Order</th><th scope="col" className="p-4">Check this</th><th scope="col" className="p-4">Then</th></tr></thead>
+                  <tbody>
+                    {a.troubleshooting.map((t, i) => (
+                      <tr key={t} style={{ borderBottom: "1px solid var(--border)" }}>
+                        <th scope="row" className="p-4">{i + 1}</th>
+                        <td className="p-4">{t}</td>
+                        <td className="p-4">{i === a.troubleshooting.length - 1 ? "If it still fails, note your device and software version, then check the official source below." : "Fixed? Stop here. Not fixed? Move to the next check."}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <h3 className="font-display font-bold text-xl mt-8">Before you repeat the steps</h3>
+              <ul className="mt-3 space-y-2">
+                <li className="flex gap-2"><span aria-hidden="true" style={{ color: "var(--violet)" }}>•</span>Confirm you have everything listed under What you need: {a.need.join("; ").toLowerCase()}.</li>
+                <li className="flex gap-2"><span aria-hidden="true" style={{ color: "var(--violet)" }}>•</span>Menus vary by version and brand. If a label differs, look for the closest matching option before giving up on a step.</li>
+                <li className="flex gap-2"><span aria-hidden="true" style={{ color: "var(--violet)" }}>•</span>Back up important data before any step that deletes, resets or formats. That warning applies in every country and on every version.</li>
+              </ul>
+            </section>
+          )}
           <Faqs faqs={[...a.faqs,
             ...(a.faqs.length < 6 ? [{ q: `How long does this take and how hard is it?`, a: `Plan for ${a.time}. We rate this guide ${a.difficulty.toLowerCase()} difficulty, and the steps above note where menus vary by version so you can adapt as you go.` }] : []),
             ...(a.faqs.length < 5 ? [{ q: `What do I need before I start?`, a: `You need: ${a.need.join("; ")}. Back up important data before system changes, and stop if your screen differs from a step until you find the matching option.` }] : []),
@@ -341,6 +385,7 @@ function ArticlePage({ a }: { a: Article }) {
                   <li><a className="muted hover:underline" href="#expected-outcome">Expected outcome</a></li>
                   {a.tips.length > 0 && <li><a className="muted hover:underline" href="#tips-and-common-mistakes">Tips and common mistakes</a></li>}
                   {a.troubleshooting.length > 0 && <li><a className="muted hover:underline" href="#troubleshooting">If it still does not work</a></li>}
+                  {a.troubleshooting.length > 0 && <li><a className="muted hover:underline" href="#diagnosis-table">Diagnosis table</a></li>}
                   {a.faqs.length > 0 && <li><a className="muted hover:underline" href="#faqs">Frequently asked questions</a></li>}
                   <li><a className="muted hover:underline" href="#sources">Sources and further reading</a></li>
                   {related.length > 0 && <li><a className="muted hover:underline" href="#related-guides">Related guides</a></li>}
@@ -403,6 +448,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[["How-to Guides", "/how-to/"], [r.sub.name, r.path]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">{r.sub.name}</h1>
           <p className="muted text-lg mt-4 max-w-3xl">{r.sub.intro}</p>
+          <HeroImg seed={r.sub.slug} article={list[0]} />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">{list.map((a) => <ArticleCard key={a.slug} a={a} />)}</div>
         </div>
       );
@@ -415,6 +461,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[[hubBySlug(hub)?.name || hub, `/${hub}/`], [r.category.name, r.path]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">{r.category.name} Guides</h1>
           <p className="muted text-lg mt-4 max-w-3xl">{r.category.description}</p>
+          <HeroImg seed={r.category.slug} article={list[0]} />
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
             {r.category.subcategories.map((s) => (
               <Link key={s.slug} href={`/${hub}/${r.category.slug}/${s.slug}/`} className="card p-5 block">
@@ -439,6 +486,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[[hubBySlug(hub)?.name || hub, `/${hub}/`], [r.category.name, `/${hub}/${r.category.slug}/`], [r.sub.name, r.path]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">{r.sub.name}</h1>
           <p className="muted text-lg mt-4 max-w-3xl">{r.sub.description} Part of our {r.category.name} coverage: {r.category.tagline.toLowerCase()}.</p>
+          <HeroImg seed={r.sub.slug} article={list[0] || fallback[0]} />
           <div className="card p-6 mt-8 max-w-3xl">
             <h2 className="font-display font-bold text-xl">What you will learn here</h2>
             <ul className="mt-3 space-y-2">{r.sub.tasks.map((t) => <li key={t} className="flex gap-2"><span style={{ color: "var(--success)" }} aria-hidden="true">✓</span>{t}</li>)}</ul>
@@ -464,6 +512,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[["Free Tools", "/tools/"]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">Free Online Tools</h1>
           <p className="muted text-lg mt-4 max-w-3xl">Every tool runs entirely in your browser. Nothing you type is uploaded, stored or tracked. No account, no limits.</p>
+          <HeroImg seed="tools" />
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">
             {tools.map((t) => <Link key={t.slug} href={`/tools/${t.slug}/`} className="card p-5 block">
               <h2 className="font-display font-bold text-lg">{t.name}</h2><p className="muted text-sm mt-1">{t.desc}</p></Link>)}
@@ -477,6 +526,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[["Free Tools", "/tools/"], [r.tool.name, r.path]]} />
           <h1 className="font-display font-bold text-4xl md:text-5xl mt-4">{r.tool.name}</h1>
           <p className="muted text-lg mt-3 max-w-3xl">{r.tool.desc}</p>
+          <HeroImg seed={r.tool.slug} />
           <div className="mt-8 max-w-3xl"><ToolWidget slug={r.tool.slug} /></div>
           <section className="mt-12">
             <SectionHead eyebrow="More tools" title="Other free tools" />
@@ -492,6 +542,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[["Glossary", "/glossary/"]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">Technology Glossary</h1>
           <p className="muted text-lg mt-4 max-w-3xl">Plain-English definitions with examples and related terms. {glossary.length} terms and growing.</p>
+          <HeroImg seed="glossary" />
           <div className="mt-8"><GlossarySearch /></div>
         </div>
       );
@@ -502,6 +553,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
         <div className="wrap py-12 max-w-4xl">
           <Breadcrumbs items={[["Glossary", "/glossary/"], [r.term.term, r.path]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">What Is {r.term.term}?</h1>
+          <HeroImg seed={r.term.slug} article={relGuides[0]} />
           <div className="card p-6 mt-7" style={{ borderColor: "var(--blue)" }}>
             <p className="eyebrow">Simple definition</p>
             <p className="text-lg mt-2">{r.term.short}</p>
@@ -528,6 +580,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[["Learning Paths", "/learning-paths/"]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">Learning Paths</h1>
           <p className="muted text-lg mt-4 max-w-3xl">Structured sequences of real guides with clear objectives. Progress is tracked locally on your device until accounts are connected.</p>
+          <HeroImg seed="learning-paths" />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">
             {learningPaths.map((p) => <Link key={p.slug} href={`/learning-paths/${p.slug}/`} className="card p-5 block">
               <span className="chip">{p.level}</span>
@@ -545,6 +598,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <span className="chip mt-4">{r.pathObj.level}</span>
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-3">{r.pathObj.name}</h1>
           <p className="muted text-lg mt-4">{r.pathObj.desc}</p>
+          <HeroImg seed={r.pathObj.slug} article={lessons[0]} />
           <div className="card p-6 mt-8">
             <h2 className="font-display font-bold text-xl">What you will be able to do</h2>
             <ul className="mt-3 space-y-2">{r.pathObj.objectives.map((o) => <li key={o} className="flex gap-2"><span style={{ color: "var(--success)" }} aria-hidden="true">✓</span>{o}</li>)}</ul>
@@ -571,6 +625,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[["Site Assistant", "/assistant/"]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">Site Assistant</h1>
           <p className="muted text-lg mt-4">Ask in plain words. Answers come from our published guides with links, or an honest uncertain when we have not covered it.</p>
+          <HeroImg seed="assistant" />
           <div className="mt-8"><AssistantClient /></div>
         </div>
       );
@@ -580,6 +635,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug: str
           <Breadcrumbs items={[[r.page.title, r.path]]} />
           <h1 className="font-display font-bold text-4xl md:text-6xl mt-4">{r.page.title}</h1>
           <p className="muted mt-3">Last updated 26 Dec 2026.</p>
+          <HeroImg seed={r.page.title} />
           {r.page.body.map(([h, p]) => (
             <section key={h} className="mt-9">
               <h2 className="font-display font-bold text-2xl">{h}</h2>
