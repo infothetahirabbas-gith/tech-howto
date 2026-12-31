@@ -1,1 +1,1279 @@
-[{"category":"windows","difficulty":"Easy","excerpt":"Trim startup apps, clear temporary files and switch off the settings that drag Windows down, in the order that makes the biggest difference first.","faqs":[{"a":"No. The apps still work when you open them manually; they just stop launching automatically at sign-in. You can re-enable any of them in the same place.","q":"Will disabling startup apps break anything?"},{"a":"For everyday browsing and office work, 8 GB is workable and 16 GB is comfortable. If Task Manager shows memory near full with a few tabs open, more RAM helps.","q":"How much RAM does Windows need to feel fast?"},{"a":"Yes. Windows recreates what it needs. Close open apps first so nothing is mid-save.","q":"Is it safe to delete temporary files?"}],"intro":"A Windows PC usually slows down gradually: more startup apps, a filling drive, background helpers from every program you install. The good news is that the biggest wins are free and take minutes. Work through these steps in order and restart once at the end to feel the difference. Menu names below match Windows 11, with Windows 10 notes where they differ.","need":["Your Windows PC, plugged in","About 20 minutes","Admin access to change settings"],"slug":"how-to-speed-up-windows","steps":[{"body":"Use Start, then Power, then Restart, not Shut down. On many PCs Shut down is a partial sleep that keeps problems alive, while Restart fully reloads Windows and clears stuck background processes.","title":"Restart properly first"},{"body":"Press Ctrl + Shift + Esc to open Task Manager, choose Startup apps, and disable anything you do not need the moment you sign in, such as chat apps, game launchers and updaters. Leave security software and driver helpers enabled.","title":"Trim startup apps"},{"body":"In Task Manager, open Processes and click the CPU, Memory and Disk column headers to sort. If one app constantly sits at the top, update it, repair it or uninstall it rather than living with it.","title":"See what is using resources"},{"body":"Open Settings, System, Storage and turn on Storage Sense. Then choose Temporary files and clear Windows Update Cleanup, temporary files and the Recycle Bin. A drive that is nearly full slows everything down.","title":"Free up disk space"},{"body":"Search for Adjust the appearance and performance of Windows, choose Adjust for best performance, then re-tick Smooth edges of screen fonts so text stays readable. This helps older hardware most.","title":"Reduce visual effects"},{"body":"Open Settings, Windows Update and install everything offered, including optional driver updates. Restart when asked, then check again until it says you are up to date.","title":"Update Windows and drivers"},{"body":"In Settings, Apps, Installed apps, sort by size and remove programs you no longer use, especially trial antivirus tools and toolbars. One good security tool is enough.","title":"Uninstall what you never use"}],"subcategory":"performance","time":"20 minutes","tips":["An SSD upgrade transforms an old PC more than any setting; if your drive is a spinning hard disk, that is the real bottleneck.","Keep at least 15 percent of your drive free so Windows has room for updates and temporary files.","Avoid registry cleaners and speed-up utilities; they rarely help and often add more background load."],"title":"How to Speed Up a Slow Windows PC","troubleshooting":["Still slow after every step? Check Task Manager for disk usage pinned at 100 percent, which can signal a failing drive. Back up important files promptly.","Slow only in one app? Update or reinstall that app before changing system-wide settings.","Slow right after an update? Give Windows an hour plugged in to finish indexing and optimisation, then restart."]},{"category":"windows","difficulty":"Easy","excerpt":"Capture the full screen, one window or a selected region with the built-in shortcuts, and find where Windows saves each one.","faqs":[{"a":"Windows key + Print Screen saves to Pictures, Screenshots. The other shortcuts copy to the clipboard only, until you paste or save them.","q":"Where do Windows screenshots go?"},{"a":"Press the power button and volume up button together, like on a phone.","q":"How do I screenshot on a Surface or tablet without a keyboard?"}],"intro":"Windows has several screenshot methods built in, and each saves the image somewhere slightly different, which is where most confusion comes from. Here are the three you need, plus how to annotate and share the result.","need":["A Windows 10 or 11 PC","Nothing to install"],"slug":"how-to-take-a-screenshot-on-windows","steps":[{"body":"Press Windows key + Shift + S. The screen dims and a toolbar appears: choose rectangular, freeform, window or full-screen capture, then drag over the area. The image is copied to your clipboard and a notification lets you open it to annotate.","title":"Capture a region with Snipping Tool"},{"body":"Press Windows key + Print Screen. The screen briefly dims and the image is saved automatically to Pictures, then Screenshots, as a PNG file.","title":"Save a full-screen shot to a file"},{"body":"Click the window you want, then press Alt + Print Screen. This copies only that window to the clipboard, ready to paste with Ctrl + V into an email, document or chat.","title":"Capture just the active window"},{"body":"Clipboard captures paste anywhere with Ctrl + V. To save one as a file, open the Snipping Tool notification or press Windows key + Shift + S again, then use the save icon in the editor.","title":"Paste or save your capture"},{"body":"In the Snipping Tool editor you can draw, highlight and crop. Crop out anything private, such as email addresses or account numbers, before you send the image to anyone.","title":"Annotate before sharing"}],"subcategory":"screenshots-screen","time":"2 minutes","tips":["On many laptops Print Screen shares a key with another function, so you may need Fn + Print Screen.","Windows key + V opens clipboard history, so a screenshot you copied earlier is still there to paste again."],"title":"How to Take a Screenshot on Windows","troubleshooting":["Nothing happens with Windows key + Print Screen? Check the Pictures, Screenshots folder first; some PCs do not dim the screen. Also try Fn + Windows key + Print Screen on laptops.","Screenshot is black in a video app? Some streaming apps block capture for copyright reasons. That is expected behaviour, not a fault."]},{"category":"windows","difficulty":"Easy","excerpt":"Use Storage Sense, temporary file cleanup and the big-folder hunt to reclaim gigabytes without deleting anything you need.","faqs":[{"a":"Yes, but the Storage settings page does the same job with clearer categories. Either is safe for temporary files.","q":"Is Disk Cleanup still available?"},{"a":"Do not delete files inside C, Windows or Program Files by hand. Uninstall apps properly and let Windows manage its own folders.","q":"What should I never delete manually?"}],"intro":"When a Windows drive fills up, updates fail, apps crawl and warnings multiply. Most of the space is usually temporary files, old downloads and a handful of huge folders. This guide reclaims space in a safe order, biggest and safest first.","need":["Your Windows PC","An external drive or cloud storage if you want to move photos and videos"],"slug":"how-to-free-up-disk-space-windows","steps":[{"body":"Open Settings, System, Storage. Windows breaks usage into apps, temporary files, documents, pictures and more. Note the two biggest categories; that is where your time pays off.","title":"See what is using the space"},{"body":"Choose Temporary files, tick Windows Update Cleanup, temporary files, thumbnails and Recycle Bin, then Remove files. Skip Downloads in this list unless you have checked it, because it contains real files you saved.","title":"Clear temporary files"},{"body":"Back in Storage settings, turn on Storage Sense and set it to delete temporary files and empty the Recycle Bin after 30 days. This stops the same problem returning quietly.","title":"Turn on Storage Sense"},{"body":"Open File Explorer, go to your user folder and check Downloads, Videos and Documents. Sort by size and move large videos and installers to an external drive or cloud storage, or delete duplicates.","title":"Hunt the biggest folders"},{"body":"In Settings, Apps, Installed apps, sort by size. Games and old creative suites often hold tens of gigabytes. Uninstall what you have not opened in months; you can reinstall later.","title":"Uninstall large unused apps"},{"body":"Right-click the Recycle Bin and choose Empty Recycle Bin only after checking nothing in it is needed. Space is not actually freed until you do this.","title":"Empty the Recycle Bin last"}],"subcategory":"storage","time":"15 minutes","tips":["Keep at least 15 percent of the drive free for smooth updates.","Cloud files with on-demand sync show in Explorer without using local space until opened; right-click and choose Free up space to return them to the cloud only."],"title":"How to Free Up Disk Space on Windows","troubleshooting":["Storage numbers look wrong? Restart and check again; Windows recalculates after cleanup tasks finish.","A folder called Windows.old can be large after a major update. It removes itself after about 10 days, or clear it via Temporary files, Previous Windows installation, once you are sure you will not roll back."]},{"category":"windows","difficulty":"Easy","excerpt":"Snap two, three or four windows side by side with Snap Layouts and keyboard shortcuts, no extra software needed.","faqs":[{"a":"Yes. Windows key + Shift + Left or Right arrow moves a window to the next monitor, where you can snap it as usual.","q":"Can I snap windows across two monitors?"},{"a":"Windows 11 largely does, especially with Snap groups. If windows scatter after undocking, check System, Display, Remember window locations.","q":"Does Windows remember my layout after sleep?"}],"intro":"Working with two windows side by side, a document and a browser, a spreadsheet and email, is faster than alt-tabbing all day. Windows Snap makes it a two-second job once you know the shortcuts.","need":["Windows 10 or 11","Two or more open windows"],"slug":"how-to-split-screen-windows","steps":[{"body":"Click a window and press Windows key + Left arrow to snap it to the left half, or Windows key + Right arrow for the right half. Windows shows your other open windows; click one to fill the remaining half.","title":"Snap with the keyboard"},{"body":"Hover over the maximise button of any window and choose a layout: halves, thirds or quarters. Then click the other windows to fill each slot. The group is remembered, so hovering the taskbar icon brings the whole set back.","title":"Use Snap Layouts on Windows 11"},{"body":"Snap a window left, then press Windows key + Up arrow to move it to the top-left quarter. Repeat for other corners. This suits dashboards and chat apps on larger monitors.","title":"Make quarter windows"},{"body":"Drag the divider between snapped windows to give one side more room. Both windows resize together and stay snapped.","title":"Resize the split"},{"body":"Drag the title bar away from the edge, or press Windows key + Up arrow to maximise, and the window returns to floating.","title":"Unsnap a window"}],"subcategory":"screenshots-screen","time":"2 minutes","tips":["Windows key + Z opens Snap Layouts from the keyboard on Windows 11.","On an ultrawide monitor, thirds are often more useful than halves."],"title":"How to Use Split Screen on Windows","troubleshooting":["Snapping not working? Open Settings, System, Multitasking and make sure Snap windows is turned on.","An app refuses to snap smaller? Some apps have a minimum width; give that side more space or use a different layout."]},{"category":"macos","difficulty":"Easy","excerpt":"The three Mac screenshot shortcuts, where files land, and how to record your screen with the same tool.","faqs":[{"a":"By default, the Desktop, named with the date and time. Change it in the Command + Shift + 5 toolbar under Options.","q":"Where do Mac screenshots save?"},{"a":"Press Command + Shift + 5 and choose Record Entire Screen or Record Selected Portion, then Stop from the menu bar when finished.","q":"How do I record my Mac screen?"}],"intro":"macOS screenshot shortcuts are quick once memorised, and the floating thumbnail makes annotating and sharing painless. Here is the full set, including screen recording.","need":["A Mac running a recent macOS version"],"slug":"how-to-take-a-screenshot-on-mac","steps":[{"body":"Press Command + Shift + 3. You will hear a shutter sound and a thumbnail appears in the bottom-right corner. The file saves to your Desktop unless you changed the location.","title":"Capture the whole screen"},{"body":"Press Command + Shift + 4, then drag over the area you want. Hold Space after starting the drag to move the selection, and press Escape to cancel.","title":"Capture a selected area"},{"body":"Press Command + Shift + 4, then Space, then click the window. This captures just that window with a neat shadow. Hold Option while clicking to capture without the shadow.","title":"Capture one window cleanly"},{"body":"Press Command + Shift + 5 for the full toolbar: capture options, screen recording, a timer, and Options to choose where files save, including copying straight to the clipboard.","title":"Open the screenshot toolbar"},{"body":"Click the floating thumbnail before it disappears to open Markup. Draw, add text or crop, then share or save. If you ignore the thumbnail, the file saves automatically.","title":"Annotate and share"}],"subcategory":"screenshots-screen","time":"2 minutes","tips":["Add Control to any shortcut, for example Control + Command + Shift + 4, to copy to the clipboard instead of saving a file.","Change the save folder in the Command + Shift + 5 toolbar under Options, so screenshots stop cluttering your Desktop."],"title":"How to Take a Screenshot on a Mac","troubleshooting":["Shortcuts doing nothing? Check System Settings, Keyboard, Keyboard Shortcuts, Screenshots to confirm they are enabled.","Screenshot of a video is black? Some streaming services block capture. Use a photo of the screen only if the content licence allows it."]},{"category":"macos","difficulty":"Easy","excerpt":"Read the macOS Storage breakdown, clear the big wins safely and stop the drive filling up again.","faqs":[{"a":"Generally yes for app caches, but the gains are small and apps rebuild them. Prefer the Storage settings recommendations.","q":"Is it safe to delete cache folders manually?"},{"a":"macOS counts purgeable space differently in different places. The Storage settings figure is the one to trust.","q":"Why does available space differ between screens?"}],"intro":"Macs warn you late and vaguely when storage runs out. The Storage settings page tells the real story, and a few categories usually hold almost all the reclaimable space. Work through them in order.","need":["Your Mac","External drive or iCloud storage if moving photos and videos"],"slug":"how-to-free-up-storage-on-mac","steps":[{"body":"Open System Settings, General, Storage. Wait for the bar to finish calculating, then note the biggest categories: usually Applications, Documents or macOS and System Data.","title":"Open the storage breakdown"},{"body":"macOS suggests actions such as Store in iCloud, Optimise Storage and Empty Trash Automatically. Optimise Storage removes watched films and old attachments locally while keeping them in iCloud.","title":"Use the built-in recommendations"},{"body":"Choose Documents, then Large Files, and sort by size. Old installers, disk images and forgotten video exports are common. Delete or move what you no longer need.","title":"Review large files"},{"body":"In the Applications section, sort by size and delete apps you do not use by dragging them to the Trash from Finder, Applications. Empty the Trash afterwards to actually free the space.","title":"Remove unused applications"},{"body":"Sort your Downloads folder by size and clear old installers. Then empty the Trash, including checking that external drives are connected so their Trash empties too.","title":"Clear downloads and the Trash"},{"body":"Restart the Mac and revisit Storage settings. Some space, especially caches and snapshots, only releases after a restart.","title":"Restart and recheck"}],"subcategory":"storage","time":"15 minutes","tips":["System Data looks huge but is mostly caches and snapshots macOS manages itself; it shrinks when space is needed. Do not delete system folders by hand.","Keep around 10 to 15 percent of the drive free so updates and memory swap have room."],"title":"How to Free Up Storage on a Mac","troubleshooting":["Space not freed after deleting? Empty the Trash, then restart. Time Machine local snapshots also release space automatically under pressure.","Photos taking the most space? Turn on iCloud Photos with Optimise Mac Storage in Photos settings, and wait for the first sync on Wi-Fi."]},{"category":"macos","difficulty":"Easy","excerpt":"Put two Mac apps side by side in full screen, resize the split and swap sides without losing your place.","faqs":[{"a":"Yes, each display can have its own Split View space. Drag windows between displays in Mission Control.","q":"Can I use Split View with an external monitor?"},{"a":"Drag one window by its title bar toward the other side until they exchange places.","q":"How do I swap the two sides?"}],"intro":"Split View fills your Mac screen with two apps side by side, ideal for writing beside research or comparing documents. It takes one hover and two clicks once you know where it hides.","need":["A Mac with two apps open"],"slug":"how-to-use-split-view-mac","steps":[{"body":"Move your pointer over the green maximise button at the top-left of a window. A menu appears with tiling options in recent macOS versions.","title":"Hover the green button"},{"body":"Choose Tile Window to Left of Screen or the right equivalent. The window fills that half and your other windows appear as thumbnails on the empty side.","title":"Choose a side"},{"body":"Click the window you want on the other side. Both apps now share the screen in their own full-screen space.","title":"Pick the second app"},{"body":"Drag the vertical divider in the middle to give one app more width. Drag it far enough and the other app tucks away until you hover its edge.","title":"Adjust the split"},{"body":"Move the pointer to the top of the screen to reveal the window buttons, then click the green button on either app to return it to a normal window.","title":"Exit Split View"}],"subcategory":"screenshots-screen","time":"2 minutes","tips":["Drag a window to the left or right edge of the screen to tile it without full screen, which many people prefer for quick side-by-side work.","Mission Control, with a three-finger swipe up, shows your Split View spaces alongside desktops."],"title":"How to Use Split View on a Mac","troubleshooting":["No tiling menu on hover? Hold Option while hovering the green button on older macOS versions, or check System Settings, Desktop and Dock, tiling options.","An app will not enter Split View? Some apps do not support full screen. Use edge tiling instead."]},{"category":"android","difficulty":"Easy","excerpt":"Clear one app cache safely, know the difference between cache and data, and fix apps that misbehave after updates.","faqs":[{"a":"No. Cache is temporary working files. Photos and messages live in app data or your gallery, which clearing cache does not touch.","q":"Does clearing cache delete photos or messages?"},{"a":"Only when an app misbehaves or space is tight. Routine clearing just makes apps rebuild files and use more data.","q":"How often should I clear cache?"}],"intro":"Clearing cache is the classic Android fix for a misbehaving app, and it is safe: cache is temporary files the app rebuilds. Clearing data is different and signs you out. This guide keeps you on the safe side of that line. Menu names vary slightly by brand.","need":["Your Android phone or tablet"],"slug":"how-to-clear-cache-android","steps":[{"body":"Open Settings, then Apps, then See all apps. Find and tap the app that is misbehaving or using too much space.","title":"Open app settings"},{"body":"Tap Storage and cache. You will see the app size, user data and cache size listed separately.","title":"Open storage options"},{"body":"Tap Clear cache. This removes temporary files only. Your account, settings and saved content stay untouched, though the app may load a little slower the first time afterwards.","title":"Clear the cache only"},{"body":"Clear storage, sometimes labelled Clear data, resets the app completely and signs you out. Use it only when clearing cache did not help and you know your login details.","title":"Know when to clear data"},{"body":"Browsers, social and video apps build the largest caches. Check the biggest few under Settings, Storage if space is your goal.","title":"Repeat for heavy apps"}],"subcategory":"storage-cache","time":"3 minutes","tips":["There is no single clear-all-cache button on modern Android, and cleaner apps mostly add ads. Per-app clearing is the reliable route.","If an app cache grows back to gigabytes within days, check its in-app download and offline settings."],"title":"How to Clear Cache on Android","troubleshooting":["Clear cache greyed out? The app is probably running or is a system component. Close it from Recents and try again.","App still broken after clearing cache and data? Update it, restart the phone, then reinstall as a last resort."]},{"slug":"how-to-take-a-screenshot-on-android","title":"How to Take a Screenshot on Android","category":"android","subcategory":"screen-capture","excerpt":"Button combos, gestures, scrolling screenshots and screen recording on Samsung, Pixel and other Android phones.","intro":"Every Android phone can screenshot with the same basic button combo, and most add gestures and scrolling capture on top. Here is the universal method plus the extras worth knowing.","need":["Your Android phone or tablet"],"time":"2 minutes","difficulty":"Easy","steps":[{"title":"Use the button combo","body":"Press Power and Volume Down at the same time and release quickly. The screen flashes and a thumbnail appears with Share, Edit and, on many phones, Capture more options."},{"title":"Capture a scrolling screenshot","body":"After taking a screenshot of a long page or chat, tap Capture more or the down-arrow icon on the thumbnail. Repeat to extend the image, then tap Done. Samsung calls this Scroll capture."},{"title":"Try the gesture","body":"On Pixel phones, swipe up from the bottom to open Recents and tap Screenshot under the app card. On Samsung, palm swipe across the screen works if enabled in Settings, Advanced features, Motions and gestures."},{"title":"Record your screen","body":"Swipe down twice to open Quick Settings and tap Screen record. Choose whether to include microphone audio, then start. Stop from the notification shade when finished."},{"title":"Find and edit your screenshots","body":"Screenshots save to your gallery in a Screenshots album. Open one to crop, draw or blur private details before sharing."}],"tips":["Holding the buttons too long opens the power menu instead; a quick press and release is the trick.","Some banking and streaming apps block screenshots on purpose. A black image or error message there is expected."],"troubleshooting":["Buttons not working? Check Settings, Accessibility for a screenshot shortcut, or use the Recents method on Pixel.","Scrolling capture missing? It only appears in apps with scrollable content, not on the home screen."],"faqs":[{"q":"Where are Android screenshots saved?","a":"In your gallery app, usually in an album called Screenshots, stored in Pictures, Screenshots."},{"q":"Can I screenshot a private chat?","a":"Technically yes in most apps, but respect the other person. Some apps notify the sender when you screenshot disappearing messages."}]},{"slug":"how-to-free-up-storage-android","title":"How to Free Up Storage on Android","category":"android","subcategory":"storage-cache","excerpt":"Find what fills your Android storage and reclaim space from apps, downloads, photos and messaging media.","intro":"Android storage fills quietly: messaging media, offline videos, app caches and forgotten downloads. The storage settings page shows the culprits. Work from biggest to smallest for the fastest relief.","need":["Your Android phone","Cloud storage or a computer if moving photos"],"time":"15 minutes","difficulty":"Easy","steps":[{"title":"Open the storage breakdown","body":"Open Settings, Storage. Android shows apps, images, videos, audio and other categories. Tap each large category to see the biggest items inside it."},{"title":"Use Free up space suggestions","body":"Many phones offer a Free up space button that surfaces backed-up photos, large files and unused apps. Review each suggestion before confirming; suggestions are helpful but not perfect."},{"title":"Clear heavy app caches","body":"Under Apps, sort by size and clear cache for the largest few, especially browsers and social apps. This is safe and can return gigabytes."},{"title":"Tame messaging media","body":"Chat apps often auto-download every photo and video. In the app settings, turn off media auto-download on mobile data and delete old group media you no longer need."},{"title":"Move photos to the cloud","body":"With Google Photos backup on, use Free up space in the app to remove local copies of already backed-up photos. Confirm the backup shows complete before deleting anything."},{"title":"Remove offline downloads","body":"Check video, music and podcast apps for downloaded episodes and films. These are designed to be temporary and are easy to re-download."}],"tips":["A microSD card, if your phone supports one, suits photos and media; keep apps on internal storage for speed.","Empty the gallery trash too; deleted photos often sit there for 30 days still using space."],"troubleshooting":["Storage still full after deleting? Restart the phone; Android sometimes recalculates slowly. Also empty trash in your gallery and Files apps.","System category huge? It includes the operating system itself and cannot be trimmed. Focus on apps and media instead."],"faqs":[{"q":"Is it safe to delete the Other or System files?","a":"Do not delete system files manually. Use the storage tools Android provides, which know what is safe."},{"q":"Why does storage fill again so fast?","a":"Usually auto-downloaded media and offline content. Turning off auto-downloads slows the refill dramatically."}]},{"slug":"how-to-use-split-screen-android","title":"How to Use Split Screen on Android","category":"android","subcategory":"screen-capture","excerpt":"Run two apps at once on Android: video and notes, chat and browser, with the divider tricks that make it useful.","intro":"Split screen turns one Android phone into two half-screens, handy for copying between apps or watching while you chat. Not every app supports it, but most major ones do.","need":["An Android phone or tablet","Two apps that support split screen"],"time":"2 minutes","difficulty":"Easy","steps":[{"title":"Open the first app","body":"Open one of the apps you want, then swipe up and hold, or tap the square button, to open the Recents overview."},{"title":"Choose split screen","body":"Tap the app icon above its card and choose Split screen. The app docks to the top half and your home screen or app list appears below."},{"title":"Pick the second app","body":"Tap the second app. It fills the bottom half. Both apps are now live and usable."},{"title":"Resize or swap","body":"Drag the divider bar in the middle to give one app more room. Drag it fully to one edge to return to a single app."},{"title":"Exit split screen","body":"Drag the divider to the top or bottom edge, or press Home and reopen one app normally."}],"tips":["On Samsung phones, the Edge panel app pairs feature launches two apps in split screen with one tap.","Tablets and foldables make split screen far more comfortable; on small phones it suits quick copy-and-paste jobs."],"troubleshooting":["No Split screen option on the app card? That app does not support it. Banking and some video apps opt out.","Second app keeps closing? Some apps pause when not focused; that is the app deciding, not a fault."],"faqs":[{"q":"Can I use three apps at once?","a":"On some Samsung tablets and foldables, yes, with two split apps plus a pop-up window. Most phones stop at two."},{"q":"Does split screen drain battery faster?","a":"Slightly, since two apps stay active, but for short tasks the difference is minor."}]},{"slug":"how-to-clear-cache-iphone","title":"How to Clear Cache on iPhone","category":"iphone-ios","subcategory":"storage","excerpt":"iPhones have no single clear-cache button. Here is what actually works: Safari data, offloading apps and the honest limits.","intro":"Unlike Android, iOS does not offer a per-app clear cache button. What you can do is clear Safari website data, offload apps while keeping their data, and remove and reinstall the worst offenders. Here is the honest toolkit.","need":["Your iPhone or iPad"],"time":"5 minutes","difficulty":"Easy","steps":[{"title":"Check what is using space","body":"Open Settings, General, iPhone Storage. Apps are listed by size, split into the app itself and its documents and data. The data portion is where cache hides."},{"title":"Clear Safari website data","body":"Open Settings, Apps, Safari, then Clear History and Website Data. Note this signs you out of websites and clears history on all devices using the same iCloud account."},{"title":"Offload unused apps","body":"In iPhone Storage, tap an app and choose Offload App. The app is removed but its documents and data stay, so reinstalling later restores everything. Turn on Offload Unused Apps to automate this."},{"title":"Reinstall a bloated app","body":"For an app whose data has ballooned, such as a social app with gigabytes of cache, delete it and reinstall from the App Store. Make sure anything important is in your account or backed up first, because local data goes with it."},{"title":"Restart to release temporary files","body":"Restart the iPhone. iOS clears some temporary files on restart and during updates, which is why storage sometimes frees itself overnight."}],"tips":["Streaming apps let you delete downloads inside the app; that is usually bigger than any cache.","Messages attachments hide under iPhone Storage, Messages. Review large attachments there before deleting conversations."],"troubleshooting":["System Data enormous? It is caches, logs and update files iOS manages itself. It shrinks when space is needed; a restart and an iOS update help most.","Storage did not change after clearing Safari? Safari data is often small. The big wins are usually photos, messages and app data."],"faqs":[{"q":"Is there a hidden clear-all-cache trick?","a":"No reliable one. Apps promising to clean your iPhone mostly cannot access other apps data due to iOS sandboxing."},{"q":"Will offloading delete my app data?","a":"No. Offloading keeps documents and data and removes only the app itself. The icon stays with a download symbol."}]},{"slug":"how-to-take-a-screenshot-on-iphone","title":"How to Take a Screenshot on iPhone","category":"iphone-ios","subcategory":"screen-capture","excerpt":"Button combos for every iPhone model, full-page capture in Safari, markup and screen recording.","intro":"iPhone screenshots take one button combo, and the thumbnail editor makes cropping and marking up fast. Full-page capture in Safari is the feature most people never find.","need":["Your iPhone or iPad"],"time":"2 minutes","difficulty":"Easy","steps":[{"title":"Use the button combo","body":"On iPhones with Face ID, press Side button and Volume Up together and release. On iPhones with a Home button, press Home and Side, or Home and Top on older models. The screen flashes and a thumbnail appears."},{"title":"Capture a full page","body":"In Safari, take a screenshot, tap the thumbnail, then choose Full Page at the top. Scroll the preview to check the whole page, then save as a PDF to Files."},{"title":"Mark up and share","body":"Tap the thumbnail to crop, draw, add text or a signature. Use the share icon to send it, or Done to save to Photos or delete the capture."},{"title":"Record your screen","body":"Open Control Centre and tap the record button, a circle inside a circle. Long-press it to include microphone audio. Stop from the red status bar or Control Centre."},{"title":"Add a tap shortcut","body":"In Settings, Accessibility, Touch, Back Tap, assign Screenshot to double or triple tap on the back of the phone. Handy when buttons are awkward."}],"tips":["Screenshots save to Photos in a Screenshots album, which makes them easy to clear out later.","If the thumbnail annoys you, swipe it left to dismiss; the screenshot still saves."],"troubleshooting":["Buttons triggering Siri or the power menu? Press both buttons at the same instant and release quickly; holding invites the other actions.","No record button in Control Centre? Add it in Settings, Control Centre."],"faqs":[{"q":"How do I screenshot on iPad?","a":"Top button plus Volume Up on Face ID models, or Home plus Top on models with a Home button. Apple Pencil users can swipe up from a bottom corner."},{"q":"Can I screenshot a FaceTime call?","a":"Yes, though the other person may see it happen. Always ask before sharing images of other people."}]},{"slug":"how-to-back-up-iphone-photos","title":"How to Back Up iPhone Photos Safely","category":"iphone-ios","subcategory":"photos-backup","excerpt":"iCloud Photos, computer copies and the checks that prove your backup actually worked before you delete anything.","intro":"Photos are the one thing on a phone that cannot be replaced. A real backup is automatic, complete and verified. This guide sets up iCloud Photos properly and shows how to keep a second copy for safety.","need":["Your iPhone","Wi-Fi for the first backup","Enough iCloud storage or a computer with space"],"time":"10 minutes plus upload time","difficulty":"Easy","steps":[{"title":"Turn on iCloud Photos","body":"Open Settings, tap your name, iCloud, Photos, and turn on Sync this iPhone. Choose Optimise iPhone Storage if space is tight; full originals live in iCloud and smaller versions stay on the phone."},{"title":"Check your iCloud storage","body":"In Settings, your name, iCloud, see how much storage you have and use. The free tier fills quickly with photos; if backup pauses for space, it is not backing up."},{"title":"Verify the upload finished","body":"Open Photos, tap your profile picture or scroll to the bottom of the Library. It shows sync status. Wait until it says Synced with iCloud before deleting anything anywhere."},{"title":"Keep a second copy","body":"Connect the iPhone to a computer and copy photos, or use a second cloud service. Two copies in different places protect against account problems as well as phone loss."},{"title":"Test a restore mentally","body":"Sign in to iCloud.com on a computer and confirm your recent photos appear there. If you can see them without the phone, the backup is real."}],"tips":["Deleting a photo with iCloud Photos on deletes it everywhere. The Recently Deleted album holds it for 30 days as a safety net.","Back up before any iOS update, repair or phone upgrade, and verify completion first."],"troubleshooting":["Sync stuck for days? Stay on Wi-Fi and power overnight, check iCloud storage, and update iOS. Large libraries take time on slow connections.","Photos missing on iCloud.com? Confirm you are signed in with the same Apple Account on both."],"faqs":[{"q":"Is iCloud backup the same as iCloud Photos?","a":"No. iCloud Backup covers device settings and app data; iCloud Photos syncs your library. With Photos on, photos are excluded from device backup because they are already in iCloud."},{"q":"What happens if I cancel iCloud storage?","a":"Download your originals first. After cancellation, if your library exceeds the free space, syncing stops and you risk losing access over time."}]},{"slug":"how-to-free-up-storage-iphone","title":"How to Free Up Storage on iPhone","category":"iphone-ios","subcategory":"storage","excerpt":"The iPhone Storage screen, message attachments, offloading and photo optimisation, in the order that frees the most.","intro":"A full iPhone cannot update, back up or take photos, usually at the worst moment. The storage screen shows exactly where space went. These steps free the most space with the least regret.","need":["Your iPhone","Wi-Fi if optimising photos to iCloud"],"time":"15 minutes","difficulty":"Easy","steps":[{"title":"Read the storage screen","body":"Open Settings, General, iPhone Storage. Wait for it to calculate, then look at the recommendations and the largest apps. Photos, Messages and a few apps usually dominate."},{"title":"Optimise photos","body":"With iCloud Photos on, choose Optimise iPhone Storage in Settings, your name, iCloud, Photos. Originals stay in iCloud; the phone keeps smaller versions and downloads full quality on demand."},{"title":"Review message attachments","body":"In iPhone Storage, tap Messages and review large attachments and conversations. Years of videos hide here. Delete the big ones you no longer need."},{"title":"Offload unused apps","body":"Enable Offload Unused Apps in the recommendations, or offload individual apps. Data stays, the app itself goes, and one tap restores it."},{"title":"Clear downloads in streaming apps","body":"Open video, music and podcast apps and delete downloaded content you have watched or heard. This is often several gigabytes."},{"title":"Empty Recently Deleted","body":"In Photos, Albums, Recently Deleted, delete permanently to release space now instead of in 30 days, once you are sure."}],"tips":["Keep a few gigabytes free so iOS updates and backups never fail for space.","Review storage monthly; five minutes prevents the storage full emergency."],"troubleshooting":["Space freed then vanished? Optimised photos re-download when viewed on Wi-Fi. That is normal; the system manages it under pressure.","System Data huge and growing? Restart, update iOS, and give it a day. Persistent extreme cases may need a backup and restore."],"faqs":[{"q":"Does deleting photos free space immediately?","a":"Only after emptying Recently Deleted, or after 30 days automatically."},{"q":"Should I buy more iCloud storage or delete?","a":"If photos are the bulk and you value them, storage is the honest fix. Delete duplicates and junk either way."}]},{"slug":"how-to-fix-wifi-that-keeps-dropping","title":"How to Fix Wi-Fi That Keeps Dropping","category":"internet-wifi","subcategory":"fix-connection","excerpt":"A calm order of checks for Wi-Fi that disconnects: restart properly, rule out one device, fix placement and interference.","intro":"Wi-Fi that drops every few minutes is maddening, and random tweaking rarely fixes it. The trick is isolating whether the problem is one device, your router, or the internet connection itself, then fixing that layer.","need":["Access to your router","A second device to compare"],"time":"20 minutes","difficulty":"Easy","steps":[{"title":"Restart modem and router properly","body":"Unplug both, wait 30 seconds, plug the modem in first and let its lights settle, then plug in the router and wait two minutes. This clears stuck states that a quick reboot misses."},{"title":"Check if it is one device or all","body":"When the drop happens, check another phone or laptop immediately. If only one device drops, the problem lives on that device: forget the network and rejoin, update its software, and check power-saving settings."},{"title":"Move closer and test","body":"Use the device in the same room as the router for an hour. If drops stop, it is a signal problem: walls, floors and distance, not a broken connection."},{"title":"Reduce interference","body":"Keep the router away from microwaves, cordless phone bases, baby monitors and thick metal. Raise it off the floor and out of cabinets. Small moves make real differences."},{"title":"Split or steer the bands","body":"5 GHz is faster but shorter range; 2.4 GHz reaches further. If devices cling to a weak 5 GHz signal, giving the bands separate names lets you choose deliberately per room."},{"title":"Update router firmware","body":"Open the router admin page or app and install firmware updates. Manufacturers fix drop-out bugs this way, and updates also patch security holes."},{"title":"Check with your provider","body":"If wired devices also drop, or the modem lights show loss of signal, it is a line or provider problem. Report it with times of drops; that evidence speeds up their fix."}],"tips":["Note the time of each drop for a day. Patterns, such as evenings only, point to congestion or interference.","A mesh system fixes dead zones in larger homes better than one powerful router in a corner."],"troubleshooting":["Drops only during video calls? That can be upload saturation from cloud backups. Pause backups during calls or enable quality of service if your router offers it.","One room always bad? Test with the door open and the router raised; if still bad, a mesh node or wired access point is the honest fix."],"faqs":[{"q":"How often should I restart my router?","a":"Only when problems appear. A healthy router runs for months. Repeated drops after restarts mean a deeper cause."},{"q":"Will a new router fix dropping Wi-Fi?","a":"If yours is many years old or provided free long ago, often yes. But placement and interference fixes are free; try them first."}]},{"slug":"how-to-restart-your-router-properly","title":"How to Restart Your Router Properly","category":"internet-wifi","subcategory":"fix-connection","excerpt":"The right order, the right wait times, and why the reset button is not the same as a restart.","intro":"Restarting a router fixes a surprising share of internet problems, but the quick unplug-and-replug often fails because the modem and router need to come back in sequence. Here is the reliable method.","need":["Physical access to modem and router","Five minutes of downtime"],"time":"5 minutes","difficulty":"Easy","steps":[{"title":"Know which box is which","body":"The modem connects to the wall line or fibre; the router provides Wi-Fi. Some homes have one combined box. If two boxes, the modem is the one wired to the wall socket."},{"title":"Unplug both","body":"Unplug power from router first, then modem. Wait a full 30 seconds. This lets capacitors discharge and connections fully close at the provider end."},{"title":"Power the modem first","body":"Plug the modem back in and wait until its lights stop blinking and settle, usually one to two minutes. Do not rush this step."},{"title":"Power the router","body":"Plug the router in and wait two minutes for Wi-Fi networks to appear and stabilise. Then reconnect your devices and test."},{"title":"Test wired if possible","body":"If problems persist, plug a laptop into the router with a cable. Fast wired but slow Wi-Fi means a wireless issue; slow both ways means line or provider."}],"tips":["Never press the pinhole reset button for a simple restart; that factory-resets your Wi-Fi name, password and settings.","Label the plugs once, and future restarts take seconds."],"troubleshooting":["Lights stay red or blinking after 10 minutes? Check cables are fully seated, then contact your provider; the line may be down.","Wi-Fi name changed after restart? Someone pressed reset, or the router was replaced. Reconfigure from the sticker details on the box."],"faqs":[{"q":"Restart versus reboot versus reset?","a":"Restart and reboot mean the same power cycle. Reset means factory settings and should be a last resort."},{"q":"Can I restart from the router app?","a":"Yes for the router, but a full power cycle including the modem fixes more. Use the app for convenience, plugs for stubborn problems."}]},{"slug":"how-to-find-your-wifi-password","title":"How to Find Your Wi-Fi Password","category":"internet-wifi","subcategory":"passwords-security","excerpt":"Recover a saved Wi-Fi password from Windows, Mac, Android or iPhone, or find the default on the router label.","intro":"You need the Wi-Fi password for a new device or a guest, and nobody remembers it. If any of your devices is already connected, the password is saved there and can be revealed safely.","need":["A device already connected to the network, or the router label"],"time":"3 minutes","difficulty":"Easy","steps":[{"title":"Check the router label first","body":"If the password was never changed, it is printed on a sticker on the router, often labelled Wi-Fi key, WPA key or password. Photograph it for your records."},{"title":"Reveal it on Windows","body":"Open Settings, Network and internet, Wi-Fi, your network, then View Wi-Fi security key. Windows asks you to confirm, then shows the password. Older versions show it under the network properties."},{"title":"Reveal it on a Mac","body":"Open System Settings, Wi-Fi, click the three dots beside your network and choose Copy Password, or open the Passwords app and search for the network name. Authenticate with Touch ID or your Mac password."},{"title":"Reveal it on Android","body":"Open Settings, Network and internet, Internet, tap your network, then Share. After fingerprint or PIN confirmation, the password shows under the QR code."},{"title":"Reveal it on iPhone","body":"Open Settings, Wi-Fi, tap the info icon beside your network, then tap the Password field and authenticate with Face ID to reveal it."},{"title":"Share by QR code instead","body":"Android and iPhone can show a QR code guests scan to join without typing. It is faster and avoids spelling mistakes."}],"tips":["Store the password in your password manager once found, so this hunt happens once.","If you change the password, every device must rejoin. Plan it for a quiet moment."],"troubleshooting":["Password field missing? You may not be connected to that network currently, or the device is too old. Connect first, then look.","Label password does not work? It was changed at some point. Use a connected device method, or reset the router as a last resort."],"faqs":[{"q":"Can I find the password without any connected device?","a":"Only from the router label if unchanged, or by logging into the router admin page with its admin password. Otherwise a factory reset is the remaining route."},{"q":"Is sharing the QR code safe?","a":"It shares full network access, same as the password. For regular guests, a guest network keeps your main devices separate."}]},{"slug":"how-to-improve-wifi-signal-at-home","title":"How to Improve Wi-Fi Signal at Home","category":"internet-wifi","subcategory":"speed-signal","excerpt":"Router placement, band choice and when mesh is worth it: the changes that actually strengthen home Wi-Fi.","intro":"Wi-Fi signal is radio, and homes are full of things that block radio: brick, concrete, metal, water in pipes and fish tanks. Placement beats power almost every time. Start free, spend only if needed.","need":["Access to move your router","A phone to test signal room by room"],"time":"20 minutes","difficulty":"Easy","steps":[{"title":"Move the router central and high","body":"Place the router near the centre of the home, raised on a shelf, out of cabinets and away from the floor. A router in a corner wastes half its signal outside the house."},{"title":"Avoid signal killers","body":"Keep distance from microwaves, thick masonry, metal doors, mirrors and large appliances. Even a metre of separation from a microwave helps during cooking."},{"title":"Use the right band per room","body":"Near the router, 5 GHz gives the fastest speeds. Through several walls, 2.4 GHz often holds a steadier connection. If your router merges bands, it should steer automatically; if not, choose manually."},{"title":"Test room by room","body":"Walk the home with a speed test in each room, same time of day. Note dead zones rather than guessing. Two bars with stable video beats full bars that drop."},{"title":"Consider mesh for larger homes","body":"If dead zones remain after placement fixes, a mesh system with nodes in problem areas is the reliable upgrade. Place nodes halfway between router and dead zone, not inside the dead zone itself."},{"title":"Wire what you can","body":"TVs, consoles and desktop PCs near the router do better on a cable, freeing Wi-Fi capacity for phones and laptops."}],"tips":["Router antennas, if adjustable, work best with one vertical and one horizontal for mixed device orientations.","Neighbours networks crowd 2.4 GHz in flats; 5 GHz usually has cleaner air."],"troubleshooting":["Fast near router, unusable two rooms away? That is range, not speed. Placement or mesh, not a faster internet plan, is the fix.","Signal strong but speeds low everywhere? Test wired speed; if wired is also low, talk to your provider."],"faqs":[{"q":"Do Wi-Fi boosters and extenders help?","a":"Cheap extenders often halve speed and add confusion. Mesh systems are the modern answer; extenders only suit small, specific gaps."},{"q":"Does router height really matter?","a":"Yes. Signal spreads outward and slightly downward, and furniture blocks low placements. Shelf height is a free upgrade."}]},{"slug":"how-to-convert-pdf-to-word","title":"How to Convert PDF to Word Safely","category":"software-apps","subcategory":"pdf-documents","excerpt":"Convert PDF to editable Word with Microsoft Word, Google Docs or Adobe tools, and keep private documents off random websites.","intro":"Converting a PDF to Word is easy; converting it without mangling the layout, or uploading a private contract to an unknown website, takes a little care. These methods use tools you likely already have.","need":["The PDF file","Microsoft Word, or a Google account for Google Docs"],"time":"5 minutes","difficulty":"Easy","steps":[{"title":"Try Microsoft Word first","body":"Right-click the PDF, choose Open with, Microsoft Word. Word converts it to an editable document and warns that layout may shift. Save a copy as docx and check tables and headings carefully."},{"title":"Or use Google Docs","body":"Upload the PDF to Google Drive, right-click it and choose Open with, Google Docs. Text becomes editable and Drive keeps the original PDF untouched. Download as Word format from the File menu if needed."},{"title":"Check scanned PDFs need OCR","body":"If the PDF is a scan, conversion produces an image or garbled text unless optical character recognition runs. Google Docs applies OCR automatically on open; Word needs a clear scan to do well."},{"title":"Fix layout after conversion","body":"Expect tables, columns and headers to shift. Compare side by side with the original, fix headings and spacing, and re-check numbers in tables by eye."},{"title":"Keep sensitive files local","body":"For contracts, IDs and financial documents, prefer Word on your own computer over free converter websites. Uploading uploads; you cannot unsend a document."}],"tips":["If you only need the text, copy and paste from the PDF may be faster than full conversion.","Adobe Acrobat, if you have it, converts with the best layout fidelity, especially for complex documents."],"troubleshooting":["Converted text is one huge block? The PDF was likely a scan. Use the Google Docs route for OCR, or rescan at higher quality.","Fonts changed? The original fonts are not on your system. Substitute close matches and check line breaks."],"faqs":[{"q":"Are free PDF converter websites safe?","a":"For public documents, generally. For anything private, no: you are handing the file to an unknown operator. Use local tools instead."},{"q":"Can I convert a password-protected PDF?","a":"Only with the password. Legitimate tools will ask for it; anything promising to bypass protection is a red flag."}]},{"slug":"how-to-compress-a-pdf","title":"How to Compress a PDF for Email","category":"software-apps","subcategory":"pdf-documents","excerpt":"Shrink a PDF that is too large to email, using built-in tools first and checking quality before you send.","intro":"Email attachments have size limits, and scanned PDFs blow past them easily. Compression mostly shrinks images inside the PDF, so the trick is balancing size against readability.","need":["The PDF file","Preview on Mac, or Word, Acrobat or a browser on Windows"],"time":"5 minutes","difficulty":"Easy","steps":[{"title":"Check the current size","body":"Right-click the file and view Properties, or Get Info on Mac. Knowing whether you need to shave 20 percent or 90 percent decides the method."},{"title":"On Mac, use Preview","body":"Open the PDF in Preview, choose File, Export, and set Quartz Filter to Reduce File Size. Save as a new file so the original stays intact, then check the result looks readable."},{"title":"On Windows, use Word or Acrobat","body":"If the PDF came from Word, re-export with File, Save As, PDF and choose Minimum size. In Acrobat, use Compress PDF or Save as Other, Reduced Size PDF."},{"title":"Compress images at the source","body":"If you created the document, replace huge photos with resized versions before exporting. A photo straight from a phone is far larger than a document page needs."},{"title":"Verify before sending","body":"Open the compressed file and zoom into text, tables and any signatures. If it looks fuzzy, compress less aggressively. Keep the original until the recipient confirms."}],"tips":["Black-and-white scans compress dramatically better than colour scans of the same page.","If the file is still too large, share a cloud link instead of fighting attachment limits, and set the link permissions deliberately."],"troubleshooting":["File barely shrank? It may be mostly text already, or images are already compressed. Splitting into parts is the fallback.","Text became unreadable? The filter was too aggressive for scanned text. Use a gentler setting or rescan at 300 dpi in greyscale."],"faqs":[{"q":"Does compressing a PDF lose quality permanently?","a":"The compressed copy loses some image quality, which is why you keep the original and only send the smaller copy."},{"q":"What size should an email attachment be?","a":"Under 10 MB is safe for most inboxes; many providers cap around 20 to 25 MB. Smaller is kinder to mobile recipients."}]},{"slug":"how-to-write-better-ai-prompts","title":"How to Write Better AI Prompts","category":"ai-tools","subcategory":"prompting","excerpt":"Context, goal, format and examples: a simple prompt structure that gets useful answers from any AI chatbot.","intro":"AI chatbots answer the prompt you wrote, not the one you meant. Vague prompts get generic answers. A small structure, context plus goal plus format, turns the same tool into a genuinely useful assistant.","need":["Access to any AI chatbot","A real task to try it on"],"time":"10 minutes","difficulty":"Easy","steps":[{"title":"Give context first","body":"Say who you are and what the situation is. I run a small bakery and need a reply to a catering enquiry beats write an email, because the answer can match your reality."},{"title":"State the goal precisely","body":"Say what success looks like: a polite email confirming the order, asking about allergies, under 120 words. Constraints improve output more than clever wording."},{"title":"Specify the format","body":"Ask for bullet points, a table, numbered steps or a subject line plus body. Format requests are followed reliably and save reformatting time."},{"title":"Show an example","body":"Paste a short sample of the style you want and say match this tone. Examples steer AI better than adjectives like professional or friendly."},{"title":"Iterate, do not restart","body":"Reply with corrections: shorter, warmer, add the delivery date. The conversation context is an asset; each round gets closer without re-explaining."},{"title":"Ask it to question you","body":"End with ask me anything you need before answering. The clarifying questions often reveal details you forgot, and the final answer improves."}],"tips":["Paste the actual text you want improved rather than describing it.","For long tasks, split them: outline first, approve it, then draft section by section."],"troubleshooting":["Answers too generic? You gave too little context. Add audience, constraints and an example.","Answer confidently wrong? That is a verification problem, not a prompting one. Check facts before using them."],"faqs":[{"q":"Do magic prompt phrases work?","a":"Mostly no. Clear context, goal and format beat any secret formula. Roles like act as an editor help mainly by implying tone and standards."},{"q":"How long should a prompt be?","a":"As long as the task needs. A few precise sentences beat both one-liners and rambling pages."}]}]
+[
+  {
+    "category": "windows",
+    "difficulty": "Easy",
+    "excerpt": "Trim startup apps, clear temporary files and switch off the settings that drag Windows down, in the order that makes the biggest difference first.",
+    "faqs": [
+      {
+        "a": "No. The apps still work when you open them manually; they just stop launching automatically at sign-in. You can re-enable any of them in the same place.",
+        "q": "Will disabling startup apps break anything?"
+      },
+      {
+        "a": "For everyday browsing and office work, 8 GB is workable and 16 GB is comfortable. If Task Manager shows memory near full with a few tabs open, more RAM helps.",
+        "q": "How much RAM does Windows need to feel fast?"
+      },
+      {
+        "a": "Yes. Windows recreates what it needs. Close open apps first so nothing is mid-save.",
+        "q": "Is it safe to delete temporary files?"
+      }
+    ],
+    "intro": "A Windows PC usually slows down gradually: more startup apps, a filling drive, background helpers from every program you install. The good news is that the biggest wins are free and take minutes. Work through these steps in order and restart once at the end to feel the difference. Menu names below match Windows 11, with Windows 10 notes where they differ.",
+    "need": [
+      "Your Windows PC, plugged in",
+      "About 20 minutes",
+      "Admin access to change settings"
+    ],
+    "slug": "how-to-speed-up-windows",
+    "steps": [
+      {
+        "body": "Use Start, then Power, then Restart, not Shut down. On many PCs Shut down is a partial sleep that keeps problems alive, while Restart fully reloads Windows and clears stuck background processes.",
+        "title": "Restart properly first"
+      },
+      {
+        "body": "Press Ctrl + Shift + Esc to open Task Manager, choose Startup apps, and disable anything you do not need the moment you sign in, such as chat apps, game launchers and updaters. Leave security software and driver helpers enabled.",
+        "title": "Trim startup apps"
+      },
+      {
+        "body": "In Task Manager, open Processes and click the CPU, Memory and Disk column headers to sort. If one app constantly sits at the top, update it, repair it or uninstall it rather than living with it.",
+        "title": "See what is using resources"
+      },
+      {
+        "body": "Open Settings, System, Storage and turn on Storage Sense. Then choose Temporary files and clear Windows Update Cleanup, temporary files and the Recycle Bin. A drive that is nearly full slows everything down.",
+        "title": "Free up disk space"
+      },
+      {
+        "body": "Search for Adjust the appearance and performance of Windows, choose Adjust for best performance, then re-tick Smooth edges of screen fonts so text stays readable. This helps older hardware most.",
+        "title": "Reduce visual effects"
+      },
+      {
+        "body": "Open Settings, Windows Update and install everything offered, including optional driver updates. Restart when asked, then check again until it says you are up to date.",
+        "title": "Update Windows and drivers"
+      },
+      {
+        "body": "In Settings, Apps, Installed apps, sort by size and remove programs you no longer use, especially trial antivirus tools and toolbars. One good security tool is enough.",
+        "title": "Uninstall what you never use"
+      }
+    ],
+    "subcategory": "performance",
+    "time": "20 minutes",
+    "tips": [
+      "An SSD upgrade transforms an old PC more than any setting; if your drive is a spinning hard disk, that is the real bottleneck.",
+      "Keep at least 15 percent of your drive free so Windows has room for updates and temporary files.",
+      "Avoid registry cleaners and speed-up utilities; they rarely help and often add more background load."
+    ],
+    "title": "How to Speed Up a Slow Windows PC",
+    "troubleshooting": [
+      "Still slow after every step? Check Task Manager for disk usage pinned at 100 percent, which can signal a failing drive. Back up important files promptly.",
+      "Slow only in one app? Update or reinstall that app before changing system-wide settings.",
+      "Slow right after an update? Give Windows an hour plugged in to finish indexing and optimisation, then restart."
+    ],
+    "thumbnail": "/thumbnails/how-to-speed-up-windows.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Speed Up a Slow Windows PC"
+  },
+  {
+    "category": "windows",
+    "difficulty": "Easy",
+    "excerpt": "Capture the full screen, one window or a selected region with the built-in shortcuts, and find where Windows saves each one.",
+    "faqs": [
+      {
+        "a": "Windows key + Print Screen saves to Pictures, Screenshots. The other shortcuts copy to the clipboard only, until you paste or save them.",
+        "q": "Where do Windows screenshots go?"
+      },
+      {
+        "a": "Press the power button and volume up button together, like on a phone.",
+        "q": "How do I screenshot on a Surface or tablet without a keyboard?"
+      }
+    ],
+    "intro": "Windows has several screenshot methods built in, and each saves the image somewhere slightly different, which is where most confusion comes from. Here are the three you need, plus how to annotate and share the result.",
+    "need": [
+      "A Windows 10 or 11 PC",
+      "Nothing to install"
+    ],
+    "slug": "how-to-take-a-screenshot-on-windows",
+    "steps": [
+      {
+        "body": "Press Windows key + Shift + S. The screen dims and a toolbar appears: choose rectangular, freeform, window or full-screen capture, then drag over the area. The image is copied to your clipboard and a notification lets you open it to annotate.",
+        "title": "Capture a region with Snipping Tool"
+      },
+      {
+        "body": "Press Windows key + Print Screen. The screen briefly dims and the image is saved automatically to Pictures, then Screenshots, as a PNG file.",
+        "title": "Save a full-screen shot to a file"
+      },
+      {
+        "body": "Click the window you want, then press Alt + Print Screen. This copies only that window to the clipboard, ready to paste with Ctrl + V into an email, document or chat.",
+        "title": "Capture just the active window"
+      },
+      {
+        "body": "Clipboard captures paste anywhere with Ctrl + V. To save one as a file, open the Snipping Tool notification or press Windows key + Shift + S again, then use the save icon in the editor.",
+        "title": "Paste or save your capture"
+      },
+      {
+        "body": "In the Snipping Tool editor you can draw, highlight and crop. Crop out anything private, such as email addresses or account numbers, before you send the image to anyone.",
+        "title": "Annotate before sharing"
+      }
+    ],
+    "subcategory": "screenshots-screen",
+    "time": "2 minutes",
+    "tips": [
+      "On many laptops Print Screen shares a key with another function, so you may need Fn + Print Screen.",
+      "Windows key + V opens clipboard history, so a screenshot you copied earlier is still there to paste again."
+    ],
+    "title": "How to Take a Screenshot on Windows",
+    "troubleshooting": [
+      "Nothing happens with Windows key + Print Screen? Check the Pictures, Screenshots folder first; some PCs do not dim the screen. Also try Fn + Windows key + Print Screen on laptops.",
+      "Screenshot is black in a video app? Some streaming apps block capture for copyright reasons. That is expected behaviour, not a fault."
+    ],
+    "thumbnail": "/thumbnails/how-to-take-a-screenshot-on-windows.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Take a Screenshot on Windows"
+  },
+  {
+    "category": "windows",
+    "difficulty": "Easy",
+    "excerpt": "Use Storage Sense, temporary file cleanup and the big-folder hunt to reclaim gigabytes without deleting anything you need.",
+    "faqs": [
+      {
+        "a": "Yes, but the Storage settings page does the same job with clearer categories. Either is safe for temporary files.",
+        "q": "Is Disk Cleanup still available?"
+      },
+      {
+        "a": "Do not delete files inside C, Windows or Program Files by hand. Uninstall apps properly and let Windows manage its own folders.",
+        "q": "What should I never delete manually?"
+      }
+    ],
+    "intro": "When a Windows drive fills up, updates fail, apps crawl and warnings multiply. Most of the space is usually temporary files, old downloads and a handful of huge folders. This guide reclaims space in a safe order, biggest and safest first.",
+    "need": [
+      "Your Windows PC",
+      "An external drive or cloud storage if you want to move photos and videos"
+    ],
+    "slug": "how-to-free-up-disk-space-windows",
+    "steps": [
+      {
+        "body": "Open Settings, System, Storage. Windows breaks usage into apps, temporary files, documents, pictures and more. Note the two biggest categories; that is where your time pays off.",
+        "title": "See what is using the space"
+      },
+      {
+        "body": "Choose Temporary files, tick Windows Update Cleanup, temporary files, thumbnails and Recycle Bin, then Remove files. Skip Downloads in this list unless you have checked it, because it contains real files you saved.",
+        "title": "Clear temporary files"
+      },
+      {
+        "body": "Back in Storage settings, turn on Storage Sense and set it to delete temporary files and empty the Recycle Bin after 30 days. This stops the same problem returning quietly.",
+        "title": "Turn on Storage Sense"
+      },
+      {
+        "body": "Open File Explorer, go to your user folder and check Downloads, Videos and Documents. Sort by size and move large videos and installers to an external drive or cloud storage, or delete duplicates.",
+        "title": "Hunt the biggest folders"
+      },
+      {
+        "body": "In Settings, Apps, Installed apps, sort by size. Games and old creative suites often hold tens of gigabytes. Uninstall what you have not opened in months; you can reinstall later.",
+        "title": "Uninstall large unused apps"
+      },
+      {
+        "body": "Right-click the Recycle Bin and choose Empty Recycle Bin only after checking nothing in it is needed. Space is not actually freed until you do this.",
+        "title": "Empty the Recycle Bin last"
+      }
+    ],
+    "subcategory": "storage",
+    "time": "15 minutes",
+    "tips": [
+      "Keep at least 15 percent of the drive free for smooth updates.",
+      "Cloud files with on-demand sync show in Explorer without using local space until opened; right-click and choose Free up space to return them to the cloud only."
+    ],
+    "title": "How to Free Up Disk Space on Windows",
+    "troubleshooting": [
+      "Storage numbers look wrong? Restart and check again; Windows recalculates after cleanup tasks finish.",
+      "A folder called Windows.old can be large after a major update. It removes itself after about 10 days, or clear it via Temporary files, Previous Windows installation, once you are sure you will not roll back."
+    ],
+    "thumbnail": "/thumbnails/how-to-free-up-disk-space-windows.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Free Up Disk Space on Windows"
+  },
+  {
+    "category": "windows",
+    "difficulty": "Easy",
+    "excerpt": "Snap two, three or four windows side by side with Snap Layouts and keyboard shortcuts, no extra software needed.",
+    "faqs": [
+      {
+        "a": "Yes. Windows key + Shift + Left or Right arrow moves a window to the next monitor, where you can snap it as usual.",
+        "q": "Can I snap windows across two monitors?"
+      },
+      {
+        "a": "Windows 11 largely does, especially with Snap groups. If windows scatter after undocking, check System, Display, Remember window locations.",
+        "q": "Does Windows remember my layout after sleep?"
+      }
+    ],
+    "intro": "Working with two windows side by side, a document and a browser, a spreadsheet and email, is faster than alt-tabbing all day. Windows Snap makes it a two-second job once you know the shortcuts.",
+    "need": [
+      "Windows 10 or 11",
+      "Two or more open windows"
+    ],
+    "slug": "how-to-split-screen-windows",
+    "steps": [
+      {
+        "body": "Click a window and press Windows key + Left arrow to snap it to the left half, or Windows key + Right arrow for the right half. Windows shows your other open windows; click one to fill the remaining half.",
+        "title": "Snap with the keyboard"
+      },
+      {
+        "body": "Hover over the maximise button of any window and choose a layout: halves, thirds or quarters. Then click the other windows to fill each slot. The group is remembered, so hovering the taskbar icon brings the whole set back.",
+        "title": "Use Snap Layouts on Windows 11"
+      },
+      {
+        "body": "Snap a window left, then press Windows key + Up arrow to move it to the top-left quarter. Repeat for other corners. This suits dashboards and chat apps on larger monitors.",
+        "title": "Make quarter windows"
+      },
+      {
+        "body": "Drag the divider between snapped windows to give one side more room. Both windows resize together and stay snapped.",
+        "title": "Resize the split"
+      },
+      {
+        "body": "Drag the title bar away from the edge, or press Windows key + Up arrow to maximise, and the window returns to floating.",
+        "title": "Unsnap a window"
+      }
+    ],
+    "subcategory": "screenshots-screen",
+    "time": "2 minutes",
+    "tips": [
+      "Windows key + Z opens Snap Layouts from the keyboard on Windows 11.",
+      "On an ultrawide monitor, thirds are often more useful than halves."
+    ],
+    "title": "How to Use Split Screen on Windows",
+    "troubleshooting": [
+      "Snapping not working? Open Settings, System, Multitasking and make sure Snap windows is turned on.",
+      "An app refuses to snap smaller? Some apps have a minimum width; give that side more space or use a different layout."
+    ],
+    "thumbnail": "/thumbnails/how-to-split-screen-windows.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Use Split Screen on Windows"
+  },
+  {
+    "category": "macos",
+    "difficulty": "Easy",
+    "excerpt": "The three Mac screenshot shortcuts, where files land, and how to record your screen with the same tool.",
+    "faqs": [
+      {
+        "a": "By default, the Desktop, named with the date and time. Change it in the Command + Shift + 5 toolbar under Options.",
+        "q": "Where do Mac screenshots save?"
+      },
+      {
+        "a": "Press Command + Shift + 5 and choose Record Entire Screen or Record Selected Portion, then Stop from the menu bar when finished.",
+        "q": "How do I record my Mac screen?"
+      }
+    ],
+    "intro": "macOS screenshot shortcuts are quick once memorised, and the floating thumbnail makes annotating and sharing painless. Here is the full set, including screen recording.",
+    "need": [
+      "A Mac running a recent macOS version"
+    ],
+    "slug": "how-to-take-a-screenshot-on-mac",
+    "steps": [
+      {
+        "body": "Press Command + Shift + 3. You will hear a shutter sound and a thumbnail appears in the bottom-right corner. The file saves to your Desktop unless you changed the location.",
+        "title": "Capture the whole screen"
+      },
+      {
+        "body": "Press Command + Shift + 4, then drag over the area you want. Hold Space after starting the drag to move the selection, and press Escape to cancel.",
+        "title": "Capture a selected area"
+      },
+      {
+        "body": "Press Command + Shift + 4, then Space, then click the window. This captures just that window with a neat shadow. Hold Option while clicking to capture without the shadow.",
+        "title": "Capture one window cleanly"
+      },
+      {
+        "body": "Press Command + Shift + 5 for the full toolbar: capture options, screen recording, a timer, and Options to choose where files save, including copying straight to the clipboard.",
+        "title": "Open the screenshot toolbar"
+      },
+      {
+        "body": "Click the floating thumbnail before it disappears to open Markup. Draw, add text or crop, then share or save. If you ignore the thumbnail, the file saves automatically.",
+        "title": "Annotate and share"
+      }
+    ],
+    "subcategory": "screenshots-screen",
+    "time": "2 minutes",
+    "tips": [
+      "Add Control to any shortcut, for example Control + Command + Shift + 4, to copy to the clipboard instead of saving a file.",
+      "Change the save folder in the Command + Shift + 5 toolbar under Options, so screenshots stop cluttering your Desktop."
+    ],
+    "title": "How to Take a Screenshot on a Mac",
+    "troubleshooting": [
+      "Shortcuts doing nothing? Check System Settings, Keyboard, Keyboard Shortcuts, Screenshots to confirm they are enabled.",
+      "Screenshot of a video is black? Some streaming services block capture. Use a photo of the screen only if the content licence allows it."
+    ],
+    "thumbnail": "/thumbnails/how-to-take-a-screenshot-on-mac.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Take a Screenshot on a Mac"
+  },
+  {
+    "category": "macos",
+    "difficulty": "Easy",
+    "excerpt": "Read the macOS Storage breakdown, clear the big wins safely and stop the drive filling up again.",
+    "faqs": [
+      {
+        "a": "Generally yes for app caches, but the gains are small and apps rebuild them. Prefer the Storage settings recommendations.",
+        "q": "Is it safe to delete cache folders manually?"
+      },
+      {
+        "a": "macOS counts purgeable space differently in different places. The Storage settings figure is the one to trust.",
+        "q": "Why does available space differ between screens?"
+      }
+    ],
+    "intro": "Macs warn you late and vaguely when storage runs out. The Storage settings page tells the real story, and a few categories usually hold almost all the reclaimable space. Work through them in order.",
+    "need": [
+      "Your Mac",
+      "External drive or iCloud storage if moving photos and videos"
+    ],
+    "slug": "how-to-free-up-storage-on-mac",
+    "steps": [
+      {
+        "body": "Open System Settings, General, Storage. Wait for the bar to finish calculating, then note the biggest categories: usually Applications, Documents or macOS and System Data.",
+        "title": "Open the storage breakdown"
+      },
+      {
+        "body": "macOS suggests actions such as Store in iCloud, Optimise Storage and Empty Trash Automatically. Optimise Storage removes watched films and old attachments locally while keeping them in iCloud.",
+        "title": "Use the built-in recommendations"
+      },
+      {
+        "body": "Choose Documents, then Large Files, and sort by size. Old installers, disk images and forgotten video exports are common. Delete or move what you no longer need.",
+        "title": "Review large files"
+      },
+      {
+        "body": "In the Applications section, sort by size and delete apps you do not use by dragging them to the Trash from Finder, Applications. Empty the Trash afterwards to actually free the space.",
+        "title": "Remove unused applications"
+      },
+      {
+        "body": "Sort your Downloads folder by size and clear old installers. Then empty the Trash, including checking that external drives are connected so their Trash empties too.",
+        "title": "Clear downloads and the Trash"
+      },
+      {
+        "body": "Restart the Mac and revisit Storage settings. Some space, especially caches and snapshots, only releases after a restart.",
+        "title": "Restart and recheck"
+      }
+    ],
+    "subcategory": "storage",
+    "time": "15 minutes",
+    "tips": [
+      "System Data looks huge but is mostly caches and snapshots macOS manages itself; it shrinks when space is needed. Do not delete system folders by hand.",
+      "Keep around 10 to 15 percent of the drive free so updates and memory swap have room."
+    ],
+    "title": "How to Free Up Storage on a Mac",
+    "troubleshooting": [
+      "Space not freed after deleting? Empty the Trash, then restart. Time Machine local snapshots also release space automatically under pressure.",
+      "Photos taking the most space? Turn on iCloud Photos with Optimise Mac Storage in Photos settings, and wait for the first sync on Wi-Fi."
+    ],
+    "thumbnail": "/thumbnails/how-to-free-up-storage-on-mac.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Free Up Storage on a Mac"
+  },
+  {
+    "category": "macos",
+    "difficulty": "Easy",
+    "excerpt": "Put two Mac apps side by side in full screen, resize the split and swap sides without losing your place.",
+    "faqs": [
+      {
+        "a": "Yes, each display can have its own Split View space. Drag windows between displays in Mission Control.",
+        "q": "Can I use Split View with an external monitor?"
+      },
+      {
+        "a": "Drag one window by its title bar toward the other side until they exchange places.",
+        "q": "How do I swap the two sides?"
+      }
+    ],
+    "intro": "Split View fills your Mac screen with two apps side by side, ideal for writing beside research or comparing documents. It takes one hover and two clicks once you know where it hides.",
+    "need": [
+      "A Mac with two apps open"
+    ],
+    "slug": "how-to-use-split-view-mac",
+    "steps": [
+      {
+        "body": "Move your pointer over the green maximise button at the top-left of a window. A menu appears with tiling options in recent macOS versions.",
+        "title": "Hover the green button"
+      },
+      {
+        "body": "Choose Tile Window to Left of Screen or the right equivalent. The window fills that half and your other windows appear as thumbnails on the empty side.",
+        "title": "Choose a side"
+      },
+      {
+        "body": "Click the window you want on the other side. Both apps now share the screen in their own full-screen space.",
+        "title": "Pick the second app"
+      },
+      {
+        "body": "Drag the vertical divider in the middle to give one app more width. Drag it far enough and the other app tucks away until you hover its edge.",
+        "title": "Adjust the split"
+      },
+      {
+        "body": "Move the pointer to the top of the screen to reveal the window buttons, then click the green button on either app to return it to a normal window.",
+        "title": "Exit Split View"
+      }
+    ],
+    "subcategory": "screenshots-screen",
+    "time": "2 minutes",
+    "tips": [
+      "Drag a window to the left or right edge of the screen to tile it without full screen, which many people prefer for quick side-by-side work.",
+      "Mission Control, with a three-finger swipe up, shows your Split View spaces alongside desktops."
+    ],
+    "title": "How to Use Split View on a Mac",
+    "troubleshooting": [
+      "No tiling menu on hover? Hold Option while hovering the green button on older macOS versions, or check System Settings, Desktop and Dock, tiling options.",
+      "An app will not enter Split View? Some apps do not support full screen. Use edge tiling instead."
+    ],
+    "thumbnail": "/thumbnails/how-to-use-split-view-mac.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Use Split View on a Mac"
+  },
+  {
+    "category": "android",
+    "difficulty": "Easy",
+    "excerpt": "Clear one app cache safely, know the difference between cache and data, and fix apps that misbehave after updates.",
+    "faqs": [
+      {
+        "a": "No. Cache is temporary working files. Photos and messages live in app data or your gallery, which clearing cache does not touch.",
+        "q": "Does clearing cache delete photos or messages?"
+      },
+      {
+        "a": "Only when an app misbehaves or space is tight. Routine clearing just makes apps rebuild files and use more data.",
+        "q": "How often should I clear cache?"
+      }
+    ],
+    "intro": "Clearing cache is the classic Android fix for a misbehaving app, and it is safe: cache is temporary files the app rebuilds. Clearing data is different and signs you out. This guide keeps you on the safe side of that line. Menu names vary slightly by brand.",
+    "need": [
+      "Your Android phone or tablet"
+    ],
+    "slug": "how-to-clear-cache-android",
+    "steps": [
+      {
+        "body": "Open Settings, then Apps, then See all apps. Find and tap the app that is misbehaving or using too much space.",
+        "title": "Open app settings"
+      },
+      {
+        "body": "Tap Storage and cache. You will see the app size, user data and cache size listed separately.",
+        "title": "Open storage options"
+      },
+      {
+        "body": "Tap Clear cache. This removes temporary files only. Your account, settings and saved content stay untouched, though the app may load a little slower the first time afterwards.",
+        "title": "Clear the cache only"
+      },
+      {
+        "body": "Clear storage, sometimes labelled Clear data, resets the app completely and signs you out. Use it only when clearing cache did not help and you know your login details.",
+        "title": "Know when to clear data"
+      },
+      {
+        "body": "Browsers, social and video apps build the largest caches. Check the biggest few under Settings, Storage if space is your goal.",
+        "title": "Repeat for heavy apps"
+      }
+    ],
+    "subcategory": "storage-cache",
+    "time": "3 minutes",
+    "tips": [
+      "There is no single clear-all-cache button on modern Android, and cleaner apps mostly add ads. Per-app clearing is the reliable route.",
+      "If an app cache grows back to gigabytes within days, check its in-app download and offline settings."
+    ],
+    "title": "How to Clear Cache on Android",
+    "troubleshooting": [
+      "Clear cache greyed out? The app is probably running or is a system component. Close it from Recents and try again.",
+      "App still broken after clearing cache and data? Update it, restart the phone, then reinstall as a last resort."
+    ],
+    "thumbnail": "/thumbnails/how-to-clear-cache-android.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Clear Cache on Android"
+  },
+  {
+    "slug": "how-to-take-a-screenshot-on-android",
+    "title": "How to Take a Screenshot on Android",
+    "category": "android",
+    "subcategory": "screen-capture",
+    "excerpt": "Button combos, gestures, scrolling screenshots and screen recording on Samsung, Pixel and other Android phones.",
+    "intro": "Every Android phone can screenshot with the same basic button combo, and most add gestures and scrolling capture on top. Here is the universal method plus the extras worth knowing.",
+    "need": [
+      "Your Android phone or tablet"
+    ],
+    "time": "2 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Use the button combo",
+        "body": "Press Power and Volume Down at the same time and release quickly. The screen flashes and a thumbnail appears with Share, Edit and, on many phones, Capture more options."
+      },
+      {
+        "title": "Capture a scrolling screenshot",
+        "body": "After taking a screenshot of a long page or chat, tap Capture more or the down-arrow icon on the thumbnail. Repeat to extend the image, then tap Done. Samsung calls this Scroll capture."
+      },
+      {
+        "title": "Try the gesture",
+        "body": "On Pixel phones, swipe up from the bottom to open Recents and tap Screenshot under the app card. On Samsung, palm swipe across the screen works if enabled in Settings, Advanced features, Motions and gestures."
+      },
+      {
+        "title": "Record your screen",
+        "body": "Swipe down twice to open Quick Settings and tap Screen record. Choose whether to include microphone audio, then start. Stop from the notification shade when finished."
+      },
+      {
+        "title": "Find and edit your screenshots",
+        "body": "Screenshots save to your gallery in a Screenshots album. Open one to crop, draw or blur private details before sharing."
+      }
+    ],
+    "tips": [
+      "Holding the buttons too long opens the power menu instead; a quick press and release is the trick.",
+      "Some banking and streaming apps block screenshots on purpose. A black image or error message there is expected."
+    ],
+    "troubleshooting": [
+      "Buttons not working? Check Settings, Accessibility for a screenshot shortcut, or use the Recents method on Pixel.",
+      "Scrolling capture missing? It only appears in apps with scrollable content, not on the home screen."
+    ],
+    "faqs": [
+      {
+        "q": "Where are Android screenshots saved?",
+        "a": "In your gallery app, usually in an album called Screenshots, stored in Pictures, Screenshots."
+      },
+      {
+        "q": "Can I screenshot a private chat?",
+        "a": "Technically yes in most apps, but respect the other person. Some apps notify the sender when you screenshot disappearing messages."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-take-a-screenshot-on-android.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Take a Screenshot on Android"
+  },
+  {
+    "slug": "how-to-free-up-storage-android",
+    "title": "How to Free Up Storage on Android",
+    "category": "android",
+    "subcategory": "storage-cache",
+    "excerpt": "Find what fills your Android storage and reclaim space from apps, downloads, photos and messaging media.",
+    "intro": "Android storage fills quietly: messaging media, offline videos, app caches and forgotten downloads. The storage settings page shows the culprits. Work from biggest to smallest for the fastest relief.",
+    "need": [
+      "Your Android phone",
+      "Cloud storage or a computer if moving photos"
+    ],
+    "time": "15 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Open the storage breakdown",
+        "body": "Open Settings, Storage. Android shows apps, images, videos, audio and other categories. Tap each large category to see the biggest items inside it."
+      },
+      {
+        "title": "Use Free up space suggestions",
+        "body": "Many phones offer a Free up space button that surfaces backed-up photos, large files and unused apps. Review each suggestion before confirming; suggestions are helpful but not perfect."
+      },
+      {
+        "title": "Clear heavy app caches",
+        "body": "Under Apps, sort by size and clear cache for the largest few, especially browsers and social apps. This is safe and can return gigabytes."
+      },
+      {
+        "title": "Tame messaging media",
+        "body": "Chat apps often auto-download every photo and video. In the app settings, turn off media auto-download on mobile data and delete old group media you no longer need."
+      },
+      {
+        "title": "Move photos to the cloud",
+        "body": "With Google Photos backup on, use Free up space in the app to remove local copies of already backed-up photos. Confirm the backup shows complete before deleting anything."
+      },
+      {
+        "title": "Remove offline downloads",
+        "body": "Check video, music and podcast apps for downloaded episodes and films. These are designed to be temporary and are easy to re-download."
+      }
+    ],
+    "tips": [
+      "A microSD card, if your phone supports one, suits photos and media; keep apps on internal storage for speed.",
+      "Empty the gallery trash too; deleted photos often sit there for 30 days still using space."
+    ],
+    "troubleshooting": [
+      "Storage still full after deleting? Restart the phone; Android sometimes recalculates slowly. Also empty trash in your gallery and Files apps.",
+      "System category huge? It includes the operating system itself and cannot be trimmed. Focus on apps and media instead."
+    ],
+    "faqs": [
+      {
+        "q": "Is it safe to delete the Other or System files?",
+        "a": "Do not delete system files manually. Use the storage tools Android provides, which know what is safe."
+      },
+      {
+        "q": "Why does storage fill again so fast?",
+        "a": "Usually auto-downloaded media and offline content. Turning off auto-downloads slows the refill dramatically."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-free-up-storage-android.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Free Up Storage on Android"
+  },
+  {
+    "slug": "how-to-use-split-screen-android",
+    "title": "How to Use Split Screen on Android",
+    "category": "android",
+    "subcategory": "screen-capture",
+    "excerpt": "Run two apps at once on Android: video and notes, chat and browser, with the divider tricks that make it useful.",
+    "intro": "Split screen turns one Android phone into two half-screens, handy for copying between apps or watching while you chat. Not every app supports it, but most major ones do.",
+    "need": [
+      "An Android phone or tablet",
+      "Two apps that support split screen"
+    ],
+    "time": "2 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Open the first app",
+        "body": "Open one of the apps you want, then swipe up and hold, or tap the square button, to open the Recents overview."
+      },
+      {
+        "title": "Choose split screen",
+        "body": "Tap the app icon above its card and choose Split screen. The app docks to the top half and your home screen or app list appears below."
+      },
+      {
+        "title": "Pick the second app",
+        "body": "Tap the second app. It fills the bottom half. Both apps are now live and usable."
+      },
+      {
+        "title": "Resize or swap",
+        "body": "Drag the divider bar in the middle to give one app more room. Drag it fully to one edge to return to a single app."
+      },
+      {
+        "title": "Exit split screen",
+        "body": "Drag the divider to the top or bottom edge, or press Home and reopen one app normally."
+      }
+    ],
+    "tips": [
+      "On Samsung phones, the Edge panel app pairs feature launches two apps in split screen with one tap.",
+      "Tablets and foldables make split screen far more comfortable; on small phones it suits quick copy-and-paste jobs."
+    ],
+    "troubleshooting": [
+      "No Split screen option on the app card? That app does not support it. Banking and some video apps opt out.",
+      "Second app keeps closing? Some apps pause when not focused; that is the app deciding, not a fault."
+    ],
+    "faqs": [
+      {
+        "q": "Can I use three apps at once?",
+        "a": "On some Samsung tablets and foldables, yes, with two split apps plus a pop-up window. Most phones stop at two."
+      },
+      {
+        "q": "Does split screen drain battery faster?",
+        "a": "Slightly, since two apps stay active, but for short tasks the difference is minor."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-use-split-screen-android.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Use Split Screen on Android"
+  },
+  {
+    "slug": "how-to-clear-cache-iphone",
+    "title": "How to Clear Cache on iPhone",
+    "category": "iphone-ios",
+    "subcategory": "storage",
+    "excerpt": "iPhones have no single clear-cache button. Here is what actually works: Safari data, offloading apps and the honest limits.",
+    "intro": "Unlike Android, iOS does not offer a per-app clear cache button. What you can do is clear Safari website data, offload apps while keeping their data, and remove and reinstall the worst offenders. Here is the honest toolkit.",
+    "need": [
+      "Your iPhone or iPad"
+    ],
+    "time": "5 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Check what is using space",
+        "body": "Open Settings, General, iPhone Storage. Apps are listed by size, split into the app itself and its documents and data. The data portion is where cache hides."
+      },
+      {
+        "title": "Clear Safari website data",
+        "body": "Open Settings, Apps, Safari, then Clear History and Website Data. Note this signs you out of websites and clears history on all devices using the same iCloud account."
+      },
+      {
+        "title": "Offload unused apps",
+        "body": "In iPhone Storage, tap an app and choose Offload App. The app is removed but its documents and data stay, so reinstalling later restores everything. Turn on Offload Unused Apps to automate this."
+      },
+      {
+        "title": "Reinstall a bloated app",
+        "body": "For an app whose data has ballooned, such as a social app with gigabytes of cache, delete it and reinstall from the App Store. Make sure anything important is in your account or backed up first, because local data goes with it."
+      },
+      {
+        "title": "Restart to release temporary files",
+        "body": "Restart the iPhone. iOS clears some temporary files on restart and during updates, which is why storage sometimes frees itself overnight."
+      }
+    ],
+    "tips": [
+      "Streaming apps let you delete downloads inside the app; that is usually bigger than any cache.",
+      "Messages attachments hide under iPhone Storage, Messages. Review large attachments there before deleting conversations."
+    ],
+    "troubleshooting": [
+      "System Data enormous? It is caches, logs and update files iOS manages itself. It shrinks when space is needed; a restart and an iOS update help most.",
+      "Storage did not change after clearing Safari? Safari data is often small. The big wins are usually photos, messages and app data."
+    ],
+    "faqs": [
+      {
+        "q": "Is there a hidden clear-all-cache trick?",
+        "a": "No reliable one. Apps promising to clean your iPhone mostly cannot access other apps data due to iOS sandboxing."
+      },
+      {
+        "q": "Will offloading delete my app data?",
+        "a": "No. Offloading keeps documents and data and removes only the app itself. The icon stays with a download symbol."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-clear-cache-iphone.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Clear Cache on iPhone"
+  },
+  {
+    "slug": "how-to-take-a-screenshot-on-iphone",
+    "title": "How to Take a Screenshot on iPhone",
+    "category": "iphone-ios",
+    "subcategory": "screen-capture",
+    "excerpt": "Button combos for every iPhone model, full-page capture in Safari, markup and screen recording.",
+    "intro": "iPhone screenshots take one button combo, and the thumbnail editor makes cropping and marking up fast. Full-page capture in Safari is the feature most people never find.",
+    "need": [
+      "Your iPhone or iPad"
+    ],
+    "time": "2 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Use the button combo",
+        "body": "On iPhones with Face ID, press Side button and Volume Up together and release. On iPhones with a Home button, press Home and Side, or Home and Top on older models. The screen flashes and a thumbnail appears."
+      },
+      {
+        "title": "Capture a full page",
+        "body": "In Safari, take a screenshot, tap the thumbnail, then choose Full Page at the top. Scroll the preview to check the whole page, then save as a PDF to Files."
+      },
+      {
+        "title": "Mark up and share",
+        "body": "Tap the thumbnail to crop, draw, add text or a signature. Use the share icon to send it, or Done to save to Photos or delete the capture."
+      },
+      {
+        "title": "Record your screen",
+        "body": "Open Control Centre and tap the record button, a circle inside a circle. Long-press it to include microphone audio. Stop from the red status bar or Control Centre."
+      },
+      {
+        "title": "Add a tap shortcut",
+        "body": "In Settings, Accessibility, Touch, Back Tap, assign Screenshot to double or triple tap on the back of the phone. Handy when buttons are awkward."
+      }
+    ],
+    "tips": [
+      "Screenshots save to Photos in a Screenshots album, which makes them easy to clear out later.",
+      "If the thumbnail annoys you, swipe it left to dismiss; the screenshot still saves."
+    ],
+    "troubleshooting": [
+      "Buttons triggering Siri or the power menu? Press both buttons at the same instant and release quickly; holding invites the other actions.",
+      "No record button in Control Centre? Add it in Settings, Control Centre."
+    ],
+    "faqs": [
+      {
+        "q": "How do I screenshot on iPad?",
+        "a": "Top button plus Volume Up on Face ID models, or Home plus Top on models with a Home button. Apple Pencil users can swipe up from a bottom corner."
+      },
+      {
+        "q": "Can I screenshot a FaceTime call?",
+        "a": "Yes, though the other person may see it happen. Always ask before sharing images of other people."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-take-a-screenshot-on-iphone.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Take a Screenshot on iPhone"
+  },
+  {
+    "slug": "how-to-back-up-iphone-photos",
+    "title": "How to Back Up iPhone Photos Safely",
+    "category": "iphone-ios",
+    "subcategory": "photos-backup",
+    "excerpt": "iCloud Photos, computer copies and the checks that prove your backup actually worked before you delete anything.",
+    "intro": "Photos are the one thing on a phone that cannot be replaced. A real backup is automatic, complete and verified. This guide sets up iCloud Photos properly and shows how to keep a second copy for safety.",
+    "need": [
+      "Your iPhone",
+      "Wi-Fi for the first backup",
+      "Enough iCloud storage or a computer with space"
+    ],
+    "time": "10 minutes plus upload time",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Turn on iCloud Photos",
+        "body": "Open Settings, tap your name, iCloud, Photos, and turn on Sync this iPhone. Choose Optimise iPhone Storage if space is tight; full originals live in iCloud and smaller versions stay on the phone."
+      },
+      {
+        "title": "Check your iCloud storage",
+        "body": "In Settings, your name, iCloud, see how much storage you have and use. The free tier fills quickly with photos; if backup pauses for space, it is not backing up."
+      },
+      {
+        "title": "Verify the upload finished",
+        "body": "Open Photos, tap your profile picture or scroll to the bottom of the Library. It shows sync status. Wait until it says Synced with iCloud before deleting anything anywhere."
+      },
+      {
+        "title": "Keep a second copy",
+        "body": "Connect the iPhone to a computer and copy photos, or use a second cloud service. Two copies in different places protect against account problems as well as phone loss."
+      },
+      {
+        "title": "Test a restore mentally",
+        "body": "Sign in to iCloud.com on a computer and confirm your recent photos appear there. If you can see them without the phone, the backup is real."
+      }
+    ],
+    "tips": [
+      "Deleting a photo with iCloud Photos on deletes it everywhere. The Recently Deleted album holds it for 30 days as a safety net.",
+      "Back up before any iOS update, repair or phone upgrade, and verify completion first."
+    ],
+    "troubleshooting": [
+      "Sync stuck for days? Stay on Wi-Fi and power overnight, check iCloud storage, and update iOS. Large libraries take time on slow connections.",
+      "Photos missing on iCloud.com? Confirm you are signed in with the same Apple Account on both."
+    ],
+    "faqs": [
+      {
+        "q": "Is iCloud backup the same as iCloud Photos?",
+        "a": "No. iCloud Backup covers device settings and app data; iCloud Photos syncs your library. With Photos on, photos are excluded from device backup because they are already in iCloud."
+      },
+      {
+        "q": "What happens if I cancel iCloud storage?",
+        "a": "Download your originals first. After cancellation, if your library exceeds the free space, syncing stops and you risk losing access over time."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-back-up-iphone-photos.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Back Up iPhone Photos Safely"
+  },
+  {
+    "slug": "how-to-free-up-storage-iphone",
+    "title": "How to Free Up Storage on iPhone",
+    "category": "iphone-ios",
+    "subcategory": "storage",
+    "excerpt": "The iPhone Storage screen, message attachments, offloading and photo optimisation, in the order that frees the most.",
+    "intro": "A full iPhone cannot update, back up or take photos, usually at the worst moment. The storage screen shows exactly where space went. These steps free the most space with the least regret.",
+    "need": [
+      "Your iPhone",
+      "Wi-Fi if optimising photos to iCloud"
+    ],
+    "time": "15 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Read the storage screen",
+        "body": "Open Settings, General, iPhone Storage. Wait for it to calculate, then look at the recommendations and the largest apps. Photos, Messages and a few apps usually dominate."
+      },
+      {
+        "title": "Optimise photos",
+        "body": "With iCloud Photos on, choose Optimise iPhone Storage in Settings, your name, iCloud, Photos. Originals stay in iCloud; the phone keeps smaller versions and downloads full quality on demand."
+      },
+      {
+        "title": "Review message attachments",
+        "body": "In iPhone Storage, tap Messages and review large attachments and conversations. Years of videos hide here. Delete the big ones you no longer need."
+      },
+      {
+        "title": "Offload unused apps",
+        "body": "Enable Offload Unused Apps in the recommendations, or offload individual apps. Data stays, the app itself goes, and one tap restores it."
+      },
+      {
+        "title": "Clear downloads in streaming apps",
+        "body": "Open video, music and podcast apps and delete downloaded content you have watched or heard. This is often several gigabytes."
+      },
+      {
+        "title": "Empty Recently Deleted",
+        "body": "In Photos, Albums, Recently Deleted, delete permanently to release space now instead of in 30 days, once you are sure."
+      }
+    ],
+    "tips": [
+      "Keep a few gigabytes free so iOS updates and backups never fail for space.",
+      "Review storage monthly; five minutes prevents the storage full emergency."
+    ],
+    "troubleshooting": [
+      "Space freed then vanished? Optimised photos re-download when viewed on Wi-Fi. That is normal; the system manages it under pressure.",
+      "System Data huge and growing? Restart, update iOS, and give it a day. Persistent extreme cases may need a backup and restore."
+    ],
+    "faqs": [
+      {
+        "q": "Does deleting photos free space immediately?",
+        "a": "Only after emptying Recently Deleted, or after 30 days automatically."
+      },
+      {
+        "q": "Should I buy more iCloud storage or delete?",
+        "a": "If photos are the bulk and you value them, storage is the honest fix. Delete duplicates and junk either way."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-free-up-storage-iphone.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Free Up Storage on iPhone"
+  },
+  {
+    "slug": "how-to-fix-wifi-that-keeps-dropping",
+    "title": "How to Fix Wi-Fi That Keeps Dropping",
+    "category": "internet-wifi",
+    "subcategory": "fix-connection",
+    "excerpt": "A calm order of checks for Wi-Fi that disconnects: restart properly, rule out one device, fix placement and interference.",
+    "intro": "Wi-Fi that drops every few minutes is maddening, and random tweaking rarely fixes it. The trick is isolating whether the problem is one device, your router, or the internet connection itself, then fixing that layer.",
+    "need": [
+      "Access to your router",
+      "A second device to compare"
+    ],
+    "time": "20 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Restart modem and router properly",
+        "body": "Unplug both, wait 30 seconds, plug the modem in first and let its lights settle, then plug in the router and wait two minutes. This clears stuck states that a quick reboot misses."
+      },
+      {
+        "title": "Check if it is one device or all",
+        "body": "When the drop happens, check another phone or laptop immediately. If only one device drops, the problem lives on that device: forget the network and rejoin, update its software, and check power-saving settings."
+      },
+      {
+        "title": "Move closer and test",
+        "body": "Use the device in the same room as the router for an hour. If drops stop, it is a signal problem: walls, floors and distance, not a broken connection."
+      },
+      {
+        "title": "Reduce interference",
+        "body": "Keep the router away from microwaves, cordless phone bases, baby monitors and thick metal. Raise it off the floor and out of cabinets. Small moves make real differences."
+      },
+      {
+        "title": "Split or steer the bands",
+        "body": "5 GHz is faster but shorter range; 2.4 GHz reaches further. If devices cling to a weak 5 GHz signal, giving the bands separate names lets you choose deliberately per room."
+      },
+      {
+        "title": "Update router firmware",
+        "body": "Open the router admin page or app and install firmware updates. Manufacturers fix drop-out bugs this way, and updates also patch security holes."
+      },
+      {
+        "title": "Check with your provider",
+        "body": "If wired devices also drop, or the modem lights show loss of signal, it is a line or provider problem. Report it with times of drops; that evidence speeds up their fix."
+      }
+    ],
+    "tips": [
+      "Note the time of each drop for a day. Patterns, such as evenings only, point to congestion or interference.",
+      "A mesh system fixes dead zones in larger homes better than one powerful router in a corner."
+    ],
+    "troubleshooting": [
+      "Drops only during video calls? That can be upload saturation from cloud backups. Pause backups during calls or enable quality of service if your router offers it.",
+      "One room always bad? Test with the door open and the router raised; if still bad, a mesh node or wired access point is the honest fix."
+    ],
+    "faqs": [
+      {
+        "q": "How often should I restart my router?",
+        "a": "Only when problems appear. A healthy router runs for months. Repeated drops after restarts mean a deeper cause."
+      },
+      {
+        "q": "Will a new router fix dropping Wi-Fi?",
+        "a": "If yours is many years old or provided free long ago, often yes. But placement and interference fixes are free; try them first."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-fix-wifi-that-keeps-dropping.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Fix Wi-Fi That Keeps Dropping"
+  },
+  {
+    "slug": "how-to-restart-your-router-properly",
+    "title": "How to Restart Your Router Properly",
+    "category": "internet-wifi",
+    "subcategory": "fix-connection",
+    "excerpt": "The right order, the right wait times, and why the reset button is not the same as a restart.",
+    "intro": "Restarting a router fixes a surprising share of internet problems, but the quick unplug-and-replug often fails because the modem and router need to come back in sequence. Here is the reliable method.",
+    "need": [
+      "Physical access to modem and router",
+      "Five minutes of downtime"
+    ],
+    "time": "5 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Know which box is which",
+        "body": "The modem connects to the wall line or fibre; the router provides Wi-Fi. Some homes have one combined box. If two boxes, the modem is the one wired to the wall socket."
+      },
+      {
+        "title": "Unplug both",
+        "body": "Unplug power from router first, then modem. Wait a full 30 seconds. This lets capacitors discharge and connections fully close at the provider end."
+      },
+      {
+        "title": "Power the modem first",
+        "body": "Plug the modem back in and wait until its lights stop blinking and settle, usually one to two minutes. Do not rush this step."
+      },
+      {
+        "title": "Power the router",
+        "body": "Plug the router in and wait two minutes for Wi-Fi networks to appear and stabilise. Then reconnect your devices and test."
+      },
+      {
+        "title": "Test wired if possible",
+        "body": "If problems persist, plug a laptop into the router with a cable. Fast wired but slow Wi-Fi means a wireless issue; slow both ways means line or provider."
+      }
+    ],
+    "tips": [
+      "Never press the pinhole reset button for a simple restart; that factory-resets your Wi-Fi name, password and settings.",
+      "Label the plugs once, and future restarts take seconds."
+    ],
+    "troubleshooting": [
+      "Lights stay red or blinking after 10 minutes? Check cables are fully seated, then contact your provider; the line may be down.",
+      "Wi-Fi name changed after restart? Someone pressed reset, or the router was replaced. Reconfigure from the sticker details on the box."
+    ],
+    "faqs": [
+      {
+        "q": "Restart versus reboot versus reset?",
+        "a": "Restart and reboot mean the same power cycle. Reset means factory settings and should be a last resort."
+      },
+      {
+        "q": "Can I restart from the router app?",
+        "a": "Yes for the router, but a full power cycle including the modem fixes more. Use the app for convenience, plugs for stubborn problems."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-restart-your-router-properly.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Restart Your Router Properly"
+  },
+  {
+    "slug": "how-to-find-your-wifi-password",
+    "title": "How to Find Your Wi-Fi Password",
+    "category": "internet-wifi",
+    "subcategory": "passwords-security",
+    "excerpt": "Recover a saved Wi-Fi password from Windows, Mac, Android or iPhone, or find the default on the router label.",
+    "intro": "You need the Wi-Fi password for a new device or a guest, and nobody remembers it. If any of your devices is already connected, the password is saved there and can be revealed safely.",
+    "need": [
+      "A device already connected to the network, or the router label"
+    ],
+    "time": "3 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Check the router label first",
+        "body": "If the password was never changed, it is printed on a sticker on the router, often labelled Wi-Fi key, WPA key or password. Photograph it for your records."
+      },
+      {
+        "title": "Reveal it on Windows",
+        "body": "Open Settings, Network and internet, Wi-Fi, your network, then View Wi-Fi security key. Windows asks you to confirm, then shows the password. Older versions show it under the network properties."
+      },
+      {
+        "title": "Reveal it on a Mac",
+        "body": "Open System Settings, Wi-Fi, click the three dots beside your network and choose Copy Password, or open the Passwords app and search for the network name. Authenticate with Touch ID or your Mac password."
+      },
+      {
+        "title": "Reveal it on Android",
+        "body": "Open Settings, Network and internet, Internet, tap your network, then Share. After fingerprint or PIN confirmation, the password shows under the QR code."
+      },
+      {
+        "title": "Reveal it on iPhone",
+        "body": "Open Settings, Wi-Fi, tap the info icon beside your network, then tap the Password field and authenticate with Face ID to reveal it."
+      },
+      {
+        "title": "Share by QR code instead",
+        "body": "Android and iPhone can show a QR code guests scan to join without typing. It is faster and avoids spelling mistakes."
+      }
+    ],
+    "tips": [
+      "Store the password in your password manager once found, so this hunt happens once.",
+      "If you change the password, every device must rejoin. Plan it for a quiet moment."
+    ],
+    "troubleshooting": [
+      "Password field missing? You may not be connected to that network currently, or the device is too old. Connect first, then look.",
+      "Label password does not work? It was changed at some point. Use a connected device method, or reset the router as a last resort."
+    ],
+    "faqs": [
+      {
+        "q": "Can I find the password without any connected device?",
+        "a": "Only from the router label if unchanged, or by logging into the router admin page with its admin password. Otherwise a factory reset is the remaining route."
+      },
+      {
+        "q": "Is sharing the QR code safe?",
+        "a": "It shares full network access, same as the password. For regular guests, a guest network keeps your main devices separate."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-find-your-wifi-password.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Find Your Wi-Fi Password"
+  },
+  {
+    "slug": "how-to-improve-wifi-signal-at-home",
+    "title": "How to Improve Wi-Fi Signal at Home",
+    "category": "internet-wifi",
+    "subcategory": "speed-signal",
+    "excerpt": "Router placement, band choice and when mesh is worth it: the changes that actually strengthen home Wi-Fi.",
+    "intro": "Wi-Fi signal is radio, and homes are full of things that block radio: brick, concrete, metal, water in pipes and fish tanks. Placement beats power almost every time. Start free, spend only if needed.",
+    "need": [
+      "Access to move your router",
+      "A phone to test signal room by room"
+    ],
+    "time": "20 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Move the router central and high",
+        "body": "Place the router near the centre of the home, raised on a shelf, out of cabinets and away from the floor. A router in a corner wastes half its signal outside the house."
+      },
+      {
+        "title": "Avoid signal killers",
+        "body": "Keep distance from microwaves, thick masonry, metal doors, mirrors and large appliances. Even a metre of separation from a microwave helps during cooking."
+      },
+      {
+        "title": "Use the right band per room",
+        "body": "Near the router, 5 GHz gives the fastest speeds. Through several walls, 2.4 GHz often holds a steadier connection. If your router merges bands, it should steer automatically; if not, choose manually."
+      },
+      {
+        "title": "Test room by room",
+        "body": "Walk the home with a speed test in each room, same time of day. Note dead zones rather than guessing. Two bars with stable video beats full bars that drop."
+      },
+      {
+        "title": "Consider mesh for larger homes",
+        "body": "If dead zones remain after placement fixes, a mesh system with nodes in problem areas is the reliable upgrade. Place nodes halfway between router and dead zone, not inside the dead zone itself."
+      },
+      {
+        "title": "Wire what you can",
+        "body": "TVs, consoles and desktop PCs near the router do better on a cable, freeing Wi-Fi capacity for phones and laptops."
+      }
+    ],
+    "tips": [
+      "Router antennas, if adjustable, work best with one vertical and one horizontal for mixed device orientations.",
+      "Neighbours networks crowd 2.4 GHz in flats; 5 GHz usually has cleaner air."
+    ],
+    "troubleshooting": [
+      "Fast near router, unusable two rooms away? That is range, not speed. Placement or mesh, not a faster internet plan, is the fix.",
+      "Signal strong but speeds low everywhere? Test wired speed; if wired is also low, talk to your provider."
+    ],
+    "faqs": [
+      {
+        "q": "Do Wi-Fi boosters and extenders help?",
+        "a": "Cheap extenders often halve speed and add confusion. Mesh systems are the modern answer; extenders only suit small, specific gaps."
+      },
+      {
+        "q": "Does router height really matter?",
+        "a": "Yes. Signal spreads outward and slightly downward, and furniture blocks low placements. Shelf height is a free upgrade."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-improve-wifi-signal-at-home.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Improve Wi-Fi Signal at Home"
+  },
+  {
+    "slug": "how-to-convert-pdf-to-word",
+    "title": "How to Convert PDF to Word Safely",
+    "category": "software-apps",
+    "subcategory": "pdf-documents",
+    "excerpt": "Convert PDF to editable Word with Microsoft Word, Google Docs or Adobe tools, and keep private documents off random websites.",
+    "intro": "Converting a PDF to Word is easy; converting it without mangling the layout, or uploading a private contract to an unknown website, takes a little care. These methods use tools you likely already have.",
+    "need": [
+      "The PDF file",
+      "Microsoft Word, or a Google account for Google Docs"
+    ],
+    "time": "5 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Try Microsoft Word first",
+        "body": "Right-click the PDF, choose Open with, Microsoft Word. Word converts it to an editable document and warns that layout may shift. Save a copy as docx and check tables and headings carefully."
+      },
+      {
+        "title": "Or use Google Docs",
+        "body": "Upload the PDF to Google Drive, right-click it and choose Open with, Google Docs. Text becomes editable and Drive keeps the original PDF untouched. Download as Word format from the File menu if needed."
+      },
+      {
+        "title": "Check scanned PDFs need OCR",
+        "body": "If the PDF is a scan, conversion produces an image or garbled text unless optical character recognition runs. Google Docs applies OCR automatically on open; Word needs a clear scan to do well."
+      },
+      {
+        "title": "Fix layout after conversion",
+        "body": "Expect tables, columns and headers to shift. Compare side by side with the original, fix headings and spacing, and re-check numbers in tables by eye."
+      },
+      {
+        "title": "Keep sensitive files local",
+        "body": "For contracts, IDs and financial documents, prefer Word on your own computer over free converter websites. Uploading uploads; you cannot unsend a document."
+      }
+    ],
+    "tips": [
+      "If you only need the text, copy and paste from the PDF may be faster than full conversion.",
+      "Adobe Acrobat, if you have it, converts with the best layout fidelity, especially for complex documents."
+    ],
+    "troubleshooting": [
+      "Converted text is one huge block? The PDF was likely a scan. Use the Google Docs route for OCR, or rescan at higher quality.",
+      "Fonts changed? The original fonts are not on your system. Substitute close matches and check line breaks."
+    ],
+    "faqs": [
+      {
+        "q": "Are free PDF converter websites safe?",
+        "a": "For public documents, generally. For anything private, no: you are handing the file to an unknown operator. Use local tools instead."
+      },
+      {
+        "q": "Can I convert a password-protected PDF?",
+        "a": "Only with the password. Legitimate tools will ask for it; anything promising to bypass protection is a red flag."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-convert-pdf-to-word.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Convert PDF to Word Safely"
+  },
+  {
+    "slug": "how-to-compress-a-pdf",
+    "title": "How to Compress a PDF for Email",
+    "category": "software-apps",
+    "subcategory": "pdf-documents",
+    "excerpt": "Shrink a PDF that is too large to email, using built-in tools first and checking quality before you send.",
+    "intro": "Email attachments have size limits, and scanned PDFs blow past them easily. Compression mostly shrinks images inside the PDF, so the trick is balancing size against readability.",
+    "need": [
+      "The PDF file",
+      "Preview on Mac, or Word, Acrobat or a browser on Windows"
+    ],
+    "time": "5 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Check the current size",
+        "body": "Right-click the file and view Properties, or Get Info on Mac. Knowing whether you need to shave 20 percent or 90 percent decides the method."
+      },
+      {
+        "title": "On Mac, use Preview",
+        "body": "Open the PDF in Preview, choose File, Export, and set Quartz Filter to Reduce File Size. Save as a new file so the original stays intact, then check the result looks readable."
+      },
+      {
+        "title": "On Windows, use Word or Acrobat",
+        "body": "If the PDF came from Word, re-export with File, Save As, PDF and choose Minimum size. In Acrobat, use Compress PDF or Save as Other, Reduced Size PDF."
+      },
+      {
+        "title": "Compress images at the source",
+        "body": "If you created the document, replace huge photos with resized versions before exporting. A photo straight from a phone is far larger than a document page needs."
+      },
+      {
+        "title": "Verify before sending",
+        "body": "Open the compressed file and zoom into text, tables and any signatures. If it looks fuzzy, compress less aggressively. Keep the original until the recipient confirms."
+      }
+    ],
+    "tips": [
+      "Black-and-white scans compress dramatically better than colour scans of the same page.",
+      "If the file is still too large, share a cloud link instead of fighting attachment limits, and set the link permissions deliberately."
+    ],
+    "troubleshooting": [
+      "File barely shrank? It may be mostly text already, or images are already compressed. Splitting into parts is the fallback.",
+      "Text became unreadable? The filter was too aggressive for scanned text. Use a gentler setting or rescan at 300 dpi in greyscale."
+    ],
+    "faqs": [
+      {
+        "q": "Does compressing a PDF lose quality permanently?",
+        "a": "The compressed copy loses some image quality, which is why you keep the original and only send the smaller copy."
+      },
+      {
+        "q": "What size should an email attachment be?",
+        "a": "Under 10 MB is safe for most inboxes; many providers cap around 20 to 25 MB. Smaller is kinder to mobile recipients."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-compress-a-pdf.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Compress a PDF for Email"
+  },
+  {
+    "slug": "how-to-write-better-ai-prompts",
+    "title": "How to Write Better AI Prompts",
+    "category": "ai-tools",
+    "subcategory": "prompting",
+    "excerpt": "Context, goal, format and examples: a simple prompt structure that gets useful answers from any AI chatbot.",
+    "intro": "AI chatbots answer the prompt you wrote, not the one you meant. Vague prompts get generic answers. A small structure, context plus goal plus format, turns the same tool into a genuinely useful assistant.",
+    "need": [
+      "Access to any AI chatbot",
+      "A real task to try it on"
+    ],
+    "time": "10 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Give context first",
+        "body": "Say who you are and what the situation is. I run a small bakery and need a reply to a catering enquiry beats write an email, because the answer can match your reality."
+      },
+      {
+        "title": "State the goal precisely",
+        "body": "Say what success looks like: a polite email confirming the order, asking about allergies, under 120 words. Constraints improve output more than clever wording."
+      },
+      {
+        "title": "Specify the format",
+        "body": "Ask for bullet points, a table, numbered steps or a subject line plus body. Format requests are followed reliably and save reformatting time."
+      },
+      {
+        "title": "Show an example",
+        "body": "Paste a short sample of the style you want and say match this tone. Examples steer AI better than adjectives like professional or friendly."
+      },
+      {
+        "title": "Iterate, do not restart",
+        "body": "Reply with corrections: shorter, warmer, add the delivery date. The conversation context is an asset; each round gets closer without re-explaining."
+      },
+      {
+        "title": "Ask it to question you",
+        "body": "End with ask me anything you need before answering. The clarifying questions often reveal details you forgot, and the final answer improves."
+      }
+    ],
+    "tips": [
+      "Paste the actual text you want improved rather than describing it.",
+      "For long tasks, split them: outline first, approve it, then draft section by section."
+    ],
+    "troubleshooting": [
+      "Answers too generic? You gave too little context. Add audience, constraints and an example.",
+      "Answer confidently wrong? That is a verification problem, not a prompting one. Check facts before using them."
+    ],
+    "faqs": [
+      {
+        "q": "Do magic prompt phrases work?",
+        "a": "Mostly no. Clear context, goal and format beat any secret formula. Roles like act as an editor help mainly by implying tone and standards."
+      },
+      {
+        "q": "How long should a prompt be?",
+        "a": "As long as the task needs. A few precise sentences beat both one-liners and rambling pages."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-write-better-ai-prompts.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Write Better AI Prompts"
+  }
+]

@@ -1,1 +1,1385 @@
-[{"slug":"how-to-fact-check-ai-answers","title":"How to Fact-Check AI Answers","category":"ai-tools","subcategory":"verify-answers","excerpt":"AI sounds confident even when wrong. A quick verification routine for numbers, dates, citations and advice.","intro":"AI chatbots generate plausible text, which is not the same as true text. They invent citations, misremember dates and state guesses as facts. A two-minute checking habit keeps the speed without the risk.","need":["The AI answer you plan to rely on","A browser for source checks"],"time":"5 minutes","difficulty":"Easy","steps":[{"title":"Identify the load-bearing claims","body":"Pick out the facts your decision depends on: numbers, dates, names, legal or medical statements. Opinions and drafts need less checking; facts need sources."},{"title":"Ask for sources, then open them","body":"Ask the AI to cite sources, then actually open each link. Invented citations look real until clicked. If a source exists, confirm it says what the AI claimed."},{"title":"Cross-check independently","body":"Search the key claim yourself and look for agreement from a primary source: official documentation, the organisation itself, or reputable reporting. Two AI answers agreeing proves nothing."},{"title":"Test numbers and dates","body":"Figures are frequent failure points. Recalculate simple maths yourself and verify dates against a calendar or official page."},{"title":"Match checking to stakes","body":"A brainstorm needs no verification. Health, money, legal and safety decisions need primary sources and, where relevant, a qualified professional. AI is a starting point there, never the authority."}],"tips":["Ask what could make this answer wrong. The AI often surfaces its own weak points.","Beware fluent detail. Specificity feels like accuracy but is often decoration."],"troubleshooting":["Sources all dead links? Treat the whole answer as unverified and research from scratch.","AI insists after correction? Start a fresh chat; long conversations can lock in an early error."],"faqs":[{"q":"Can AI check its own answer?","a":"It can re-read for consistency, but it has the same blind spots. Independent sources are the real check."},{"q":"Which topics are riskiest?","a":"Recent events, niche technical details, statistics, and anything legal, medical or financial. Verify those against primary sources every time."}]},{"slug":"keyboard-shortcuts-everyone-should-know","title":"Keyboard Shortcuts Everyone Should Know","category":"productivity","subcategory":"shortcuts","excerpt":"The small set of shortcuts that saves time every single day on Windows and Mac, organised by task.","intro":"You do not need fifty shortcuts. A dozen cover most daily work: copying, switching, searching and capturing. Learn these and the mouse becomes the backup tool.","need":["A Windows PC or Mac keyboard"],"time":"10 minutes to learn","difficulty":"Beginner","steps":[{"title":"The editing core","body":"Ctrl + C copy, Ctrl + X cut, Ctrl + V paste, Ctrl + Z undo, Ctrl + Shift + Z or Ctrl + Y redo, Ctrl + A select all, Ctrl + F find. On Mac, replace Ctrl with Command."},{"title":"Switch apps and windows","body":"Alt + Tab on Windows, Command + Tab on Mac, switches apps. Hold and tap repeatedly to cycle. Windows key + Tab or Mission Control shows everything at once."},{"title":"Search everything instantly","body":"Windows key then type, or Command + Space on Mac, opens system search for apps, files and settings. This alone replaces most Start menu and Finder hunting."},{"title":"Browser essentials","body":"Ctrl or Command + T new tab, + W close tab, + Shift + T reopen closed tab, + L jump to address bar, + Tab cycle tabs. Reopen closed tab rescues accidents daily."},{"title":"Capture and lock","body":"Windows key + Shift + S or Command + Shift + 4 screenshots. Windows key + L or Control + Command + Q locks the screen when you step away."},{"title":"Clipboard history","body":"Windows key + V shows clipboard history after enabling it once. On Mac, use a clipboard manager app or the built-in features in recent versions."}],"tips":["Learn two shortcuts a week and force yourself to use them; muscle memory beats memorising lists.","Most apps show shortcuts in their menus. When you click a menu item you use often, note its shortcut."],"troubleshooting":["Shortcut not working? The app may use its own mapping, or a global tool is intercepting it. Check the app menu for the listed shortcut."],"faqs":[{"q":"Mac Command versus Control?","a":"Mac uses Command where Windows uses Ctrl for most editing shortcuts. Control on Mac is a different modifier, used for right-click and some system actions."},{"q":"Which single shortcut saves most time?","a":"System search, Windows key or Command + Space, because it replaces navigating menus for almost everything."}]},{"slug":"how-to-organise-files-and-folders","title":"How to Organise Files and Folders Simply","category":"productivity","subcategory":"organise-files","excerpt":"A folder system you can maintain: inbox, projects, archive, and file names search can actually find.","intro":"File chaos is rarely about volume; it is about having no default place for new things. A simple three-part system with searchable names fixes it without a weekend of reorganisation.","need":["Your computer","30 minutes for the first pass"],"time":"30 minutes","difficulty":"Easy","steps":[{"title":"Create an inbox folder","body":"Make one folder called Inbox on your desktop or in Documents. Every new download, scan and attachment lands there first. Nothing lives there permanently."},{"title":"Create project and archive folders","body":"Make Projects for active work, one subfolder per project, and Archive for finished work by year. Most files belong to a project or to reference material."},{"title":"Name files for search","body":"Use descriptive names with dates where useful, such as 2026-12-invoice-electricity.pdf. Future you searches words, not folder paths."},{"title":"Process the inbox weekly","body":"Once a week, empty Inbox: file into projects, rename properly, delete junk. Ten minutes weekly prevents the annual avalanche."},{"title":"Back up the structure","body":"Sync Projects and Archive to cloud storage or back them up to an external drive. Organisation without backup is just tidy risk."}],"tips":["Search beats folders for retrieval; names and dates matter more than deep folder trees.","Keep folder depth shallow. Three levels is plenty for most people."],"troubleshooting":["Downloads folder already huge? Sort by date, move the last month to Inbox, archive or delete the rest in batches."],"faqs":[{"q":"Should I organise by type or project?","a":"By project, mostly. You look for the invoice for the kitchen project, not all PDFs ever. Reference material can live by type."},{"q":"Desktop full of files?","a":"Move everything into Inbox, then process it. A clear desktop with an honest inbox beats a pretty desktop with hidden chaos."}]},{"slug":"how-to-fix-bluetooth-pairing-problems","title":"How to Fix Bluetooth Pairing Problems","category":"troubleshooting","subcategory":"bluetooth-audio","excerpt":"Earbuds, keyboards and speakers that will not pair: the reset sequence that fixes most Bluetooth stubbornness.","intro":"Bluetooth pairing failures usually come from stale pairings: the device remembers an old phone, or the phone remembers a half-finished pairing. Clearing both sides and starting fresh fixes most cases.","need":["The Bluetooth device, charged","Your phone or computer"],"time":"10 minutes","difficulty":"Easy","steps":[{"title":"Charge and get close","body":"Charge the device, bring it within a metre of the phone or computer, and turn off Bluetooth on other nearby devices it might grab instead."},{"title":"Forget the device on your phone","body":"In Bluetooth settings, tap the info icon beside the device and choose Forget or Unpair. This clears the stale half-pairing."},{"title":"Reset the device pairing mode","body":"Put the device into pairing mode properly: usually hold the power or pairing button until the light flashes in a distinct pattern. Check the manual pattern; a steady light often means connected, not pairable."},{"title":"Factory reset stubborn earbuds","body":"Most earbuds reset by holding both buds or the case button for 10 to 30 seconds. This clears all previous pairings, the usual cause of one-ear-only and connection-refused problems."},{"title":"Pair fresh","body":"With the device flashing in pairing mode, select it in Bluetooth settings and confirm any code shown. Test audio or typing immediately."},{"title":"Update firmware and software","body":"Install the manufacturer app if one exists and apply firmware updates. Update your phone or computer too; Bluetooth fixes ride along in system updates."}],"tips":["Earbuds connecting to your laptop when you want your phone? Turn off Bluetooth on the device you are not using, or disconnect from its settings.","Keep a note of reset button combos for your devices; manuals vanish, notes persist."],"troubleshooting":["Device never appears in the list? It is not in pairing mode, or it is already connected to something else. Power it fully off, then enter pairing mode fresh.","Audio stutters after pairing? Move away from Wi-Fi routers and USB 3 hubs, both can interfere, and keep the phone out of a back pocket during tests."],"faqs":[{"q":"Why does one earbud work and the other not?","a":"Usually a pairing desync. Forget the device, factory reset the buds, and pair again as one unit."},{"q":"Can Bluetooth devices pair with two things at once?","a":"Some support multipoint connections to two devices. Many do not, and they cling to the last connected device until disconnected."}]},{"slug":"how-to-fix-printer-not-printing","title":"How to Fix a Printer That Will Not Print","category":"troubleshooting","subcategory":"printing","excerpt":"Offline printers, stuck queues and blank pages: an ordered fix list from power cable to driver.","intro":"Printers fail in a handful of predictable ways. Working in order, physical checks, queue, connection, driver, beats reinstalling everything in a panic.","need":["Access to the printer","Paper and ink or toner checked"],"time":"15 minutes","difficulty":"Easy","steps":[{"title":"Check the physical basics","body":"Power on, paper loaded, no error lights or jam messages on the printer screen. Print a test page from the printer own menu if available; if that fails, the computer is innocent."},{"title":"Clear the print queue","body":"On Windows, open Settings, Bluetooth and devices, Printers and scanners, your printer, Open print queue, and cancel all documents. On Mac, open Printers and Scanners and clear the queue. One stuck job blocks everything behind it."},{"title":"Restart printer and computer","body":"Turn the printer off, wait 30 seconds, turn it on, then restart the computer. This clears confused network and driver states surprisingly often."},{"title":"Check the connection","body":"For Wi-Fi printers, confirm the printer is on the same network as the computer and has a signal. Printers that slept through a router change often need reconnecting via their setup menu."},{"title":"Set the right default printer","body":"Jobs may be going to an old or virtual printer. Set your real printer as default and confirm it is selected in the print dialog."},{"title":"Reinstall the driver last","body":"Remove the printer, restart, then add it again letting the system fetch fresh drivers, or install the manufacturer package. This is the last resort, not the first."}],"tips":["Note the printer IP address from its network settings; adding by IP is more stable than discovery on some networks.","Blank pages with ink present often mean clogged nozzles; run the printer head-cleaning utility."],"troubleshooting":["Printer shows offline but is on? Remove and re-add it; the computer is holding a stale address, common after router changes.","Prints from phone but not computer? The printer and network are fine; focus on the computer queue and driver."],"faqs":[{"q":"Why does my printer keep going offline?","a":"Usually its IP address changes when the router restarts. Reserving a fixed address for the printer in router settings stabilises it."},{"q":"Is the manufacturer app necessary?","a":"Not for basic printing, but it helps with ink levels, scanning and firmware updates."}]},{"slug":"phone-wont-charge-what-to-check","title":"Phone Will Not Charge: What to Check First","category":"troubleshooting","subcategory":"power-charging","excerpt":"Cable, charger, port lint and software checks before assuming the battery or phone is dead.","intro":"A phone that will not charge is usually a cable, charger or dirty port, not a dead phone. These checks go from cheapest to deepest, and none of them risk your data.","need":["A known-good cable and charger to swap in","A wooden toothpick or soft brush"],"time":"10 minutes","difficulty":"Easy","steps":[{"title":"Swap cable and charger","body":"Try a different cable and a different power adapter, ideally ones that charge another device. Cables fail internally while looking perfect, especially at the ends."},{"title":"Try a different outlet","body":"Plug directly into a wall outlet you know works, skipping power strips and laptop ports for the test. Laptop ports charge slowly and sometimes not at all when asleep."},{"title":"Inspect and clean the port","body":"Shine a light into the charging port. Pocket lint packs in and stops the plug seating fully. Power the phone off and gently tease lint out with a wooden toothpick. Never use metal pins."},{"title":"Check for moisture warnings","body":"If the phone reports liquid in the port, stop charging, let it dry in airflow for hours, and do not use rice, which adds dust. The warning clears when sensors dry."},{"title":"Force restart","body":"If the screen is black and unresponsive, force restart: on iPhone, volume up, volume down, then hold side button. On Android, hold power and volume down for 10 to 20 seconds. Menus vary by model."},{"title":"Watch the percentage behaviour","body":"Charge for 30 minutes and note the change. Very slow gain suggests a weak charger or worn battery; jumping percentages suggest battery health problems worth a repair quote."}],"tips":["Wireless charging, if supported, is a great diagnostic: if it works, the port or cable is the problem.","Keep one known-good cable labelled for testing; it ends guesswork."],"troubleshooting":["Charges only at an angle? The port or cable connector is worn or full of lint. Clean first, then consider repair.","Battery swelling, lifting screen or unusual heat? Stop charging and seek repair promptly; swollen batteries are a safety issue."],"faqs":[{"q":"How long should a full charge take?","a":"With the manufacturer charger, most phones reach half charge in around 30 minutes and full in one to two hours. Much slower suggests cable, charger or battery issues."},{"q":"Is overnight charging bad?","a":"Modern phones manage charging and optimised charging features reduce wear. Heat is the bigger enemy; charge on a hard surface, not under a pillow."}]},{"slug":"how-to-set-up-two-factor-authentication","title":"How to Set Up Two-Factor Authentication","category":"security-privacy","subcategory":"two-factor","excerpt":"Add an authenticator app to your important accounts, save backup codes properly and avoid lockout traps.","intro":"Two-factor authentication means a stolen password alone cannot open your account. Setting it up takes minutes per account, and the backup codes step is the one people skip and later regret.","need":["Your phone","An authenticator app or your phone built-in password manager codes","A safe place for backup codes"],"time":"5 minutes per account","difficulty":"Easy","steps":[{"title":"Start with email and banking","body":"Protect the accounts that reset everything else first: primary email, banking, Apple or Google account, then social and shopping accounts."},{"title":"Find the security settings","body":"In the account settings, look for Security, then Two-factor authentication or Two-step verification. Choose authenticator app over SMS when offered; app codes cannot be intercepted by SIM swaps."},{"title":"Scan the QR code","body":"Open your authenticator app, add an account and scan the QR code shown. Enter the six-digit code it generates to confirm the link."},{"title":"Save backup codes immediately","body":"The service shows one-time backup codes. Store them in your password manager or printed in a safe place. These are your way in if the phone is lost."},{"title":"Test before you rely on it","body":"Sign out in a private browser window and sign back in using password plus code. Confirming now beats discovering a problem during a real lockout."},{"title":"Plan for a new phone","body":"Many authenticator apps sync securely to your account; enable that if offered, or note which accounts to transfer before wiping an old phone."}],"tips":["Never share a two-factor code with anyone who contacts you. Legitimate services never ask for codes by phone or message.","Passkeys, where offered, are even stronger and simpler than codes; enable them alongside two-factor."],"troubleshooting":["Codes rejected? Check the phone clock is set automatically; authenticator codes depend on accurate time.","Lost phone and no backup codes? Use the service account recovery process and expect identity checks. This is why backup codes matter."],"faqs":[{"q":"Is SMS two-factor worth it?","a":"Yes, far better than password alone, but app codes or passkeys are stronger. Use SMS only when nothing else is offered."},{"q":"Which authenticator app should I use?","a":"Any reputable one, or the codes built into your password manager or phone. The best is the one you will keep backed up."}]},{"slug":"how-to-create-strong-passwords","title":"How to Create Strong Passwords You Can Manage","category":"security-privacy","subcategory":"passwords","excerpt":"Passphrases, password managers and unique passwords per site, without memorising gibberish.","intro":"Strong passwords fail in practice when humans must memorise dozens of them, so people reuse. The fix is a system: a password manager for uniqueness, and one strong passphrase you actually remember.","need":["A password manager app or your phone built-in manager"],"time":"15 minutes to set up","difficulty":"Easy","steps":[{"title":"Understand what makes passwords weak","body":"Reuse is the biggest weakness: one site leaks, attackers try that password everywhere. Short and predictable comes second. Length and uniqueness beat clever symbols."},{"title":"Install a password manager","body":"Use the manager built into your phone and browser, or a dedicated reputable app. It generates, stores and fills unique passwords so you memorise only one."},{"title":"Create your master passphrase","body":"Choose four or more unrelated words you can picture, lengthened with a number or symbol. Long passphrases are both stronger and easier to type than short complex strings."},{"title":"Generate unique passwords everywhere","body":"As you sign in to sites, let the manager generate and save a fresh long password for each. Change reused passwords first, starting with email and banking."},{"title":"Turn on two-factor as well","body":"Passwords plus two-factor or passkeys protect you even if a password leaks. Enable it on important accounts."},{"title":"Store recovery information","body":"Save manager recovery details and account backup codes somewhere safe offline, such as a sealed note at home. Digital-only recovery fails when devices are lost."}],"tips":["Check haveibeenpwned.com to see if your email appeared in known breaches, then change those passwords.","Never reuse your email password anywhere; email resets everything else."],"troubleshooting":["Manager not filling on a site? Copy and paste manually once and check the saved website address matches.","Forgot the master passphrase? Recovery depends on the manager; this is why the offline recovery note matters."],"faqs":[{"q":"Are browser password managers safe enough?","a":"For most people, yes, especially with device lock and account two-factor on. Dedicated managers add cross-browser sync and sharing features."},{"q":"How often should I change passwords?","a":"When a site reports a breach, when you suspect compromise, or if reused. Routine forced changes cause weaker choices."}]},{"slug":"how-to-spot-phishing-emails","title":"How to Spot Phishing Emails and Texts","category":"security-privacy","subcategory":"phishing-scams","excerpt":"Sender checks, link inspection and the urgency tricks scammers use, plus what to do if you clicked.","intro":"Phishing works by urgency and imitation: a bank alert, a delivery fee, a locked account. Slowing down for thirty seconds and checking three things defeats most of it.","need":["No tools, just a pause before clicking"],"time":"2 minutes per message","difficulty":"Easy","steps":[{"title":"Check the sender address, not the name","body":"Display names are free to fake. Expand the actual address and look for misspellings, extra words or free email domains pretending to be companies."},{"title":"Inspect links before clicking","body":"Hover on desktop or long-press on mobile to preview the destination. If the domain does not match the company exactly, do not click. When in doubt, open the official app or type the address yourself."},{"title":"Treat urgency as a warning sign","body":"Account closing today, pay now, verify immediately: pressure is the scammer tool. Real organisations allow you to verify through official channels at your pace."},{"title":"Never enter codes or passwords from a message","body":"No legitimate service asks for your password or two-factor code by email, text or phone. Requests for gift card payment are always scams."},{"title":"Verify through a separate channel","body":"Call the number on your bank card or open the official app. If the alert was real, it will be visible there too."},{"title":"Report and delete","body":"Use the report phishing or junk option in your mail app, then delete. Reporting trains filters that protect everyone."}],"tips":["Delivery fee texts for parcels you are not expecting are almost always scams.","Unexpected attachments, especially invoices and voicemail files, deserve the same suspicion as links."],"troubleshooting":["Already clicked and entered details? Change that password immediately from a clean device, enable two-factor, and contact your bank if payment details were involved.","Clicked but entered nothing? Close the page, run a security scan, and watch accounts for odd activity."],"faqs":[{"q":"Can phishing emails look perfect?","a":"Yes, logos and layout copy easily. The sender domain and link destination are harder to fake convincingly; check those."},{"q":"What about phone calls from my bank?","a":"Hang up and call the number on your card. Caller ID can be spoofed, and real banks accept the callback."}]},{"slug":"how-to-extend-battery-life","title":"How to Make Your Phone Battery Last Longer","category":"gadgets","subcategory":"battery-care","excerpt":"Screen, signal and background apps: the settings that genuinely extend daily battery life on any phone.","intro":"Battery advice is full of myths. The real drains are screen brightness, poor signal, background activity and battery age. These steps target those, in order.","need":["Your phone","Five minutes in settings"],"time":"10 minutes","difficulty":"Easy","steps":[{"title":"Check battery usage stats","body":"Open battery settings and see which apps used the most in the last 24 hours. One misbehaving app often explains a sudden drop; update or restrict it."},{"title":"Tame the screen","body":"Lower brightness or use auto-brightness, shorten auto-lock to one minute, and consider dark mode on OLED screens. The display is usually the largest single drain."},{"title":"Reduce background refresh","body":"Limit background app refresh or background data for apps that do not need live updates. Email and messaging keep it; shopping and news apps rarely need it."},{"title":"Fix signal hunting","body":"In weak signal areas the phone boosts radio power constantly. Download content on Wi-Fi, and use aeroplane mode in known dead zones like underground travel."},{"title":"Use battery saver deliberately","body":"Low Power or Battery Saver mode trims background work and visual effects. Turn it on at 30 percent rather than waiting for the warning."},{"title":"Check battery health","body":"iPhone shows maximum capacity in Battery Health; Android brands show health in settings or diagnostics. Below roughly 80 percent, replacement restores both life and performance."}],"tips":["Heat ages batteries fastest. Avoid charging under pillows or in hot cars, and remove thick cases during fast charging if the phone gets hot.","Optimised charging features that pause at 80 percent overnight genuinely slow long-term wear."],"troubleshooting":["Battery drains overnight fast? Check usage stats for the culprit and signal strength; a phone hunting signal all night is a classic cause.","Percentage jumps suddenly? That suggests an ageing battery struggling under load. Back up and consider replacement."],"faqs":[{"q":"Does closing apps save battery?","a":"Generally no; reopening apps costs more than leaving them suspended. Only force-close misbehaving apps."},{"q":"Is fast charging bad for battery health?","a":"Heat is the issue, not speed itself. Use quality chargers and keep the phone cool while charging."}]},{"slug":"how-to-pair-wireless-earbuds","title":"How to Pair Wireless Earbuds With Phone and Laptop","category":"gadgets","subcategory":"audio","excerpt":"First pairing, switching between devices, and the reset that fixes one-ear and connection-refused problems.","intro":"Wireless earbuds pair easily the first time and confusingly every time after, because they remember and grab previous devices. Understanding that behaviour makes switching painless.","need":["Earbuds and case, charged","Phone or laptop with Bluetooth on"],"time":"5 minutes","difficulty":"Easy","steps":[{"title":"Charge and open the case","body":"Charge earbuds in the case, then open the lid near your phone. Many models appear automatically in a pairing prompt; if not, continue manually."},{"title":"Enter pairing mode","body":"With buds in the case and lid open, hold the case button until the light flashes, usually white or blue. That flashing pattern means ready to pair with something new."},{"title":"Select in Bluetooth settings","body":"On the phone or laptop, open Bluetooth settings, wait for the earbuds name, and select it. Confirm pairing if asked, then test audio."},{"title":"Switch devices deliberately","body":"Earbuds connect to the last device automatically. To switch, disconnect from the current device Bluetooth settings, then connect from the new one, or use multipoint if your model supports it."},{"title":"Reset when behaviour gets weird","body":"One ear silent, connection refused, or pairing to ghosts: forget the earbuds on all devices, factory reset them per the manual, and pair fresh."}],"tips":["Name your earbuds in Bluetooth settings if allowed; helpful in crowded device lists.","Keep the case charged; earbuds that die in the case also fail to enter pairing mode reliably."],"troubleshooting":["Earbuds connect but no sound? Check the output device selection; audio may be routed to the phone speaker or another Bluetooth device.","Only one bud pairs? Reset both buds together; they pair to each other first, then to your phone."],"faqs":[{"q":"Can earbuds connect to phone and laptop simultaneously?","a":"Only models with Bluetooth multipoint. Others connect to one at a time and must be switched manually."},{"q":"Why do earbuds connect to my laptop in another room?","a":"They remember and auto-connect within range. Disconnect on the laptop or turn its Bluetooth off when not in use."}]},{"slug":"learn-html-and-css-basics","title":"Learn HTML and CSS Basics: Your First Web Page","category":"coding","subcategory":"html-css","type":"beginner guide","excerpt":"Build a real web page from scratch: structure with HTML, style with CSS, and understand how browsers put it together.","intro":"Every website, from a blog to a banking app, starts as HTML structure styled by CSS. This beginner guide builds a small page step by step. No installs needed: a text editor and a browser are enough.","need":["A computer with a text editor","Any modern browser"],"time":"45 minutes","difficulty":"Beginner","steps":[{"title":"Create the HTML file","body":"Create a file called index.html. HTML uses tags to label content: headings, paragraphs, links and lists. The browser reads these labels and builds the page.","code":{"lang":"html","text":"<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>My First Page</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <h1>Hello, web</h1>\n  <p>This is my first page.</p>\n  <a href=\"https://developer.mozilla.org\">Learn more at MDN</a>\n</body>\n</html>","output":"A page with a large heading, one paragraph and a link."}},{"title":"Add the CSS file","body":"Create style.css beside it. CSS rules select elements and set properties. This rule centres content, sets a readable font and colours the heading.","code":{"lang":"css","text":"body {\n  font-family: system-ui, sans-serif;\n  max-width: 42rem;\n  margin: 2rem auto;\n  padding: 0 1rem;\n  line-height: 1.6;\n}\nh1 { color: #2563eb; }","output":"The page becomes centred, readable and the heading turns blue."}},{"title":"Open it in a browser","body":"Double-click index.html or drag it into a browser window. Edit the text, save, and refresh to see changes. That edit-save-refresh loop is the core of web development."},{"title":"Add structure that means something","body":"Use header, main, section and footer elements instead of generic boxes where they fit. Semantic HTML helps search engines, screen readers and future you."},{"title":"Make it responsive","body":"Add a viewport meta tag in the head and use flexible units like rem and percentages. Test by narrowing the browser window; text should reflow, not scroll sideways."}],"tips":["MDN Web Docs is the reference professionals actually use; bookmark it.","View source on pages you admire to see how they are structured."],"troubleshooting":["Styles not applying? Check the stylesheet filename matches exactly, including case, and that both files sit in the same folder.","Page shows raw tags? The file probably saved as .txt. Rename to index.html."],"faqs":[{"q":"Do I need to install anything to learn HTML?","a":"No. A text editor and browser suffice for months of learning. Tools come later, understanding first."},{"q":"HTML or CSS first?","a":"HTML first for an hour, then CSS alongside. They are designed to work together."}]},{"slug":"javascript-first-steps","title":"JavaScript First Steps: Make a Page Interactive","category":"coding","subcategory":"javascript","type":"beginner guide","excerpt":"Variables, functions and click events: add real interactivity to a web page with your first JavaScript.","intro":"HTML structures, CSS styles, JavaScript behaves. This guide adds a working button counter to a page and explains each line, so the concepts stick.","need":["A basic HTML page or any text editor","A browser with developer tools"],"time":"45 minutes","difficulty":"Beginner","steps":[{"title":"Add a button and a counter display","body":"In your HTML body, add a button and a paragraph with ids. JavaScript finds elements by id, so names must match exactly.","code":{"lang":"html","text":"<button id=\"countBtn\">Click me</button>\n<p>Clicks: <span id=\"count\">0</span></p>","output":"A button and a counter starting at zero."}},{"title":"Write the JavaScript","body":"Add a script before the closing body tag. A variable stores the count, a function updates it, and an event listener runs the function on each click.","code":{"lang":"javascript","text":"let clicks = 0;\nconst button = document.getElementById('countBtn');\nconst display = document.getElementById('count');\n\nbutton.addEventListener('click', () => {\n  clicks = clicks + 1;\n  display.textContent = clicks;\n});","output":"Each click increases the displayed number by one."}},{"title":"Use the console to explore","body":"Open developer tools with F12 or Command + Option + J. Type clicks and press Enter to inspect the variable. console.log is your simplest debugging tool.","code":{"lang":"javascript","text":"console.log('Current clicks:', clicks);","output":"The console prints the current count."}},{"title":"Add a condition","body":"Make the page react at a milestone. Conditions with if statements are how programs make decisions.","code":{"lang":"javascript","text":"if (clicks === 10) {\n  display.textContent = clicks + ' - nice work!';\n}","output":"At ten clicks the message appears."}}],"tips":["JavaScript is case-sensitive: getElementById works, getelementbyid does not.","When something fails, read the first console error; it usually names the line."],"troubleshooting":["Nothing happens on click? Check ids match between HTML and JavaScript, and look for red errors in the console.","Script runs before elements exist? Place the script at the end of body, or add defer."],"faqs":[{"q":"Is JavaScript the same as Java?","a":"No. They are unrelated languages with similar names for historical marketing reasons."},{"q":"What should I learn after basics?","a":"Arrays, objects, loops and fetching data from APIs, then a framework such as React when plain JavaScript feels limiting."}]},{"slug":"python-basics-for-beginners","title":"Python Basics for Beginners","category":"coding","subcategory":"python","type":"beginner guide","excerpt":"Install Python, run your first script, and learn variables, loops and functions with small useful examples.","intro":"Python reads almost like English, which is why it is the most common first language for automation, data and web backends. This guide gets you running real code quickly.","need":["A computer","Python 3 from python.org or your system package manager"],"time":"45 minutes","difficulty":"Beginner","steps":[{"title":"Install and verify Python","body":"Install Python 3 from python.org. On Windows, tick Add Python to PATH during setup. Then verify in a terminal.","code":{"lang":"bash","text":"python3 --version","output":"Python 3.x.x, confirming the install works."}},{"title":"Write your first script","body":"Create hello.py in a text editor. print displays output; variables store values without declaring types.","code":{"lang":"python","text":"name = \"Alex\"\nage = 30\nprint(f\"{name} is {age} years old\")","output":"Alex is 30 years old"}},{"title":"Use lists and loops","body":"Lists hold ordered items. A for loop visits each one. Indentation, four spaces, defines blocks in Python.","code":{"lang":"python","text":"tasks = [\"email\", \"backup\", \"update\"]\nfor task in tasks:\n    print(\"Do:\", task)","output":"Do: email, then Do: backup, then Do: update, each on its own line."}},{"title":"Define a function","body":"Functions package reusable logic. This one converts Celsius to Fahrenheit and returns the result.","code":{"lang":"python","text":"def to_fahrenheit(celsius):\n    return celsius * 9 / 5 + 32\n\nprint(to_fahrenheit(25))","output":"77.0"}},{"title":"Run the script","body":"In the terminal, in the folder containing the file, run it by name. Errors name the line and problem; read them calmly, they are guidance.","code":{"lang":"bash","text":"python3 hello.py","output":"Your script output appears in the terminal."}}],"tips":["Use a virtual environment per project once you install packages; it prevents version clashes.","The official Python tutorial at docs.python.org is free and excellent."],"troubleshooting":["python not recognised on Windows? Reinstall with Add to PATH ticked, or use the py launcher.","IndentationError? Mixed tabs and spaces. Use four spaces consistently."],"faqs":[{"q":"Python 2 or 3?","a":"Python 3, always. Python 2 reached end of life in 2020."},{"q":"What is Python used for?","a":"Automation, data analysis, web backends, scripting and machine learning tooling."}]},{"slug":"git-and-github-basics","title":"Git and GitHub Basics for Beginners","category":"coding","subcategory":"git-github","type":"beginner guide","excerpt":"Version control without fear: init, add, commit, push, and what GitHub adds on top of Git.","intro":"Git tracks changes to your files so you can undo, experiment and collaborate safely. GitHub hosts Git repositories online. This guide covers the daily loop with exact commands.","need":["Git installed from git-scm.com","A free GitHub account for the push step"],"time":"40 minutes","difficulty":"Beginner","steps":[{"title":"Configure your identity once","body":"Git stamps commits with your name and email. Set them once globally.","code":{"lang":"bash","text":"git config --global user.name \"Your Name\"\ngit config --global user.email \"you@example.com\"","output":"No output means success."}},{"title":"Initialise a repository","body":"In your project folder, create a repository. Git starts tracking changes from this point.","code":{"lang":"bash","text":"cd my-project\ngit init\ngit status","output":"Status lists untracked files waiting to be added."}},{"title":"Stage and commit","body":"Add files to the staging area, then commit with a message describing why. Small, clear commits are easy to understand later.","code":{"lang":"bash","text":"git add .\ngit commit -m \"Add first version of the site\"","output":"Git reports files changed and insertions."}},{"title":"Connect GitHub and push","body":"Create an empty repository on GitHub, then connect and push. The first push sets the upstream branch.","code":{"lang":"bash","text":"git remote add origin https://github.com/USERNAME/REPO.git\ngit branch -M main\ngit push -u origin main","output":"Your commits upload and appear on GitHub."}},{"title":"Repeat the daily loop","body":"Edit files, check status, add, commit with a clear message, push. That loop is 90 percent of everyday Git."}],"tips":["Commit early and often with messages that explain why, not just what.","A .gitignore file keeps secrets, dependencies and build output out of the repository. Never commit passwords or API keys."],"troubleshooting":["Push rejected? Someone, or you on another machine, pushed first. Pull, resolve any conflicts, then push again.","Committed a secret by mistake? Rotate the secret immediately; removing it from history is secondary to making it useless."],"faqs":[{"q":"Git versus GitHub?","a":"Git is the version control tool on your computer. GitHub is a hosting and collaboration service for Git repositories."},{"q":"What is a branch?","a":"A parallel line of work. You develop a feature on a branch, then merge it into main when ready."}]},{"slug":"how-the-internet-works","title":"How the Internet Works, Explained Simply","category":"explainers","subcategory":"internet","type":"explainer","excerpt":"Packets, routers, DNS and servers: what actually happens between typing an address and seeing a page.","intro":"The internet feels instant and invisible, but a clear chain of steps happens every time you load a page. Understanding it makes troubleshooting, and half the tech vocabulary, suddenly make sense.","need":["Curiosity only"],"time":"6 minutes to read","difficulty":"Beginner","steps":[{"title":"Your device asks for an address","body":"You type a name like example.com. Computers use numeric IP addresses, so your device asks DNS, the internet phone book, to translate the name into numbers."},{"title":"Data travels in packets","body":"Your request is split into small packets, each labelled with source and destination. Routers pass packets along the fastest available paths; different packets may take different routes."},{"title":"A server answers","body":"A server, a computer that stays on and answers requests, receives your packets, reassembles them, and sends back the page files, also as packets."},{"title":"Your browser builds the page","body":"The browser reads HTML for structure, CSS for appearance and JavaScript for behaviour, fetching images and scripts in further requests, then draws the result."},{"title":"Encryption protects the trip","body":"With HTTPS, the connection is encrypted, so networks between you and the server can carry packets without reading them. The padlock means this protection is active."}],"tips":["Wi-Fi is only the last few metres of the journey. Most internet problems are local: signal, router or provider.","Speed tests measure your link to a nearby test server, not the whole internet."],"troubleshooting":["Page loads slowly everywhere? The bottleneck may be DNS, Wi-Fi signal or the provider, in that testing order."],"faqs":[{"q":"Who owns the internet?","a":"Nobody centrally. It is networks of networks agreeing on shared protocols, coordinated by standards bodies."},{"q":"What is an IP address?","a":"A numeric label for a device on a network, like a postal address for packets. Your home router shares one public address among your devices."}]},{"slug":"what-is-an-api","title":"What Is an API? Explained With Examples","category":"explainers","subcategory":"software","type":"explainer","excerpt":"APIs let software talk to software. What they are, how requests and responses work, and why every app depends on them.","intro":"API stands for Application Programming Interface: a defined way for one program to ask another for data or actions. Every weather app, map embed and sign-in button uses them.","need":["Curiosity only"],"time":"6 minutes to read","difficulty":"Beginner","steps":[{"title":"The waiter analogy","body":"You do not enter the kitchen; you order from a menu and the waiter carries requests and food. An API is that menu and waiter between programs: defined requests, defined responses."},{"title":"Requests and responses","body":"A program sends a request, often over HTTPS like a browser, naming what it wants. The server responds with data, usually JSON, a structured text format both sides understand."},{"title":"A real example","body":"A weather app asks a weather service API for the forecast at your coordinates. The service returns temperatures and conditions as data; the app draws the pretty screen."},{"title":"Keys and limits","body":"Many APIs require a key identifying the caller, with rate limits on how often you may ask. Keys are secrets: they belong on servers, never in public code."},{"title":"Why APIs matter to you","body":"APIs are why apps integrate: maps inside delivery apps, payments inside shops, calendars syncing everywhere. When an integration breaks, an API changed or a key expired."}],"tips":["Public APIs with documentation are a great way to learn programming with real data.","Error codes tell stories: 404 not found, 401 unauthorised, 429 too many requests."],"troubleshooting":["An app feature suddenly broke after an update? Often an API change upstream; check the service status page before reinstalling."],"faqs":[{"q":"Is an API a website?","a":"It uses web technology but returns data for programs, not pages for people."},{"q":"What is JSON?","a":"A text format for structured data using names and values, readable by humans and machines alike."}]},{"slug":"dns-explained","title":"DNS Explained: The Internet Phone Book","category":"explainers","subcategory":"internet","type":"explainer","excerpt":"How domain names become IP addresses, why DNS changes take time, and when changing your DNS server helps.","intro":"DNS, the Domain Name System, translates names people remember into addresses computers use. It is invisible until it breaks, then nothing loads despite a working connection.","need":["Curiosity only"],"time":"5 minutes to read","difficulty":"Beginner","steps":[{"title":"Names versus numbers","body":"You remember example.com; routers need an IP address. DNS servers store the mapping and answer lookups in milliseconds, caching answers to stay fast."},{"title":"The lookup chain","body":"Your device asks a resolver, usually run by your provider. If it does not know, it asks root, then domain, then authoritative servers, and caches the answer for next time."},{"title":"Why changes take time","body":"Cached answers expire after a set time, the TTL. After changing a website host, some visitors see the old server until caches refresh. That delay is propagation."},{"title":"Common record types","body":"A records point names to IPv4 addresses, AAAA to IPv6, CNAME aliases one name to another, MX directs email. Website setup usually touches A and CNAME."},{"title":"When DNS is the problem","body":"Connected but nothing loads, while apps with cached addresses work, points at DNS. Restarting the router clears its cache; switching resolver is the next test."}],"tips":["Public resolvers from large providers are a legitimate troubleshooting step, with privacy trade-offs to consider.","Flush DNS cache commands exist on every platform when stale answers persist."],"troubleshooting":["One site unreachable for you but fine for others? Likely a stale cached record. Wait for TTL expiry or flush your cache."],"faqs":[{"q":"Is DNS secure?","a":"Classic DNS is unencrypted, so lookups can be observed. DNS over HTTPS encrypts them and is increasingly standard in browsers."},{"q":"What is a domain registrar?","a":"The company you buy a domain name from. DNS hosting, where records live, can be the same or a different provider."}]},{"slug":"what-is-cloud-computing","title":"What Is Cloud Computing, Really?","category":"explainers","subcategory":"software","type":"explainer","excerpt":"Cloud means someone else computer, rented by the minute. Models, benefits, limits and what it means for your files.","intro":"Cloud computing sounds ethereal but is concrete: data centres full of servers, rented over the internet instead of bought and maintained yourself. Your photos, email and documents likely already live there.","need":["Curiosity only"],"time":"6 minutes to read","difficulty":"Beginner","steps":[{"title":"The core idea","body":"Instead of owning a server, you rent computing, storage or software from a provider and reach it over the internet. They handle hardware, power and repairs."},{"title":"Three common models","body":"Software as a Service is finished apps like webmail. Platform as a Service hosts your code. Infrastructure as a Service rents raw virtual servers. Most people use the first daily."},{"title":"Why businesses moved","body":"Costs scale with use, capacity grows in minutes, and reliability comes from many data centres. Startups launch globally without buying hardware."},{"title":"The honest limitations","body":"You depend on internet access and the provider pricing and policies. Data location matters for privacy law. Leaving a provider can be work if you use their unique services."},{"title":"Your files in the cloud","body":"Photo and document sync services are cloud storage: copies on provider servers, synced to your devices. Sync is not backup against deletion, since deletions sync too; version history helps."}],"tips":["Check where a service stores data and how to export it before committing important work.","Two-factor authentication matters doubly for cloud accounts holding everything."],"troubleshooting":["Files not syncing? Check storage quota first, then sign-in status, then pause and resume sync."],"faqs":[{"q":"Is the cloud safer than my computer?","a":"Against theft, fire and disk failure, usually yes. Against account takeover, it depends on your password and two-factor habits."},{"q":"What does serverless mean?","a":"Servers still exist; the provider runs your code on demand and bills per execution, so you manage no machines."}]},{"slug":"ai-vs-machine-learning-explained","title":"AI vs Machine Learning, Explained","category":"explainers","subcategory":"ai","type":"explainer","excerpt":"Artificial intelligence, machine learning and large language models: how the terms nest, with everyday examples.","intro":"AI, machine learning and chatbots get used interchangeably, but they nest like Russian dolls. Sorting the terms makes news, products and claims much easier to judge.","need":["Curiosity only"],"time":"6 minutes to read","difficulty":"Beginner","steps":[{"title":"Artificial intelligence is the umbrella","body":"AI is the broad goal of machines performing tasks that seem to need intelligence: understanding language, recognising images, planning. Rule-based systems counted as AI long before modern methods."},{"title":"Machine learning is a method","body":"Instead of hand-writing rules, machine learning finds patterns in examples. Show a system many labelled photos and it learns features that distinguish cats from dogs."},{"title":"Deep learning uses neural networks","body":"Large layered networks trained on huge data power modern image, speech and language systems. Scale, data and computing together produced the recent leap."},{"title":"Large language models predict text","body":"Chatbots are trained to predict likely next words across enormous text collections, then tuned to follow instructions. Fluency is real; understanding in the human sense is debated, and factual errors remain common."},{"title":"Everyday examples","body":"Spam filters, photo search, voice assistants, recommendations and translation are all machine learning, quietly running for years before chatbots made AI visible."}],"tips":["When a product claims AI, ask what it actually does: predicts, generates, classifies or just automates rules.","Training data shapes behaviour, including biases. Who collected the data matters."],"troubleshooting":["AI answer sounds right but feels off? Verify load-bearing facts against primary sources; fluency is not evidence."],"faqs":[{"q":"Is machine learning the same as AI?","a":"No. Machine learning is one approach inside the wider field of AI, currently the dominant one."},{"q":"Do chatbots learn from my chats?","a":"Depends on the service and settings. Check data controls; many offer opt-outs from training use."}]},{"slug":"how-websites-work","title":"How Websites Work: Browser, Server and Code","category":"explainers","subcategory":"internet","type":"explainer","excerpt":"Front end, back end, databases and hosting: the moving parts behind every page you open.","intro":"A website is files and programs on a server, delivered to your browser, which assembles the page. Knowing the parts explains loading delays, login systems and why some sites work offline.","need":["Curiosity only"],"time":"6 minutes to read","difficulty":"Beginner","steps":[{"title":"The browser requests files","body":"Visiting a site, your browser asks the server for HTML, then CSS, JavaScript, images and fonts. Each is a separate request, which is why heavy pages load slowly."},{"title":"Front end versus back end","body":"Front-end code runs in your browser and controls what you see. Back-end code runs on the server: logins, orders, search, anything needing private data or shared state."},{"title":"Databases remember","body":"Accounts, posts and orders live in databases, structured stores the back end queries. The page you see is often assembled from database content at request time or built in advance."},{"title":"Hosting and domains","body":"Hosting is rented server space where site files live. A domain name points via DNS to that server. HTTPS certificates encrypt the connection and prove identity."},{"title":"Static versus dynamic","body":"Static sites serve prebuilt files: fast and secure. Dynamic sites generate pages per visitor: necessary for accounts and personalisation. Many modern sites blend both."}],"tips":["View page source in any browser to see the HTML your browser received.","Cookies are small notes sites store in your browser, for logins, preferences and, sometimes, tracking."],"troubleshooting":["Site looks broken with unstyled text? The CSS file failed to load, often a network hiccup. A hard refresh usually fixes it."],"faqs":[{"q":"What is a web server?","a":"Both the computer and the software answering browser requests. Context decides which meaning applies."},{"q":"Why do some sites ask about cookies?","a":"Privacy law requires consent for non-essential tracking cookies in many regions."}]},{"slug":"password-managers-compared","title":"Password Managers Compared: What Actually Differs","category":"comparisons","subcategory":"security-tools","type":"comparison","excerpt":"Built-in versus dedicated password managers compared on documented features: sync, sharing, passkeys and recovery. Research-based, no invented testing.","intro":"This is a research-based comparison using documented features, not hands-on lab testing, and prices change often so check current plans before deciding. The right choice depends mostly on your devices and sharing needs.","need":["A list of devices you use daily"],"time":"8 minutes to read","difficulty":"Easy","steps":[{"title":"Built-in managers: Apple, Google, browsers","body":"Free, already installed, and fill passwords smoothly on their own platforms. Apple Passwords syncs across Apple devices and supports passkeys and verification codes. Google Password Manager syncs with your Google account across Chrome and Android. Limits appear when you mix platforms heavily or need family sharing controls."},{"title":"Dedicated managers","body":"Cross-platform apps such as 1Password, Bitwarden and Dashlane sync everywhere, add secure sharing, emergency access, breach monitoring and organisation features. Bitwarden offers a free tier and open-source clients. You pay for polish and family or team features."},{"title":"Security features to compare","body":"Look for end-to-end encryption where the provider cannot read your vault, passkey support, two-factor options for the manager itself, and independent security audits published by the vendor."},{"title":"Recovery is the deciding factor","body":"Ask how you get back in if you forget the master password or lose devices. Emergency contacts, recovery kits and account recovery flows differ widely and matter on the worst day, not the best."},{"title":"Our honest recommendation path","body":"Single-platform users: start with the built-in manager today, it beats reuse. Mixed devices or family sharing: a dedicated manager earns its keep. Either way, unique passwords plus two-factor is the win."}],"tips":["Export options matter. Confirm you can export your vault before committing years of passwords.","Enable two-factor on the manager account itself, and store recovery details offline."],"troubleshooting":["Manager not filling a site? Check the saved URL matches the login page domain; subdomains often differ."],"faqs":[{"q":"Are free password managers safe?","a":"Reputable free options, built-in or Bitwarden free tier, use strong encryption. Avoid unknown free tools with no audits or business model."},{"q":"What about passkeys?","a":"Passkeys replace passwords with cryptographic keys synced by your manager or platform. Support is growing; managers that store passkeys future-proof you."}]},{"slug":"web-browsers-compared","title":"Web Browsers Compared: Chrome, Edge, Firefox and Safari","category":"comparisons","subcategory":"browsers","type":"comparison","excerpt":"The major browsers compared on documented strengths: speed, privacy controls, sync and platform fit. Research-based, no invented benchmarks.","intro":"This research-based comparison uses documented features rather than invented benchmark numbers, because real-world speed depends on your device and extensions. Choose by platform, privacy stance and sync needs.","need":["Your main devices in mind"],"time":"8 minutes to read","difficulty":"Easy","steps":[{"title":"Google Chrome","body":"The compatibility benchmark: sites test against Chrome first, extensions are plentiful, and sync ties to a Google account. The trade-off is Google data collection and heavier resource use with many tabs."},{"title":"Microsoft Edge","body":"Built on the same Chromium engine as Chrome, so sites and extensions work, with Microsoft account sync, built-in tools like vertical tabs and collections, and tighter Windows integration. Prompts to use Microsoft services are the common complaint."},{"title":"Mozilla Firefox","body":"Independent engine, strong privacy controls including tracking protection by default, and no advertising business model. A small share of sites optimise only for Chromium, so occasional quirks appear."},{"title":"Apple Safari","body":"Best battery life and integration on Mac, iPhone and iPad, with iCloud sync, passkeys and privacy features like tracker prevention. Only available on Apple platforms, and extensions are fewer."},{"title":"How to choose","body":"Apple-only household: Safari. Windows plus Android with Google services: Chrome. Windows with Microsoft services: Edge. Privacy-first and cross-platform: Firefox. Any modern browser beats an outdated one; keep it updated."}],"tips":["Extensions are the usual cause of browser slowness. Audit them before switching browsers.","Import tools move bookmarks and passwords between browsers in minutes, so trying one is low-risk."],"troubleshooting":["One site broken in your browser? Test in a private window to rule out extensions, then try a second browser to isolate the cause."],"faqs":[{"q":"Which browser is fastest?","a":"On modern hardware differences are small and workload-dependent. Extensions and tab count matter more than brand."},{"q":"Should I use the same browser everywhere?","a":"Sync makes life easier, so yes if your platforms allow it. Password managers reduce the lock-in either way."}]}]
+[
+  {
+    "slug": "how-to-fact-check-ai-answers",
+    "title": "How to Fact-Check AI Answers",
+    "category": "ai-tools",
+    "subcategory": "verify-answers",
+    "excerpt": "AI sounds confident even when wrong. A quick verification routine for numbers, dates, citations and advice.",
+    "intro": "AI chatbots generate plausible text, which is not the same as true text. They invent citations, misremember dates and state guesses as facts. A two-minute checking habit keeps the speed without the risk.",
+    "need": [
+      "The AI answer you plan to rely on",
+      "A browser for source checks"
+    ],
+    "time": "5 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Identify the load-bearing claims",
+        "body": "Pick out the facts your decision depends on: numbers, dates, names, legal or medical statements. Opinions and drafts need less checking; facts need sources."
+      },
+      {
+        "title": "Ask for sources, then open them",
+        "body": "Ask the AI to cite sources, then actually open each link. Invented citations look real until clicked. If a source exists, confirm it says what the AI claimed."
+      },
+      {
+        "title": "Cross-check independently",
+        "body": "Search the key claim yourself and look for agreement from a primary source: official documentation, the organisation itself, or reputable reporting. Two AI answers agreeing proves nothing."
+      },
+      {
+        "title": "Test numbers and dates",
+        "body": "Figures are frequent failure points. Recalculate simple maths yourself and verify dates against a calendar or official page."
+      },
+      {
+        "title": "Match checking to stakes",
+        "body": "A brainstorm needs no verification. Health, money, legal and safety decisions need primary sources and, where relevant, a qualified professional. AI is a starting point there, never the authority."
+      }
+    ],
+    "tips": [
+      "Ask what could make this answer wrong. The AI often surfaces its own weak points.",
+      "Beware fluent detail. Specificity feels like accuracy but is often decoration."
+    ],
+    "troubleshooting": [
+      "Sources all dead links? Treat the whole answer as unverified and research from scratch.",
+      "AI insists after correction? Start a fresh chat; long conversations can lock in an early error."
+    ],
+    "faqs": [
+      {
+        "q": "Can AI check its own answer?",
+        "a": "It can re-read for consistency, but it has the same blind spots. Independent sources are the real check."
+      },
+      {
+        "q": "Which topics are riskiest?",
+        "a": "Recent events, niche technical details, statistics, and anything legal, medical or financial. Verify those against primary sources every time."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-fact-check-ai-answers.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Fact-Check AI Answers"
+  },
+  {
+    "slug": "keyboard-shortcuts-everyone-should-know",
+    "title": "Keyboard Shortcuts Everyone Should Know",
+    "category": "productivity",
+    "subcategory": "shortcuts",
+    "excerpt": "The small set of shortcuts that saves time every single day on Windows and Mac, organised by task.",
+    "intro": "You do not need fifty shortcuts. A dozen cover most daily work: copying, switching, searching and capturing. Learn these and the mouse becomes the backup tool.",
+    "need": [
+      "A Windows PC or Mac keyboard"
+    ],
+    "time": "10 minutes to learn",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "The editing core",
+        "body": "Ctrl + C copy, Ctrl + X cut, Ctrl + V paste, Ctrl + Z undo, Ctrl + Shift + Z or Ctrl + Y redo, Ctrl + A select all, Ctrl + F find. On Mac, replace Ctrl with Command."
+      },
+      {
+        "title": "Switch apps and windows",
+        "body": "Alt + Tab on Windows, Command + Tab on Mac, switches apps. Hold and tap repeatedly to cycle. Windows key + Tab or Mission Control shows everything at once."
+      },
+      {
+        "title": "Search everything instantly",
+        "body": "Windows key then type, or Command + Space on Mac, opens system search for apps, files and settings. This alone replaces most Start menu and Finder hunting."
+      },
+      {
+        "title": "Browser essentials",
+        "body": "Ctrl or Command + T new tab, + W close tab, + Shift + T reopen closed tab, + L jump to address bar, + Tab cycle tabs. Reopen closed tab rescues accidents daily."
+      },
+      {
+        "title": "Capture and lock",
+        "body": "Windows key + Shift + S or Command + Shift + 4 screenshots. Windows key + L or Control + Command + Q locks the screen when you step away."
+      },
+      {
+        "title": "Clipboard history",
+        "body": "Windows key + V shows clipboard history after enabling it once. On Mac, use a clipboard manager app or the built-in features in recent versions."
+      }
+    ],
+    "tips": [
+      "Learn two shortcuts a week and force yourself to use them; muscle memory beats memorising lists.",
+      "Most apps show shortcuts in their menus. When you click a menu item you use often, note its shortcut."
+    ],
+    "troubleshooting": [
+      "Shortcut not working? The app may use its own mapping, or a global tool is intercepting it. Check the app menu for the listed shortcut."
+    ],
+    "faqs": [
+      {
+        "q": "Mac Command versus Control?",
+        "a": "Mac uses Command where Windows uses Ctrl for most editing shortcuts. Control on Mac is a different modifier, used for right-click and some system actions."
+      },
+      {
+        "q": "Which single shortcut saves most time?",
+        "a": "System search, Windows key or Command + Space, because it replaces navigating menus for almost everything."
+      }
+    ],
+    "thumbnail": "/thumbnails/keyboard-shortcuts-everyone-should-know.svg",
+    "thumbnailAlt": "Guide cover illustration for: Keyboard Shortcuts Everyone Should Know"
+  },
+  {
+    "slug": "how-to-organise-files-and-folders",
+    "title": "How to Organise Files and Folders Simply",
+    "category": "productivity",
+    "subcategory": "organise-files",
+    "excerpt": "A folder system you can maintain: inbox, projects, archive, and file names search can actually find.",
+    "intro": "File chaos is rarely about volume; it is about having no default place for new things. A simple three-part system with searchable names fixes it without a weekend of reorganisation.",
+    "need": [
+      "Your computer",
+      "30 minutes for the first pass"
+    ],
+    "time": "30 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Create an inbox folder",
+        "body": "Make one folder called Inbox on your desktop or in Documents. Every new download, scan and attachment lands there first. Nothing lives there permanently."
+      },
+      {
+        "title": "Create project and archive folders",
+        "body": "Make Projects for active work, one subfolder per project, and Archive for finished work by year. Most files belong to a project or to reference material."
+      },
+      {
+        "title": "Name files for search",
+        "body": "Use descriptive names with dates where useful, such as 2026-12-invoice-electricity.pdf. Future you searches words, not folder paths."
+      },
+      {
+        "title": "Process the inbox weekly",
+        "body": "Once a week, empty Inbox: file into projects, rename properly, delete junk. Ten minutes weekly prevents the annual avalanche."
+      },
+      {
+        "title": "Back up the structure",
+        "body": "Sync Projects and Archive to cloud storage or back them up to an external drive. Organisation without backup is just tidy risk."
+      }
+    ],
+    "tips": [
+      "Search beats folders for retrieval; names and dates matter more than deep folder trees.",
+      "Keep folder depth shallow. Three levels is plenty for most people."
+    ],
+    "troubleshooting": [
+      "Downloads folder already huge? Sort by date, move the last month to Inbox, archive or delete the rest in batches."
+    ],
+    "faqs": [
+      {
+        "q": "Should I organise by type or project?",
+        "a": "By project, mostly. You look for the invoice for the kitchen project, not all PDFs ever. Reference material can live by type."
+      },
+      {
+        "q": "Desktop full of files?",
+        "a": "Move everything into Inbox, then process it. A clear desktop with an honest inbox beats a pretty desktop with hidden chaos."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-organise-files-and-folders.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Organise Files and Folders Simply"
+  },
+  {
+    "slug": "how-to-fix-bluetooth-pairing-problems",
+    "title": "How to Fix Bluetooth Pairing Problems",
+    "category": "troubleshooting",
+    "subcategory": "bluetooth-audio",
+    "excerpt": "Earbuds, keyboards and speakers that will not pair: the reset sequence that fixes most Bluetooth stubbornness.",
+    "intro": "Bluetooth pairing failures usually come from stale pairings: the device remembers an old phone, or the phone remembers a half-finished pairing. Clearing both sides and starting fresh fixes most cases.",
+    "need": [
+      "The Bluetooth device, charged",
+      "Your phone or computer"
+    ],
+    "time": "10 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Charge and get close",
+        "body": "Charge the device, bring it within a metre of the phone or computer, and turn off Bluetooth on other nearby devices it might grab instead."
+      },
+      {
+        "title": "Forget the device on your phone",
+        "body": "In Bluetooth settings, tap the info icon beside the device and choose Forget or Unpair. This clears the stale half-pairing."
+      },
+      {
+        "title": "Reset the device pairing mode",
+        "body": "Put the device into pairing mode properly: usually hold the power or pairing button until the light flashes in a distinct pattern. Check the manual pattern; a steady light often means connected, not pairable."
+      },
+      {
+        "title": "Factory reset stubborn earbuds",
+        "body": "Most earbuds reset by holding both buds or the case button for 10 to 30 seconds. This clears all previous pairings, the usual cause of one-ear-only and connection-refused problems."
+      },
+      {
+        "title": "Pair fresh",
+        "body": "With the device flashing in pairing mode, select it in Bluetooth settings and confirm any code shown. Test audio or typing immediately."
+      },
+      {
+        "title": "Update firmware and software",
+        "body": "Install the manufacturer app if one exists and apply firmware updates. Update your phone or computer too; Bluetooth fixes ride along in system updates."
+      }
+    ],
+    "tips": [
+      "Earbuds connecting to your laptop when you want your phone? Turn off Bluetooth on the device you are not using, or disconnect from its settings.",
+      "Keep a note of reset button combos for your devices; manuals vanish, notes persist."
+    ],
+    "troubleshooting": [
+      "Device never appears in the list? It is not in pairing mode, or it is already connected to something else. Power it fully off, then enter pairing mode fresh.",
+      "Audio stutters after pairing? Move away from Wi-Fi routers and USB 3 hubs, both can interfere, and keep the phone out of a back pocket during tests."
+    ],
+    "faqs": [
+      {
+        "q": "Why does one earbud work and the other not?",
+        "a": "Usually a pairing desync. Forget the device, factory reset the buds, and pair again as one unit."
+      },
+      {
+        "q": "Can Bluetooth devices pair with two things at once?",
+        "a": "Some support multipoint connections to two devices. Many do not, and they cling to the last connected device until disconnected."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-fix-bluetooth-pairing-problems.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Fix Bluetooth Pairing Problems"
+  },
+  {
+    "slug": "how-to-fix-printer-not-printing",
+    "title": "How to Fix a Printer That Will Not Print",
+    "category": "troubleshooting",
+    "subcategory": "printing",
+    "excerpt": "Offline printers, stuck queues and blank pages: an ordered fix list from power cable to driver.",
+    "intro": "Printers fail in a handful of predictable ways. Working in order, physical checks, queue, connection, driver, beats reinstalling everything in a panic.",
+    "need": [
+      "Access to the printer",
+      "Paper and ink or toner checked"
+    ],
+    "time": "15 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Check the physical basics",
+        "body": "Power on, paper loaded, no error lights or jam messages on the printer screen. Print a test page from the printer own menu if available; if that fails, the computer is innocent."
+      },
+      {
+        "title": "Clear the print queue",
+        "body": "On Windows, open Settings, Bluetooth and devices, Printers and scanners, your printer, Open print queue, and cancel all documents. On Mac, open Printers and Scanners and clear the queue. One stuck job blocks everything behind it."
+      },
+      {
+        "title": "Restart printer and computer",
+        "body": "Turn the printer off, wait 30 seconds, turn it on, then restart the computer. This clears confused network and driver states surprisingly often."
+      },
+      {
+        "title": "Check the connection",
+        "body": "For Wi-Fi printers, confirm the printer is on the same network as the computer and has a signal. Printers that slept through a router change often need reconnecting via their setup menu."
+      },
+      {
+        "title": "Set the right default printer",
+        "body": "Jobs may be going to an old or virtual printer. Set your real printer as default and confirm it is selected in the print dialog."
+      },
+      {
+        "title": "Reinstall the driver last",
+        "body": "Remove the printer, restart, then add it again letting the system fetch fresh drivers, or install the manufacturer package. This is the last resort, not the first."
+      }
+    ],
+    "tips": [
+      "Note the printer IP address from its network settings; adding by IP is more stable than discovery on some networks.",
+      "Blank pages with ink present often mean clogged nozzles; run the printer head-cleaning utility."
+    ],
+    "troubleshooting": [
+      "Printer shows offline but is on? Remove and re-add it; the computer is holding a stale address, common after router changes.",
+      "Prints from phone but not computer? The printer and network are fine; focus on the computer queue and driver."
+    ],
+    "faqs": [
+      {
+        "q": "Why does my printer keep going offline?",
+        "a": "Usually its IP address changes when the router restarts. Reserving a fixed address for the printer in router settings stabilises it."
+      },
+      {
+        "q": "Is the manufacturer app necessary?",
+        "a": "Not for basic printing, but it helps with ink levels, scanning and firmware updates."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-fix-printer-not-printing.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Fix a Printer That Will Not Print"
+  },
+  {
+    "slug": "phone-wont-charge-what-to-check",
+    "title": "Phone Will Not Charge: What to Check First",
+    "category": "troubleshooting",
+    "subcategory": "power-charging",
+    "excerpt": "Cable, charger, port lint and software checks before assuming the battery or phone is dead.",
+    "intro": "A phone that will not charge is usually a cable, charger or dirty port, not a dead phone. These checks go from cheapest to deepest, and none of them risk your data.",
+    "need": [
+      "A known-good cable and charger to swap in",
+      "A wooden toothpick or soft brush"
+    ],
+    "time": "10 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Swap cable and charger",
+        "body": "Try a different cable and a different power adapter, ideally ones that charge another device. Cables fail internally while looking perfect, especially at the ends."
+      },
+      {
+        "title": "Try a different outlet",
+        "body": "Plug directly into a wall outlet you know works, skipping power strips and laptop ports for the test. Laptop ports charge slowly and sometimes not at all when asleep."
+      },
+      {
+        "title": "Inspect and clean the port",
+        "body": "Shine a light into the charging port. Pocket lint packs in and stops the plug seating fully. Power the phone off and gently tease lint out with a wooden toothpick. Never use metal pins."
+      },
+      {
+        "title": "Check for moisture warnings",
+        "body": "If the phone reports liquid in the port, stop charging, let it dry in airflow for hours, and do not use rice, which adds dust. The warning clears when sensors dry."
+      },
+      {
+        "title": "Force restart",
+        "body": "If the screen is black and unresponsive, force restart: on iPhone, volume up, volume down, then hold side button. On Android, hold power and volume down for 10 to 20 seconds. Menus vary by model."
+      },
+      {
+        "title": "Watch the percentage behaviour",
+        "body": "Charge for 30 minutes and note the change. Very slow gain suggests a weak charger or worn battery; jumping percentages suggest battery health problems worth a repair quote."
+      }
+    ],
+    "tips": [
+      "Wireless charging, if supported, is a great diagnostic: if it works, the port or cable is the problem.",
+      "Keep one known-good cable labelled for testing; it ends guesswork."
+    ],
+    "troubleshooting": [
+      "Charges only at an angle? The port or cable connector is worn or full of lint. Clean first, then consider repair.",
+      "Battery swelling, lifting screen or unusual heat? Stop charging and seek repair promptly; swollen batteries are a safety issue."
+    ],
+    "faqs": [
+      {
+        "q": "How long should a full charge take?",
+        "a": "With the manufacturer charger, most phones reach half charge in around 30 minutes and full in one to two hours. Much slower suggests cable, charger or battery issues."
+      },
+      {
+        "q": "Is overnight charging bad?",
+        "a": "Modern phones manage charging and optimised charging features reduce wear. Heat is the bigger enemy; charge on a hard surface, not under a pillow."
+      }
+    ],
+    "thumbnail": "/thumbnails/phone-wont-charge-what-to-check.svg",
+    "thumbnailAlt": "Guide cover illustration for: Phone Will Not Charge: What to Check First"
+  },
+  {
+    "slug": "how-to-set-up-two-factor-authentication",
+    "title": "How to Set Up Two-Factor Authentication",
+    "category": "security-privacy",
+    "subcategory": "two-factor",
+    "excerpt": "Add an authenticator app to your important accounts, save backup codes properly and avoid lockout traps.",
+    "intro": "Two-factor authentication means a stolen password alone cannot open your account. Setting it up takes minutes per account, and the backup codes step is the one people skip and later regret.",
+    "need": [
+      "Your phone",
+      "An authenticator app or your phone built-in password manager codes",
+      "A safe place for backup codes"
+    ],
+    "time": "5 minutes per account",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Start with email and banking",
+        "body": "Protect the accounts that reset everything else first: primary email, banking, Apple or Google account, then social and shopping accounts."
+      },
+      {
+        "title": "Find the security settings",
+        "body": "In the account settings, look for Security, then Two-factor authentication or Two-step verification. Choose authenticator app over SMS when offered; app codes cannot be intercepted by SIM swaps."
+      },
+      {
+        "title": "Scan the QR code",
+        "body": "Open your authenticator app, add an account and scan the QR code shown. Enter the six-digit code it generates to confirm the link."
+      },
+      {
+        "title": "Save backup codes immediately",
+        "body": "The service shows one-time backup codes. Store them in your password manager or printed in a safe place. These are your way in if the phone is lost."
+      },
+      {
+        "title": "Test before you rely on it",
+        "body": "Sign out in a private browser window and sign back in using password plus code. Confirming now beats discovering a problem during a real lockout."
+      },
+      {
+        "title": "Plan for a new phone",
+        "body": "Many authenticator apps sync securely to your account; enable that if offered, or note which accounts to transfer before wiping an old phone."
+      }
+    ],
+    "tips": [
+      "Never share a two-factor code with anyone who contacts you. Legitimate services never ask for codes by phone or message.",
+      "Passkeys, where offered, are even stronger and simpler than codes; enable them alongside two-factor."
+    ],
+    "troubleshooting": [
+      "Codes rejected? Check the phone clock is set automatically; authenticator codes depend on accurate time.",
+      "Lost phone and no backup codes? Use the service account recovery process and expect identity checks. This is why backup codes matter."
+    ],
+    "faqs": [
+      {
+        "q": "Is SMS two-factor worth it?",
+        "a": "Yes, far better than password alone, but app codes or passkeys are stronger. Use SMS only when nothing else is offered."
+      },
+      {
+        "q": "Which authenticator app should I use?",
+        "a": "Any reputable one, or the codes built into your password manager or phone. The best is the one you will keep backed up."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-set-up-two-factor-authentication.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Set Up Two-Factor Authentication"
+  },
+  {
+    "slug": "how-to-create-strong-passwords",
+    "title": "How to Create Strong Passwords You Can Manage",
+    "category": "security-privacy",
+    "subcategory": "passwords",
+    "excerpt": "Passphrases, password managers and unique passwords per site, without memorising gibberish.",
+    "intro": "Strong passwords fail in practice when humans must memorise dozens of them, so people reuse. The fix is a system: a password manager for uniqueness, and one strong passphrase you actually remember.",
+    "need": [
+      "A password manager app or your phone built-in manager"
+    ],
+    "time": "15 minutes to set up",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Understand what makes passwords weak",
+        "body": "Reuse is the biggest weakness: one site leaks, attackers try that password everywhere. Short and predictable comes second. Length and uniqueness beat clever symbols."
+      },
+      {
+        "title": "Install a password manager",
+        "body": "Use the manager built into your phone and browser, or a dedicated reputable app. It generates, stores and fills unique passwords so you memorise only one."
+      },
+      {
+        "title": "Create your master passphrase",
+        "body": "Choose four or more unrelated words you can picture, lengthened with a number or symbol. Long passphrases are both stronger and easier to type than short complex strings."
+      },
+      {
+        "title": "Generate unique passwords everywhere",
+        "body": "As you sign in to sites, let the manager generate and save a fresh long password for each. Change reused passwords first, starting with email and banking."
+      },
+      {
+        "title": "Turn on two-factor as well",
+        "body": "Passwords plus two-factor or passkeys protect you even if a password leaks. Enable it on important accounts."
+      },
+      {
+        "title": "Store recovery information",
+        "body": "Save manager recovery details and account backup codes somewhere safe offline, such as a sealed note at home. Digital-only recovery fails when devices are lost."
+      }
+    ],
+    "tips": [
+      "Check haveibeenpwned.com to see if your email appeared in known breaches, then change those passwords.",
+      "Never reuse your email password anywhere; email resets everything else."
+    ],
+    "troubleshooting": [
+      "Manager not filling on a site? Copy and paste manually once and check the saved website address matches.",
+      "Forgot the master passphrase? Recovery depends on the manager; this is why the offline recovery note matters."
+    ],
+    "faqs": [
+      {
+        "q": "Are browser password managers safe enough?",
+        "a": "For most people, yes, especially with device lock and account two-factor on. Dedicated managers add cross-browser sync and sharing features."
+      },
+      {
+        "q": "How often should I change passwords?",
+        "a": "When a site reports a breach, when you suspect compromise, or if reused. Routine forced changes cause weaker choices."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-create-strong-passwords.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Create Strong Passwords You Can Manage"
+  },
+  {
+    "slug": "how-to-spot-phishing-emails",
+    "title": "How to Spot Phishing Emails and Texts",
+    "category": "security-privacy",
+    "subcategory": "phishing-scams",
+    "excerpt": "Sender checks, link inspection and the urgency tricks scammers use, plus what to do if you clicked.",
+    "intro": "Phishing works by urgency and imitation: a bank alert, a delivery fee, a locked account. Slowing down for thirty seconds and checking three things defeats most of it.",
+    "need": [
+      "No tools, just a pause before clicking"
+    ],
+    "time": "2 minutes per message",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Check the sender address, not the name",
+        "body": "Display names are free to fake. Expand the actual address and look for misspellings, extra words or free email domains pretending to be companies."
+      },
+      {
+        "title": "Inspect links before clicking",
+        "body": "Hover on desktop or long-press on mobile to preview the destination. If the domain does not match the company exactly, do not click. When in doubt, open the official app or type the address yourself."
+      },
+      {
+        "title": "Treat urgency as a warning sign",
+        "body": "Account closing today, pay now, verify immediately: pressure is the scammer tool. Real organisations allow you to verify through official channels at your pace."
+      },
+      {
+        "title": "Never enter codes or passwords from a message",
+        "body": "No legitimate service asks for your password or two-factor code by email, text or phone. Requests for gift card payment are always scams."
+      },
+      {
+        "title": "Verify through a separate channel",
+        "body": "Call the number on your bank card or open the official app. If the alert was real, it will be visible there too."
+      },
+      {
+        "title": "Report and delete",
+        "body": "Use the report phishing or junk option in your mail app, then delete. Reporting trains filters that protect everyone."
+      }
+    ],
+    "tips": [
+      "Delivery fee texts for parcels you are not expecting are almost always scams.",
+      "Unexpected attachments, especially invoices and voicemail files, deserve the same suspicion as links."
+    ],
+    "troubleshooting": [
+      "Already clicked and entered details? Change that password immediately from a clean device, enable two-factor, and contact your bank if payment details were involved.",
+      "Clicked but entered nothing? Close the page, run a security scan, and watch accounts for odd activity."
+    ],
+    "faqs": [
+      {
+        "q": "Can phishing emails look perfect?",
+        "a": "Yes, logos and layout copy easily. The sender domain and link destination are harder to fake convincingly; check those."
+      },
+      {
+        "q": "What about phone calls from my bank?",
+        "a": "Hang up and call the number on your card. Caller ID can be spoofed, and real banks accept the callback."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-spot-phishing-emails.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Spot Phishing Emails and Texts"
+  },
+  {
+    "slug": "how-to-extend-battery-life",
+    "title": "How to Make Your Phone Battery Last Longer",
+    "category": "gadgets",
+    "subcategory": "battery-care",
+    "excerpt": "Screen, signal and background apps: the settings that genuinely extend daily battery life on any phone.",
+    "intro": "Battery advice is full of myths. The real drains are screen brightness, poor signal, background activity and battery age. These steps target those, in order.",
+    "need": [
+      "Your phone",
+      "Five minutes in settings"
+    ],
+    "time": "10 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Check battery usage stats",
+        "body": "Open battery settings and see which apps used the most in the last 24 hours. One misbehaving app often explains a sudden drop; update or restrict it."
+      },
+      {
+        "title": "Tame the screen",
+        "body": "Lower brightness or use auto-brightness, shorten auto-lock to one minute, and consider dark mode on OLED screens. The display is usually the largest single drain."
+      },
+      {
+        "title": "Reduce background refresh",
+        "body": "Limit background app refresh or background data for apps that do not need live updates. Email and messaging keep it; shopping and news apps rarely need it."
+      },
+      {
+        "title": "Fix signal hunting",
+        "body": "In weak signal areas the phone boosts radio power constantly. Download content on Wi-Fi, and use aeroplane mode in known dead zones like underground travel."
+      },
+      {
+        "title": "Use battery saver deliberately",
+        "body": "Low Power or Battery Saver mode trims background work and visual effects. Turn it on at 30 percent rather than waiting for the warning."
+      },
+      {
+        "title": "Check battery health",
+        "body": "iPhone shows maximum capacity in Battery Health; Android brands show health in settings or diagnostics. Below roughly 80 percent, replacement restores both life and performance."
+      }
+    ],
+    "tips": [
+      "Heat ages batteries fastest. Avoid charging under pillows or in hot cars, and remove thick cases during fast charging if the phone gets hot.",
+      "Optimised charging features that pause at 80 percent overnight genuinely slow long-term wear."
+    ],
+    "troubleshooting": [
+      "Battery drains overnight fast? Check usage stats for the culprit and signal strength; a phone hunting signal all night is a classic cause.",
+      "Percentage jumps suddenly? That suggests an ageing battery struggling under load. Back up and consider replacement."
+    ],
+    "faqs": [
+      {
+        "q": "Does closing apps save battery?",
+        "a": "Generally no; reopening apps costs more than leaving them suspended. Only force-close misbehaving apps."
+      },
+      {
+        "q": "Is fast charging bad for battery health?",
+        "a": "Heat is the issue, not speed itself. Use quality chargers and keep the phone cool while charging."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-extend-battery-life.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Make Your Phone Battery Last Longer"
+  },
+  {
+    "slug": "how-to-pair-wireless-earbuds",
+    "title": "How to Pair Wireless Earbuds With Phone and Laptop",
+    "category": "gadgets",
+    "subcategory": "audio",
+    "excerpt": "First pairing, switching between devices, and the reset that fixes one-ear and connection-refused problems.",
+    "intro": "Wireless earbuds pair easily the first time and confusingly every time after, because they remember and grab previous devices. Understanding that behaviour makes switching painless.",
+    "need": [
+      "Earbuds and case, charged",
+      "Phone or laptop with Bluetooth on"
+    ],
+    "time": "5 minutes",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Charge and open the case",
+        "body": "Charge earbuds in the case, then open the lid near your phone. Many models appear automatically in a pairing prompt; if not, continue manually."
+      },
+      {
+        "title": "Enter pairing mode",
+        "body": "With buds in the case and lid open, hold the case button until the light flashes, usually white or blue. That flashing pattern means ready to pair with something new."
+      },
+      {
+        "title": "Select in Bluetooth settings",
+        "body": "On the phone or laptop, open Bluetooth settings, wait for the earbuds name, and select it. Confirm pairing if asked, then test audio."
+      },
+      {
+        "title": "Switch devices deliberately",
+        "body": "Earbuds connect to the last device automatically. To switch, disconnect from the current device Bluetooth settings, then connect from the new one, or use multipoint if your model supports it."
+      },
+      {
+        "title": "Reset when behaviour gets weird",
+        "body": "One ear silent, connection refused, or pairing to ghosts: forget the earbuds on all devices, factory reset them per the manual, and pair fresh."
+      }
+    ],
+    "tips": [
+      "Name your earbuds in Bluetooth settings if allowed; helpful in crowded device lists.",
+      "Keep the case charged; earbuds that die in the case also fail to enter pairing mode reliably."
+    ],
+    "troubleshooting": [
+      "Earbuds connect but no sound? Check the output device selection; audio may be routed to the phone speaker or another Bluetooth device.",
+      "Only one bud pairs? Reset both buds together; they pair to each other first, then to your phone."
+    ],
+    "faqs": [
+      {
+        "q": "Can earbuds connect to phone and laptop simultaneously?",
+        "a": "Only models with Bluetooth multipoint. Others connect to one at a time and must be switched manually."
+      },
+      {
+        "q": "Why do earbuds connect to my laptop in another room?",
+        "a": "They remember and auto-connect within range. Disconnect on the laptop or turn its Bluetooth off when not in use."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-to-pair-wireless-earbuds.svg",
+    "thumbnailAlt": "Guide cover illustration for: How to Pair Wireless Earbuds With Phone and Laptop"
+  },
+  {
+    "slug": "learn-html-and-css-basics",
+    "title": "Learn HTML and CSS Basics: Your First Web Page",
+    "category": "coding",
+    "subcategory": "html-css",
+    "type": "beginner guide",
+    "excerpt": "Build a real web page from scratch: structure with HTML, style with CSS, and understand how browsers put it together.",
+    "intro": "Every website, from a blog to a banking app, starts as HTML structure styled by CSS. This beginner guide builds a small page step by step. No installs needed: a text editor and a browser are enough.",
+    "need": [
+      "A computer with a text editor",
+      "Any modern browser"
+    ],
+    "time": "45 minutes",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "Create the HTML file",
+        "body": "Create a file called index.html. HTML uses tags to label content: headings, paragraphs, links and lists. The browser reads these labels and builds the page.",
+        "code": {
+          "lang": "html",
+          "text": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>My First Page</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <h1>Hello, web</h1>\n  <p>This is my first page.</p>\n  <a href=\"https://developer.mozilla.org\">Learn more at MDN</a>\n</body>\n</html>",
+          "output": "A page with a large heading, one paragraph and a link."
+        }
+      },
+      {
+        "title": "Add the CSS file",
+        "body": "Create style.css beside it. CSS rules select elements and set properties. This rule centres content, sets a readable font and colours the heading.",
+        "code": {
+          "lang": "css",
+          "text": "body {\n  font-family: system-ui, sans-serif;\n  max-width: 42rem;\n  margin: 2rem auto;\n  padding: 0 1rem;\n  line-height: 1.6;\n}\nh1 { color: #2563eb; }",
+          "output": "The page becomes centred, readable and the heading turns blue."
+        }
+      },
+      {
+        "title": "Open it in a browser",
+        "body": "Double-click index.html or drag it into a browser window. Edit the text, save, and refresh to see changes. That edit-save-refresh loop is the core of web development."
+      },
+      {
+        "title": "Add structure that means something",
+        "body": "Use header, main, section and footer elements instead of generic boxes where they fit. Semantic HTML helps search engines, screen readers and future you."
+      },
+      {
+        "title": "Make it responsive",
+        "body": "Add a viewport meta tag in the head and use flexible units like rem and percentages. Test by narrowing the browser window; text should reflow, not scroll sideways."
+      }
+    ],
+    "tips": [
+      "MDN Web Docs is the reference professionals actually use; bookmark it.",
+      "View source on pages you admire to see how they are structured."
+    ],
+    "troubleshooting": [
+      "Styles not applying? Check the stylesheet filename matches exactly, including case, and that both files sit in the same folder.",
+      "Page shows raw tags? The file probably saved as .txt. Rename to index.html."
+    ],
+    "faqs": [
+      {
+        "q": "Do I need to install anything to learn HTML?",
+        "a": "No. A text editor and browser suffice for months of learning. Tools come later, understanding first."
+      },
+      {
+        "q": "HTML or CSS first?",
+        "a": "HTML first for an hour, then CSS alongside. They are designed to work together."
+      }
+    ],
+    "thumbnail": "/thumbnails/learn-html-and-css-basics.svg",
+    "thumbnailAlt": "Guide cover illustration for: Learn HTML and CSS Basics: Your First Web Page"
+  },
+  {
+    "slug": "javascript-first-steps",
+    "title": "JavaScript First Steps: Make a Page Interactive",
+    "category": "coding",
+    "subcategory": "javascript",
+    "type": "beginner guide",
+    "excerpt": "Variables, functions and click events: add real interactivity to a web page with your first JavaScript.",
+    "intro": "HTML structures, CSS styles, JavaScript behaves. This guide adds a working button counter to a page and explains each line, so the concepts stick.",
+    "need": [
+      "A basic HTML page or any text editor",
+      "A browser with developer tools"
+    ],
+    "time": "45 minutes",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "Add a button and a counter display",
+        "body": "In your HTML body, add a button and a paragraph with ids. JavaScript finds elements by id, so names must match exactly.",
+        "code": {
+          "lang": "html",
+          "text": "<button id=\"countBtn\">Click me</button>\n<p>Clicks: <span id=\"count\">0</span></p>",
+          "output": "A button and a counter starting at zero."
+        }
+      },
+      {
+        "title": "Write the JavaScript",
+        "body": "Add a script before the closing body tag. A variable stores the count, a function updates it, and an event listener runs the function on each click.",
+        "code": {
+          "lang": "javascript",
+          "text": "let clicks = 0;\nconst button = document.getElementById('countBtn');\nconst display = document.getElementById('count');\n\nbutton.addEventListener('click', () => {\n  clicks = clicks + 1;\n  display.textContent = clicks;\n});",
+          "output": "Each click increases the displayed number by one."
+        }
+      },
+      {
+        "title": "Use the console to explore",
+        "body": "Open developer tools with F12 or Command + Option + J. Type clicks and press Enter to inspect the variable. console.log is your simplest debugging tool.",
+        "code": {
+          "lang": "javascript",
+          "text": "console.log('Current clicks:', clicks);",
+          "output": "The console prints the current count."
+        }
+      },
+      {
+        "title": "Add a condition",
+        "body": "Make the page react at a milestone. Conditions with if statements are how programs make decisions.",
+        "code": {
+          "lang": "javascript",
+          "text": "if (clicks === 10) {\n  display.textContent = clicks + ' - nice work!';\n}",
+          "output": "At ten clicks the message appears."
+        }
+      }
+    ],
+    "tips": [
+      "JavaScript is case-sensitive: getElementById works, getelementbyid does not.",
+      "When something fails, read the first console error; it usually names the line."
+    ],
+    "troubleshooting": [
+      "Nothing happens on click? Check ids match between HTML and JavaScript, and look for red errors in the console.",
+      "Script runs before elements exist? Place the script at the end of body, or add defer."
+    ],
+    "faqs": [
+      {
+        "q": "Is JavaScript the same as Java?",
+        "a": "No. They are unrelated languages with similar names for historical marketing reasons."
+      },
+      {
+        "q": "What should I learn after basics?",
+        "a": "Arrays, objects, loops and fetching data from APIs, then a framework such as React when plain JavaScript feels limiting."
+      }
+    ],
+    "thumbnail": "/thumbnails/javascript-first-steps.svg",
+    "thumbnailAlt": "Guide cover illustration for: JavaScript First Steps: Make a Page Interactive"
+  },
+  {
+    "slug": "python-basics-for-beginners",
+    "title": "Python Basics for Beginners",
+    "category": "coding",
+    "subcategory": "python",
+    "type": "beginner guide",
+    "excerpt": "Install Python, run your first script, and learn variables, loops and functions with small useful examples.",
+    "intro": "Python reads almost like English, which is why it is the most common first language for automation, data and web backends. This guide gets you running real code quickly.",
+    "need": [
+      "A computer",
+      "Python 3 from python.org or your system package manager"
+    ],
+    "time": "45 minutes",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "Install and verify Python",
+        "body": "Install Python 3 from python.org. On Windows, tick Add Python to PATH during setup. Then verify in a terminal.",
+        "code": {
+          "lang": "bash",
+          "text": "python3 --version",
+          "output": "Python 3.x.x, confirming the install works."
+        }
+      },
+      {
+        "title": "Write your first script",
+        "body": "Create hello.py in a text editor. print displays output; variables store values without declaring types.",
+        "code": {
+          "lang": "python",
+          "text": "name = \"Alex\"\nage = 30\nprint(f\"{name} is {age} years old\")",
+          "output": "Alex is 30 years old"
+        }
+      },
+      {
+        "title": "Use lists and loops",
+        "body": "Lists hold ordered items. A for loop visits each one. Indentation, four spaces, defines blocks in Python.",
+        "code": {
+          "lang": "python",
+          "text": "tasks = [\"email\", \"backup\", \"update\"]\nfor task in tasks:\n    print(\"Do:\", task)",
+          "output": "Do: email, then Do: backup, then Do: update, each on its own line."
+        }
+      },
+      {
+        "title": "Define a function",
+        "body": "Functions package reusable logic. This one converts Celsius to Fahrenheit and returns the result.",
+        "code": {
+          "lang": "python",
+          "text": "def to_fahrenheit(celsius):\n    return celsius * 9 / 5 + 32\n\nprint(to_fahrenheit(25))",
+          "output": "77.0"
+        }
+      },
+      {
+        "title": "Run the script",
+        "body": "In the terminal, in the folder containing the file, run it by name. Errors name the line and problem; read them calmly, they are guidance.",
+        "code": {
+          "lang": "bash",
+          "text": "python3 hello.py",
+          "output": "Your script output appears in the terminal."
+        }
+      }
+    ],
+    "tips": [
+      "Use a virtual environment per project once you install packages; it prevents version clashes.",
+      "The official Python tutorial at docs.python.org is free and excellent."
+    ],
+    "troubleshooting": [
+      "python not recognised on Windows? Reinstall with Add to PATH ticked, or use the py launcher.",
+      "IndentationError? Mixed tabs and spaces. Use four spaces consistently."
+    ],
+    "faqs": [
+      {
+        "q": "Python 2 or 3?",
+        "a": "Python 3, always. Python 2 reached end of life in 2020."
+      },
+      {
+        "q": "What is Python used for?",
+        "a": "Automation, data analysis, web backends, scripting and machine learning tooling."
+      }
+    ],
+    "thumbnail": "/thumbnails/python-basics-for-beginners.svg",
+    "thumbnailAlt": "Guide cover illustration for: Python Basics for Beginners"
+  },
+  {
+    "slug": "git-and-github-basics",
+    "title": "Git and GitHub Basics for Beginners",
+    "category": "coding",
+    "subcategory": "git-github",
+    "type": "beginner guide",
+    "excerpt": "Version control without fear: init, add, commit, push, and what GitHub adds on top of Git.",
+    "intro": "Git tracks changes to your files so you can undo, experiment and collaborate safely. GitHub hosts Git repositories online. This guide covers the daily loop with exact commands.",
+    "need": [
+      "Git installed from git-scm.com",
+      "A free GitHub account for the push step"
+    ],
+    "time": "40 minutes",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "Configure your identity once",
+        "body": "Git stamps commits with your name and email. Set them once globally.",
+        "code": {
+          "lang": "bash",
+          "text": "git config --global user.name \"Your Name\"\ngit config --global user.email \"you@example.com\"",
+          "output": "No output means success."
+        }
+      },
+      {
+        "title": "Initialise a repository",
+        "body": "In your project folder, create a repository. Git starts tracking changes from this point.",
+        "code": {
+          "lang": "bash",
+          "text": "cd my-project\ngit init\ngit status",
+          "output": "Status lists untracked files waiting to be added."
+        }
+      },
+      {
+        "title": "Stage and commit",
+        "body": "Add files to the staging area, then commit with a message describing why. Small, clear commits are easy to understand later.",
+        "code": {
+          "lang": "bash",
+          "text": "git add .\ngit commit -m \"Add first version of the site\"",
+          "output": "Git reports files changed and insertions."
+        }
+      },
+      {
+        "title": "Connect GitHub and push",
+        "body": "Create an empty repository on GitHub, then connect and push. The first push sets the upstream branch.",
+        "code": {
+          "lang": "bash",
+          "text": "git remote add origin https://github.com/USERNAME/REPO.git\ngit branch -M main\ngit push -u origin main",
+          "output": "Your commits upload and appear on GitHub."
+        }
+      },
+      {
+        "title": "Repeat the daily loop",
+        "body": "Edit files, check status, add, commit with a clear message, push. That loop is 90 percent of everyday Git."
+      }
+    ],
+    "tips": [
+      "Commit early and often with messages that explain why, not just what.",
+      "A .gitignore file keeps secrets, dependencies and build output out of the repository. Never commit passwords or API keys."
+    ],
+    "troubleshooting": [
+      "Push rejected? Someone, or you on another machine, pushed first. Pull, resolve any conflicts, then push again.",
+      "Committed a secret by mistake? Rotate the secret immediately; removing it from history is secondary to making it useless."
+    ],
+    "faqs": [
+      {
+        "q": "Git versus GitHub?",
+        "a": "Git is the version control tool on your computer. GitHub is a hosting and collaboration service for Git repositories."
+      },
+      {
+        "q": "What is a branch?",
+        "a": "A parallel line of work. You develop a feature on a branch, then merge it into main when ready."
+      }
+    ],
+    "thumbnail": "/thumbnails/git-and-github-basics.svg",
+    "thumbnailAlt": "Guide cover illustration for: Git and GitHub Basics for Beginners"
+  },
+  {
+    "slug": "how-the-internet-works",
+    "title": "How the Internet Works, Explained Simply",
+    "category": "explainers",
+    "subcategory": "internet",
+    "type": "explainer",
+    "excerpt": "Packets, routers, DNS and servers: what actually happens between typing an address and seeing a page.",
+    "intro": "The internet feels instant and invisible, but a clear chain of steps happens every time you load a page. Understanding it makes troubleshooting, and half the tech vocabulary, suddenly make sense.",
+    "need": [
+      "Curiosity only"
+    ],
+    "time": "6 minutes to read",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "Your device asks for an address",
+        "body": "You type a name like example.com. Computers use numeric IP addresses, so your device asks DNS, the internet phone book, to translate the name into numbers."
+      },
+      {
+        "title": "Data travels in packets",
+        "body": "Your request is split into small packets, each labelled with source and destination. Routers pass packets along the fastest available paths; different packets may take different routes."
+      },
+      {
+        "title": "A server answers",
+        "body": "A server, a computer that stays on and answers requests, receives your packets, reassembles them, and sends back the page files, also as packets."
+      },
+      {
+        "title": "Your browser builds the page",
+        "body": "The browser reads HTML for structure, CSS for appearance and JavaScript for behaviour, fetching images and scripts in further requests, then draws the result."
+      },
+      {
+        "title": "Encryption protects the trip",
+        "body": "With HTTPS, the connection is encrypted, so networks between you and the server can carry packets without reading them. The padlock means this protection is active."
+      }
+    ],
+    "tips": [
+      "Wi-Fi is only the last few metres of the journey. Most internet problems are local: signal, router or provider.",
+      "Speed tests measure your link to a nearby test server, not the whole internet."
+    ],
+    "troubleshooting": [
+      "Page loads slowly everywhere? The bottleneck may be DNS, Wi-Fi signal or the provider, in that testing order."
+    ],
+    "faqs": [
+      {
+        "q": "Who owns the internet?",
+        "a": "Nobody centrally. It is networks of networks agreeing on shared protocols, coordinated by standards bodies."
+      },
+      {
+        "q": "What is an IP address?",
+        "a": "A numeric label for a device on a network, like a postal address for packets. Your home router shares one public address among your devices."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-the-internet-works.svg",
+    "thumbnailAlt": "Guide cover illustration for: How the Internet Works, Explained Simply"
+  },
+  {
+    "slug": "what-is-an-api",
+    "title": "What Is an API? Explained With Examples",
+    "category": "explainers",
+    "subcategory": "software",
+    "type": "explainer",
+    "excerpt": "APIs let software talk to software. What they are, how requests and responses work, and why every app depends on them.",
+    "intro": "API stands for Application Programming Interface: a defined way for one program to ask another for data or actions. Every weather app, map embed and sign-in button uses them.",
+    "need": [
+      "Curiosity only"
+    ],
+    "time": "6 minutes to read",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "The waiter analogy",
+        "body": "You do not enter the kitchen; you order from a menu and the waiter carries requests and food. An API is that menu and waiter between programs: defined requests, defined responses."
+      },
+      {
+        "title": "Requests and responses",
+        "body": "A program sends a request, often over HTTPS like a browser, naming what it wants. The server responds with data, usually JSON, a structured text format both sides understand."
+      },
+      {
+        "title": "A real example",
+        "body": "A weather app asks a weather service API for the forecast at your coordinates. The service returns temperatures and conditions as data; the app draws the pretty screen."
+      },
+      {
+        "title": "Keys and limits",
+        "body": "Many APIs require a key identifying the caller, with rate limits on how often you may ask. Keys are secrets: they belong on servers, never in public code."
+      },
+      {
+        "title": "Why APIs matter to you",
+        "body": "APIs are why apps integrate: maps inside delivery apps, payments inside shops, calendars syncing everywhere. When an integration breaks, an API changed or a key expired."
+      }
+    ],
+    "tips": [
+      "Public APIs with documentation are a great way to learn programming with real data.",
+      "Error codes tell stories: 404 not found, 401 unauthorised, 429 too many requests."
+    ],
+    "troubleshooting": [
+      "An app feature suddenly broke after an update? Often an API change upstream; check the service status page before reinstalling."
+    ],
+    "faqs": [
+      {
+        "q": "Is an API a website?",
+        "a": "It uses web technology but returns data for programs, not pages for people."
+      },
+      {
+        "q": "What is JSON?",
+        "a": "A text format for structured data using names and values, readable by humans and machines alike."
+      }
+    ],
+    "thumbnail": "/thumbnails/what-is-an-api.svg",
+    "thumbnailAlt": "Guide cover illustration for: What Is an API? Explained With Examples"
+  },
+  {
+    "slug": "dns-explained",
+    "title": "DNS Explained: The Internet Phone Book",
+    "category": "explainers",
+    "subcategory": "internet",
+    "type": "explainer",
+    "excerpt": "How domain names become IP addresses, why DNS changes take time, and when changing your DNS server helps.",
+    "intro": "DNS, the Domain Name System, translates names people remember into addresses computers use. It is invisible until it breaks, then nothing loads despite a working connection.",
+    "need": [
+      "Curiosity only"
+    ],
+    "time": "5 minutes to read",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "Names versus numbers",
+        "body": "You remember example.com; routers need an IP address. DNS servers store the mapping and answer lookups in milliseconds, caching answers to stay fast."
+      },
+      {
+        "title": "The lookup chain",
+        "body": "Your device asks a resolver, usually run by your provider. If it does not know, it asks root, then domain, then authoritative servers, and caches the answer for next time."
+      },
+      {
+        "title": "Why changes take time",
+        "body": "Cached answers expire after a set time, the TTL. After changing a website host, some visitors see the old server until caches refresh. That delay is propagation."
+      },
+      {
+        "title": "Common record types",
+        "body": "A records point names to IPv4 addresses, AAAA to IPv6, CNAME aliases one name to another, MX directs email. Website setup usually touches A and CNAME."
+      },
+      {
+        "title": "When DNS is the problem",
+        "body": "Connected but nothing loads, while apps with cached addresses work, points at DNS. Restarting the router clears its cache; switching resolver is the next test."
+      }
+    ],
+    "tips": [
+      "Public resolvers from large providers are a legitimate troubleshooting step, with privacy trade-offs to consider.",
+      "Flush DNS cache commands exist on every platform when stale answers persist."
+    ],
+    "troubleshooting": [
+      "One site unreachable for you but fine for others? Likely a stale cached record. Wait for TTL expiry or flush your cache."
+    ],
+    "faqs": [
+      {
+        "q": "Is DNS secure?",
+        "a": "Classic DNS is unencrypted, so lookups can be observed. DNS over HTTPS encrypts them and is increasingly standard in browsers."
+      },
+      {
+        "q": "What is a domain registrar?",
+        "a": "The company you buy a domain name from. DNS hosting, where records live, can be the same or a different provider."
+      }
+    ],
+    "thumbnail": "/thumbnails/dns-explained.svg",
+    "thumbnailAlt": "Guide cover illustration for: DNS Explained: The Internet Phone Book"
+  },
+  {
+    "slug": "what-is-cloud-computing",
+    "title": "What Is Cloud Computing, Really?",
+    "category": "explainers",
+    "subcategory": "software",
+    "type": "explainer",
+    "excerpt": "Cloud means someone else computer, rented by the minute. Models, benefits, limits and what it means for your files.",
+    "intro": "Cloud computing sounds ethereal but is concrete: data centres full of servers, rented over the internet instead of bought and maintained yourself. Your photos, email and documents likely already live there.",
+    "need": [
+      "Curiosity only"
+    ],
+    "time": "6 minutes to read",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "The core idea",
+        "body": "Instead of owning a server, you rent computing, storage or software from a provider and reach it over the internet. They handle hardware, power and repairs."
+      },
+      {
+        "title": "Three common models",
+        "body": "Software as a Service is finished apps like webmail. Platform as a Service hosts your code. Infrastructure as a Service rents raw virtual servers. Most people use the first daily."
+      },
+      {
+        "title": "Why businesses moved",
+        "body": "Costs scale with use, capacity grows in minutes, and reliability comes from many data centres. Startups launch globally without buying hardware."
+      },
+      {
+        "title": "The honest limitations",
+        "body": "You depend on internet access and the provider pricing and policies. Data location matters for privacy law. Leaving a provider can be work if you use their unique services."
+      },
+      {
+        "title": "Your files in the cloud",
+        "body": "Photo and document sync services are cloud storage: copies on provider servers, synced to your devices. Sync is not backup against deletion, since deletions sync too; version history helps."
+      }
+    ],
+    "tips": [
+      "Check where a service stores data and how to export it before committing important work.",
+      "Two-factor authentication matters doubly for cloud accounts holding everything."
+    ],
+    "troubleshooting": [
+      "Files not syncing? Check storage quota first, then sign-in status, then pause and resume sync."
+    ],
+    "faqs": [
+      {
+        "q": "Is the cloud safer than my computer?",
+        "a": "Against theft, fire and disk failure, usually yes. Against account takeover, it depends on your password and two-factor habits."
+      },
+      {
+        "q": "What does serverless mean?",
+        "a": "Servers still exist; the provider runs your code on demand and bills per execution, so you manage no machines."
+      }
+    ],
+    "thumbnail": "/thumbnails/what-is-cloud-computing.svg",
+    "thumbnailAlt": "Guide cover illustration for: What Is Cloud Computing, Really?"
+  },
+  {
+    "slug": "ai-vs-machine-learning-explained",
+    "title": "AI vs Machine Learning, Explained",
+    "category": "explainers",
+    "subcategory": "ai",
+    "type": "explainer",
+    "excerpt": "Artificial intelligence, machine learning and large language models: how the terms nest, with everyday examples.",
+    "intro": "AI, machine learning and chatbots get used interchangeably, but they nest like Russian dolls. Sorting the terms makes news, products and claims much easier to judge.",
+    "need": [
+      "Curiosity only"
+    ],
+    "time": "6 minutes to read",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "Artificial intelligence is the umbrella",
+        "body": "AI is the broad goal of machines performing tasks that seem to need intelligence: understanding language, recognising images, planning. Rule-based systems counted as AI long before modern methods."
+      },
+      {
+        "title": "Machine learning is a method",
+        "body": "Instead of hand-writing rules, machine learning finds patterns in examples. Show a system many labelled photos and it learns features that distinguish cats from dogs."
+      },
+      {
+        "title": "Deep learning uses neural networks",
+        "body": "Large layered networks trained on huge data power modern image, speech and language systems. Scale, data and computing together produced the recent leap."
+      },
+      {
+        "title": "Large language models predict text",
+        "body": "Chatbots are trained to predict likely next words across enormous text collections, then tuned to follow instructions. Fluency is real; understanding in the human sense is debated, and factual errors remain common."
+      },
+      {
+        "title": "Everyday examples",
+        "body": "Spam filters, photo search, voice assistants, recommendations and translation are all machine learning, quietly running for years before chatbots made AI visible."
+      }
+    ],
+    "tips": [
+      "When a product claims AI, ask what it actually does: predicts, generates, classifies or just automates rules.",
+      "Training data shapes behaviour, including biases. Who collected the data matters."
+    ],
+    "troubleshooting": [
+      "AI answer sounds right but feels off? Verify load-bearing facts against primary sources; fluency is not evidence."
+    ],
+    "faqs": [
+      {
+        "q": "Is machine learning the same as AI?",
+        "a": "No. Machine learning is one approach inside the wider field of AI, currently the dominant one."
+      },
+      {
+        "q": "Do chatbots learn from my chats?",
+        "a": "Depends on the service and settings. Check data controls; many offer opt-outs from training use."
+      }
+    ],
+    "thumbnail": "/thumbnails/ai-vs-machine-learning-explained.svg",
+    "thumbnailAlt": "Guide cover illustration for: AI vs Machine Learning, Explained"
+  },
+  {
+    "slug": "how-websites-work",
+    "title": "How Websites Work: Browser, Server and Code",
+    "category": "explainers",
+    "subcategory": "internet",
+    "type": "explainer",
+    "excerpt": "Front end, back end, databases and hosting: the moving parts behind every page you open.",
+    "intro": "A website is files and programs on a server, delivered to your browser, which assembles the page. Knowing the parts explains loading delays, login systems and why some sites work offline.",
+    "need": [
+      "Curiosity only"
+    ],
+    "time": "6 minutes to read",
+    "difficulty": "Beginner",
+    "steps": [
+      {
+        "title": "The browser requests files",
+        "body": "Visiting a site, your browser asks the server for HTML, then CSS, JavaScript, images and fonts. Each is a separate request, which is why heavy pages load slowly."
+      },
+      {
+        "title": "Front end versus back end",
+        "body": "Front-end code runs in your browser and controls what you see. Back-end code runs on the server: logins, orders, search, anything needing private data or shared state."
+      },
+      {
+        "title": "Databases remember",
+        "body": "Accounts, posts and orders live in databases, structured stores the back end queries. The page you see is often assembled from database content at request time or built in advance."
+      },
+      {
+        "title": "Hosting and domains",
+        "body": "Hosting is rented server space where site files live. A domain name points via DNS to that server. HTTPS certificates encrypt the connection and prove identity."
+      },
+      {
+        "title": "Static versus dynamic",
+        "body": "Static sites serve prebuilt files: fast and secure. Dynamic sites generate pages per visitor: necessary for accounts and personalisation. Many modern sites blend both."
+      }
+    ],
+    "tips": [
+      "View page source in any browser to see the HTML your browser received.",
+      "Cookies are small notes sites store in your browser, for logins, preferences and, sometimes, tracking."
+    ],
+    "troubleshooting": [
+      "Site looks broken with unstyled text? The CSS file failed to load, often a network hiccup. A hard refresh usually fixes it."
+    ],
+    "faqs": [
+      {
+        "q": "What is a web server?",
+        "a": "Both the computer and the software answering browser requests. Context decides which meaning applies."
+      },
+      {
+        "q": "Why do some sites ask about cookies?",
+        "a": "Privacy law requires consent for non-essential tracking cookies in many regions."
+      }
+    ],
+    "thumbnail": "/thumbnails/how-websites-work.svg",
+    "thumbnailAlt": "Guide cover illustration for: How Websites Work: Browser, Server and Code"
+  },
+  {
+    "slug": "password-managers-compared",
+    "title": "Password Managers Compared: What Actually Differs",
+    "category": "comparisons",
+    "subcategory": "security-tools",
+    "type": "comparison",
+    "excerpt": "Built-in versus dedicated password managers compared on documented features: sync, sharing, passkeys and recovery. Research-based, no invented testing.",
+    "intro": "This is a research-based comparison using documented features, not hands-on lab testing, and prices change often so check current plans before deciding. The right choice depends mostly on your devices and sharing needs.",
+    "need": [
+      "A list of devices you use daily"
+    ],
+    "time": "8 minutes to read",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Built-in managers: Apple, Google, browsers",
+        "body": "Free, already installed, and fill passwords smoothly on their own platforms. Apple Passwords syncs across Apple devices and supports passkeys and verification codes. Google Password Manager syncs with your Google account across Chrome and Android. Limits appear when you mix platforms heavily or need family sharing controls."
+      },
+      {
+        "title": "Dedicated managers",
+        "body": "Cross-platform apps such as 1Password, Bitwarden and Dashlane sync everywhere, add secure sharing, emergency access, breach monitoring and organisation features. Bitwarden offers a free tier and open-source clients. You pay for polish and family or team features."
+      },
+      {
+        "title": "Security features to compare",
+        "body": "Look for end-to-end encryption where the provider cannot read your vault, passkey support, two-factor options for the manager itself, and independent security audits published by the vendor."
+      },
+      {
+        "title": "Recovery is the deciding factor",
+        "body": "Ask how you get back in if you forget the master password or lose devices. Emergency contacts, recovery kits and account recovery flows differ widely and matter on the worst day, not the best."
+      },
+      {
+        "title": "Our honest recommendation path",
+        "body": "Single-platform users: start with the built-in manager today, it beats reuse. Mixed devices or family sharing: a dedicated manager earns its keep. Either way, unique passwords plus two-factor is the win."
+      }
+    ],
+    "tips": [
+      "Export options matter. Confirm you can export your vault before committing years of passwords.",
+      "Enable two-factor on the manager account itself, and store recovery details offline."
+    ],
+    "troubleshooting": [
+      "Manager not filling a site? Check the saved URL matches the login page domain; subdomains often differ."
+    ],
+    "faqs": [
+      {
+        "q": "Are free password managers safe?",
+        "a": "Reputable free options, built-in or Bitwarden free tier, use strong encryption. Avoid unknown free tools with no audits or business model."
+      },
+      {
+        "q": "What about passkeys?",
+        "a": "Passkeys replace passwords with cryptographic keys synced by your manager or platform. Support is growing; managers that store passkeys future-proof you."
+      }
+    ],
+    "thumbnail": "/thumbnails/password-managers-compared.svg",
+    "thumbnailAlt": "Guide cover illustration for: Password Managers Compared: What Actually Differs"
+  },
+  {
+    "slug": "web-browsers-compared",
+    "title": "Web Browsers Compared: Chrome, Edge, Firefox and Safari",
+    "category": "comparisons",
+    "subcategory": "browsers",
+    "type": "comparison",
+    "excerpt": "The major browsers compared on documented strengths: speed, privacy controls, sync and platform fit. Research-based, no invented benchmarks.",
+    "intro": "This research-based comparison uses documented features rather than invented benchmark numbers, because real-world speed depends on your device and extensions. Choose by platform, privacy stance and sync needs.",
+    "need": [
+      "Your main devices in mind"
+    ],
+    "time": "8 minutes to read",
+    "difficulty": "Easy",
+    "steps": [
+      {
+        "title": "Google Chrome",
+        "body": "The compatibility benchmark: sites test against Chrome first, extensions are plentiful, and sync ties to a Google account. The trade-off is Google data collection and heavier resource use with many tabs."
+      },
+      {
+        "title": "Microsoft Edge",
+        "body": "Built on the same Chromium engine as Chrome, so sites and extensions work, with Microsoft account sync, built-in tools like vertical tabs and collections, and tighter Windows integration. Prompts to use Microsoft services are the common complaint."
+      },
+      {
+        "title": "Mozilla Firefox",
+        "body": "Independent engine, strong privacy controls including tracking protection by default, and no advertising business model. A small share of sites optimise only for Chromium, so occasional quirks appear."
+      },
+      {
+        "title": "Apple Safari",
+        "body": "Best battery life and integration on Mac, iPhone and iPad, with iCloud sync, passkeys and privacy features like tracker prevention. Only available on Apple platforms, and extensions are fewer."
+      },
+      {
+        "title": "How to choose",
+        "body": "Apple-only household: Safari. Windows plus Android with Google services: Chrome. Windows with Microsoft services: Edge. Privacy-first and cross-platform: Firefox. Any modern browser beats an outdated one; keep it updated."
+      }
+    ],
+    "tips": [
+      "Extensions are the usual cause of browser slowness. Audit them before switching browsers.",
+      "Import tools move bookmarks and passwords between browsers in minutes, so trying one is low-risk."
+    ],
+    "troubleshooting": [
+      "One site broken in your browser? Test in a private window to rule out extensions, then try a second browser to isolate the cause."
+    ],
+    "faqs": [
+      {
+        "q": "Which browser is fastest?",
+        "a": "On modern hardware differences are small and workload-dependent. Extensions and tab count matter more than brand."
+      },
+      {
+        "q": "Should I use the same browser everywhere?",
+        "a": "Sync makes life easier, so yes if your platforms allow it. Password managers reduce the lock-in either way."
+      }
+    ],
+    "thumbnail": "/thumbnails/web-browsers-compared.svg",
+    "thumbnailAlt": "Guide cover illustration for: Web Browsers Compared: Chrome, Edge, Firefox and Safari"
+  }
+]

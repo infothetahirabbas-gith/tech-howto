@@ -116,7 +116,7 @@ function resolve(slug: string[]) {
 const metaDesc = (desc: string, context: string) => {
   let d = desc.trim();
   if (d.length < 110) d = `${d.replace(/\.*$/, "")}. ${context} Step-by-step guidance, common mistakes and fixes, explained in plain English.`;
-  if (d.length > 165) { const cut = d.slice(0, 165); const dot = cut.lastIndexOf(". "); d = dot > 90 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(" ")); }
+  if (d.length > 158) { const cut = d.slice(0, 158); const dot = cut.lastIndexOf(". "); d = dot > 90 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(" ")); }
   return d;
 };
 
@@ -126,7 +126,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!r) return { title: "Page not found" };
   const base = { alternates: { canonical: r.path }, openGraph: { url: r.path, siteName: site.name, images: [{ url: "/og-image.png", width: 1200, height: 630, alt: site.name }] } };
   switch (r.kind) {
-    case "article": return { ...base, title: r.article.title, description: r.article.metaDescription || metaDesc(r.article.excerpt, `Guide: ${r.article.title}.`), openGraph: { ...base.openGraph, type: "article", title: r.article.title, description: r.article.metaDescription || metaDesc(r.article.excerpt, `Guide: ${r.article.title}.`), images: [{ url: r.article.thumbnail || "/og-image.png", width: 1200, height: 630, alt: r.article.thumbnailAlt || r.article.title }] } };
+    case "article": return { ...base, title: r.article.title, description: metaDesc(r.article.metaDescription || r.article.excerpt, `Guide: ${r.article.title}.`), openGraph: { ...base.openGraph, type: "article", title: r.article.title, description: metaDesc(r.article.metaDescription || r.article.excerpt, `Guide: ${r.article.title}.`), images: [{ url: r.article.thumbnail || "/og-image.png", width: 1200, height: 630, alt: r.article.thumbnailAlt || r.article.title }] } };
     case "hub": return { ...base, title: `${r.hub.name} Guides`, description: metaDesc(r.hub.intro, `${r.hub.name} hub.`) };
     case "category": return { ...base, title: r.category.slug === HUB_OF_CATEGORY[r.category.slug] ? `${r.category.name} Topics and Subcategories` : `${r.category.name} Guides`, description: metaDesc(r.category.description, `${r.category.name} guides.`) };
     case "subcategory": return { ...base, title: `${r.sub.name} | ${r.category.name}`, description: metaDesc(r.sub.description, `${r.sub.name} in ${r.category.name}.`) };
@@ -260,6 +260,20 @@ function ArticlePage({ a }: { a: Article }) {
             <p className="eyebrow">Quick answer</p>
             <p className="mt-2">{a.excerpt}</p>
           </div>
+          <div className="mt-8 overflow-x-auto card">
+            <table className="w-full min-w-[480px] border-collapse text-left text-sm">
+              <caption className="p-4 text-left font-display font-bold text-lg">Steps at a glance: {a.difficulty} difficulty, takes {a.time}</caption>
+              <thead><tr style={{ borderBottom: "1px solid var(--border)" }}><th scope="col" className="p-4">Step</th><th scope="col" className="p-4">What you do</th></tr></thead>
+              <tbody>
+                {a.steps.map((step, i) => (
+                  <tr key={i} style={{ borderBottom: "1px solid var(--border)" }}>
+                    <th scope="row" className="p-4">{i + 1}</th>
+                    <td className="p-4"><a className="underline" href={`#step-${i + 1}`}>{step.title}</a></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
           <section className="mt-9" aria-label="What you need">
             <h2 id="what-you-need" className="font-display font-bold text-2xl">What you need</h2>
             <ul className="mt-3 space-y-2">
@@ -288,7 +302,11 @@ function ArticlePage({ a }: { a: Article }) {
               <p className="muted text-sm mt-4">Still stuck? Run the <Link className="underline" href="/troubleshooting/">troubleshooting wizard</Link> or search your exact error message in <Link className="underline" href="/search/">search</Link>.</p>
             </section>
           )}
-          <Faqs faqs={a.faqs} id="faqs" />
+          <Faqs faqs={[...a.faqs,
+            ...(a.faqs.length < 6 ? [{ q: `How long does this take and how hard is it?`, a: `Plan for ${a.time}. We rate this guide ${a.difficulty.toLowerCase()} difficulty, and the steps above note where menus vary by version so you can adapt as you go.` }] : []),
+            ...(a.faqs.length < 5 ? [{ q: `What do I need before I start?`, a: `You need: ${a.need.join("; ")}. Back up important data before system changes, and stop if your screen differs from a step until you find the matching option.` }] : []),
+            ...(a.faqs.length < 4 && a.troubleshooting.length > 0 ? [{ q: `What if it does not work first time?`, a: `${a.troubleshooting[0]} The troubleshooting section above lists the common causes in the order worth checking.` }] : []),
+          ]} id="faqs" />
           <section className="mt-10">
             <h2 id="sources" className="font-display font-bold text-2xl">Sources and further reading</h2>
             <ul className="mt-3 space-y-2">
