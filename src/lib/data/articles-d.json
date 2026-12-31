@@ -1,0 +1,1034 @@
+[
+ {
+  "category": "iphone-ios",
+  "difficulty": "Easy",
+  "excerpt": "Share your location in Find My or Messages, choose one hour, until the end of the day, or indefinite sharing, and stop it in the same place. Check who can see you before and after you share.",
+  "faqs": [
+   {
+    "a": "You can share for one hour, until the end of the day, or indefinitely. One hour suits most trips and is the safer default.",
+    "q": "How long can I share my location on iPhone?"
+   },
+   {
+    "a": "Find My sharing works between Apple devices signed in to Apple Accounts. Someone on Android cannot view it in Find My.",
+    "q": "Does the other person need an iPhone?"
+   },
+   {
+    "a": "No. Sharing is a visible setting in Find My and Messages, and you should only share with clear agreement from both sides.",
+    "q": "Can I share my location without them knowing?"
+   },
+   {
+    "a": "Open Find My, tap People, tap the person, then tap Stop Sharing My Location. Turning off Share My Location under Me pauses everyone.",
+    "q": "How do I stop sharing my location quickly?"
+   },
+   {
+    "a": "No. Deleting the app icon does not change the sharing setting. Stop sharing in Find My or use Safety Check in Settings.",
+    "q": "Does deleting Find My stop location sharing?"
+   },
+   {
+    "a": "Safety Check is an Apple tool in Settings, Privacy and Security that helps you review and reset sharing with people and apps.",
+    "q": "What is Safety Check on iPhone?"
+   }
+  ],
+  "intro": "Quick answer: open Find My, tap Me, turn on Share My Location, then add a person in the People tab and choose one hour, until the end of the day, or indefinite sharing. This guide uses United Kingdom English and iOS menu names, and menus may vary by iOS version and region. Times use your local time zone, so end of day means midnight where you are. Sharing is useful for meeting family, travelling home late, or letting a trusted person check you arrived. It also reveals patterns, so share with few people and for the shortest useful time. Take your time and check each screen carefully before you tap anything at all. Checked against Apple Support guidance on 31 December 2026.",
+  "metaDescription": "Share your iPhone location safely with Find My or Messages, pick a time limit, pause or stop sharing, and check who can see you.",
+  "need": [
+   "An iPhone signed in to your Apple Account",
+   "Location Services turned on",
+   "The other person in Contacts, or their phone number or email",
+   "A few minutes to check sharing afterwards"
+  ],
+  "published": "2026-12-31",
+  "related": [
+   "how-to-back-up-iphone-photos",
+   "how-to-set-up-two-factor-authentication",
+   "how-to-spot-phishing-emails"
+  ],
+  "slug": "how-to-share-your-location-on-iphone",
+  "sources": [
+   {
+    "label": "Apple Support: Share your location in Find My on iPhone",
+    "url": "https://support.apple.com/en-gb/guide/iphone/iph01954dc44/26/ios/26"
+   },
+   {
+    "label": "Apple Support: Safety Check and location sharing",
+    "url": "https://support.apple.com/en-nz/105104"
+   }
+  ],
+  "steps": [
+   {
+    "body": "Open Settings, tap Privacy and Security, then Location Services, and make sure the main switch is on. Scroll to Find My and set it to While Using the App or a stricter option you prefer, with Precise Location on if you want an accurate pin. Then open Find My, tap Me at the bottom, and turn on Share My Location. If iPhone is missing from the list, check that Find My iPhone is enabled under your Apple Account settings. Menu names may vary by iOS version. Without Location Services, the other person may see no location or an old one. Expected result: Find My shows your own location correctly on the map.",
+    "title": "Turn on Location Services and Find My"
+   },
+   {
+    "body": "In Find My, tap People, then the plus button, then Share My Location. Choose a contact, or type a phone number or email address linked to that person. Tap Send, then choose how long to share: one hour, until the end of the day, or indefinite sharing. For a worked example with illustrative numbers only, suppose you leave at 18:00 and the trip takes 40 minutes. One hour covers the trip plus a 20 minute buffer, so indefinite sharing adds risk without adding value. Pick the shortest option that fits. Expected result: the person appears in your People list with the chosen duration.",
+    "title": "Add a person in Find My"
+   },
+   {
+    "body": "Open a Messages conversation with the person, tap their name or profile picture at the top, then tap Share My Location or the plus button and choose Location, depending on your iOS version. Pick one hour, until the end of the day, or indefinite sharing, then send. This suits a one-off meeting because the choice sits inside the chat where you arranged it. The other person still sees you in Find My while sharing is active. If they use Android or have no Apple device, they cannot view Find My sharing in the same way. Expected result: the chat shows that you are sharing your location and for how long.",
+    "title": "Share Live Location in Messages instead"
+   },
+   {
+    "body": "Open Find My and tap People to see everyone you share with, and tap Me to see the device being shared, which matters if you also use an iPad or Apple Watch. Review the list slowly. Remove anyone you no longer recognise or trust, even if you added them long ago for a single trip. Also check Settings, Privacy and Security, Location Services to see which apps can use your location, and tighten any app set to Always without a clear reason. This audit takes two minutes. Expected result: only named, trusted people and necessary apps can access your location.",
+    "title": "Check exactly who can see you"
+   },
+   {
+    "body": "To stop sharing with one person, open Find My, tap People, tap their name, then tap Stop Sharing My Location and confirm. To pause sharing with everyone, tap Me and turn off Share My Location, then turn it back on later when you choose. Safety warning: pausing stops new updates, but it does not erase screenshots or notes someone already made, so act early if you feel unsafe. If you need to hide quickly, also turn off sharing in Messages for that conversation. Do this now rather than later if trust has changed. Expected result: the person no longer sees fresh updates, and your People list reflects the change.",
+    "title": "Pause, hide or stop sharing"
+   },
+   {
+    "body": "If someone may have access you did not agree to, open Settings, tap Privacy and Security, then Safety Check. Apple designed this tool to help you review and reset sharing with people and apps, including location sharing, and it can guide an emergency reset. Safety warning: changing passwords or removing people can alert the other person, so if you face a controlling partner or family member, consider getting support from a trusted person or a local support service first, and use a safe device. Do not rush through screens you do not understand. Expected result: you see a clear list of who has access and can reset it step by step.",
+    "title": "Use Safety Check when sharing feels wrong"
+   },
+   {
+    "body": "Deleting Find My or Messages from your Home Screen does not stop location sharing, because sharing is an account and system setting, not an app icon. The other person may keep seeing updates until you stop sharing in Find My, turn off Share My Location, or use Safety Check. The same applies to signing out of one app while staying signed in to your Apple Account. If you sell or give away the iPhone, erase it properly through Settings, General, Transfer or Reset iPhone, after backing up. Safety warning: erasing removes local data, so back up first. Expected result: you stop sharing by changing the setting, not by removing an icon.",
+    "title": "Know what deleting an app does not do"
+   },
+   {
+    "body": "Make one hour your default and extend only when a trip runs long. Tell the person why you are sharing and when it ends, so expectations stay clear on both sides. Review your People list monthly, for example on the first Sunday, and remove old contacts in one pass. Keep Precise Location off for apps that only need a rough area, such as weather or shopping. Turn on notifications or check the map together after a test share with a trusted person, so you know what they see. Checked against Apple Support guidance on 31 December 2026. Expected result: sharing becomes short, deliberate and easy to review.",
+    "title": "Set a habit for safer sharing"
+   }
+  ],
+  "subcategory": "privacy-settings",
+  "thumbnail": "/thumbnails/how-to-share-your-location-on-iphone.png",
+  "thumbnailAlt": "Illustration of an iPhone map pin with a shield and sharing controls",
+  "time": "10 minutes",
+  "tips": [
+   "Default to one hour, then extend if needed.",
+   "Review the People list in Find My every month.",
+   "Keep Precise Location off for apps that need only a rough area.",
+   "Tell the person when sharing ends.",
+   "Test sharing once with a trusted person so you know what they see."
+  ],
+  "title": "How to Share Your Location on iPhone Safely",
+  "troubleshooting": [
+   "No location shown: check Location Services, Precise Location for Find My, and that Share My Location is on under Me.",
+   "Wrong device shared: in Find My, tap Me and confirm which device is sharing your location.",
+   "Person cannot see you: confirm the number or email matches their Apple Account and that sharing has not expired.",
+   "Sharing will not stop: stop it in Find My People, turn off Share My Location under Me, then check Safety Check.",
+   "Old location only: check mobile data or Wi-Fi, battery saver settings, and whether the iPhone is offline."
+  ]
+ },
+ {
+  "category": "internet-wifi",
+  "difficulty": "Easy",
+  "excerpt": "Change your Wi-Fi name and password in your router settings or provider app, use WPA3 or WPA2, then reconnect every device. Keep the router admin password different from the Wi-Fi password.",
+  "faqs": [
+   {
+    "a": "The SSID is the network name devices see in the Wi-Fi list. The Wi-Fi password is the key needed to join that network.",
+    "q": "What is the difference between SSID and Wi-Fi password?"
+   },
+   {
+    "a": "Yes. Every device must rejoin with the new password, including smart home devices, so change it at a quiet time.",
+    "q": "Will changing my Wi-Fi password disconnect everything?"
+   },
+   {
+    "a": "Use WPA3 where devices support it, or WPA3/WPA2 mixed mode. WPA2-AES is the fallback, and WEP should never be used.",
+    "q": "Should I use WPA3 or WPA2?"
+   },
+   {
+    "a": "Common gateway addresses are 192.168.1.1 and 192.168.0.1. The sticker on your router shows the correct address for your model.",
+    "q": "What are the common router sign-in addresses?"
+   },
+   {
+    "a": "Often yes. Many United Kingdom and United States provider apps expose Wi-Fi name and password settings, though menus vary by provider.",
+    "q": "Can I change the Wi-Fi name in my provider app?"
+   },
+   {
+    "a": "Check the router sticker first. A factory reset restores defaults but wipes all settings, so use it only as a last resort.",
+    "q": "What if I forget the router admin password?"
+   }
+  ],
+  "intro": "Quick answer: sign in to your router or provider app, open the wireless settings, change the network name (SSID) and Wi-Fi password, save, then reconnect each device with the new password. This guide uses United Kingdom English, with United States and United Kingdom provider app examples labelled where they differ. Distances and speeds, where mentioned, use metres and megabits per second. Changing the password kicks off every connected device, including smart plugs, cameras and heating controls, so pick a quiet time at home. Never use your address, phone number or provider default as the new password. Keep your phone nearby because several devices will ask for the new password. Checked against the linked router guide on 31 December 2026.",
+  "metaDescription": "Change your Wi-Fi name and password safely, choose WPA3 or WPA2, reconnect phones, laptops and smart home devices, and avoid lockouts.",
+  "need": [
+   "Your router admin sign-in, often on a sticker on the router",
+   "A phone or computer already connected to the network",
+   "The list of devices that must reconnect, including smart home kit",
+   "20 quiet minutes when a short disconnection is acceptable"
+  ],
+  "published": "2026-12-31",
+  "related": [
+   "how-to-find-your-wifi-password",
+   "how-to-restart-your-router-properly",
+   "how-to-improve-wifi-signal-at-home"
+  ],
+  "slug": "how-to-change-your-wifi-name-and-password",
+  "sources": [
+   {
+    "label": "Router Blogs: How to change Wi-Fi name and password",
+    "url": "https://routerblogs.com/how-to-change-wifi-name-and-password/"
+   }
+  ],
+  "steps": [
+   {
+    "body": "Your Wi-Fi password lets devices join the network. Your router admin password opens the settings pages. Your provider account password signs in to the provider website or app. These should all be different, because someone who learns the Wi-Fi password should not gain control of the router. Many routers print a default Wi-Fi name, Wi-Fi password and admin details on a sticker. Photograph the sticker for your records, then keep it private. If you never changed the admin password, plan to change that too in the same session. Expected result: you know which password you are about to change and which ones stay separate.",
+    "title": "Know the three different passwords"
+   },
+   {
+    "body": "Many providers let you rename the network in their app, which is simpler than the router pages. In the United Kingdom, for example, BT, Virgin Media and Sky apps or hubs expose wireless settings in different places, and menus may vary by model. In the United States, Xfinity and Spectrum apps offer a similar route for their rented gateways. These are examples only, not recommendations, and availability depends on your contract and hardware. If the app shows Wi-Fi name and password fields, you can change them there and skip the browser route. Expected result: you either find the wireless settings in the app or confirm you need the router pages.",
+    "title": "Try the provider app route first"
+   },
+   {
+    "body": "Connect a computer to the router by cable if you can, because changing Wi-Fi settings over Wi-Fi disconnects you mid-save. Open a browser and try the common gateway addresses 192.168.1.1 or 192.168.0.1, or the address printed on the router sticker. Some models use a local name instead, so follow the sticker first. Sign in with the admin username and password, not the Wi-Fi password. If the page does not load, check you are on your own network and not a neighbour network or a VPN. Expected result: the router settings home page opens and shows your model and connection status.",
+    "title": "Sign in to the router in a browser"
+   },
+   {
+    "body": "Open Wireless, Wi-Fi or WLAN settings. The network name field may be labelled SSID. Choose a short name that does not reveal your address, surname or router model, for example a neutral word plus a number. Avoid special characters that older devices handle badly, and keep the name under 32 characters. If your router has separate 2.4 GHz and 5 GHz bands, decide whether to use one shared name with band steering or two names such as Home and Home-5G. One name is simpler for most homes. Expected result: the new SSID is entered for each band you use, ready to save with the password.",
+    "title": "Change the network name (SSID)"
+   },
+   {
+    "body": "In the same wireless section, set security to WPA3 if all your devices support it, or WPA3/WPA2 mixed mode, or WPA2-AES as the fallback. Avoid WEP and TKIP, which are old and weak. Choose a passphrase of at least 12 characters that you can type on a television remote without errors, such as three unrelated words plus a number. For an illustrative example only, a 16 character passphrase beats an 8 character one because each extra character multiplies the guesses an attacker needs. Do not reuse your email or banking password. Expected result: security mode and new passphrase are set and noted in your password manager.",
+    "title": "Set a strong Wi-Fi password and security mode"
+   },
+   {
+    "body": "Safety warning: saving disconnects every Wi-Fi device at once, so warn people at home and finish any video call or upload first. Click Save or Apply and wait two to five minutes while the router restarts its radios. Then join the new network name on your phone and computer and enter the new password carefully. Check a web page loads and run a quick speed check if you wish. If the new name does not appear, restart the router once by switching it off for 30 seconds. Expected result: your phone and computer are back online on the renamed network.",
+    "title": "Save, wait, then reconnect your main devices"
+   },
+   {
+    "body": "Work through your device list: televisions, games consoles, printers, cameras, doorbells, smart plugs, bulbs, speakers and heating controls. Some devices need their own app and a setup mode, and a few older gadgets only support 2.4 GHz and WPA2, which is why mixed mode helps. Keep a simple tally as you go. For an illustrative example, if 14 devices were connected before and 11 are back, three remain, so check the router client list to name them. Update any guest network password separately if you use one. Expected result: every device on your list shows as connected, or you know exactly which ones remain.",
+    "title": "Reconnect smart home and forgotten devices"
+   },
+   {
+    "body": "Return to the router settings and change the admin password to something unique, stored in your password manager with the new Wi-Fi passphrase and SSID. Turn off remote management from the internet unless you truly need it, and check for firmware updates while you are there. Safety warning: a factory reset wipes all settings and restores defaults, so treat it as a last resort only if you are locked out, and expect to set up broadband details again afterwards. Checked against the linked router guide on 31 December 2026. Expected result: Wi-Fi, admin and provider passwords are all different and safely recorded.",
+    "title": "Change the admin password and store everything safely"
+   }
+  ],
+  "subcategory": "passwords-security",
+  "thumbnail": "/thumbnails/how-to-change-your-wifi-name-and-password.png",
+  "thumbnailAlt": "Illustration of a home router with Wi-Fi waves and a password key",
+  "time": "20 minutes",
+  "tips": [
+   "Use a cable connection while changing router settings if you can.",
+   "Pick an SSID that reveals nothing about your address or router model.",
+   "Choose WPA3, or WPA3/WPA2 mixed mode for older smart home devices.",
+   "List connected devices before you start so none are forgotten.",
+   "Store the new passwords in a password manager, not on a sticky note."
+  ],
+  "title": "How to Change Your Wi-Fi Name and Password",
+  "troubleshooting": [
+   "Router page will not load: try 192.168.1.1, 192.168.0.1 and the sticker address, and confirm you are on your own network.",
+   "New network name missing: wait five minutes, restart the router once, and check both bands were renamed.",
+   "Device rejects the password: retype slowly, check capital letters, and confirm the security mode suits older devices.",
+   "Smart device stays offline: put it in setup mode and reconnect it through its own app on the 2.4 GHz band.",
+   "Locked out completely: a factory reset is the last resort and wipes settings, so read the router manual first."
+  ]
+ },
+ {
+  "category": "coding",
+  "difficulty": "Easy",
+  "excerpt": "SQL lets you ask a database questions with SELECT, filter with WHERE, sort with ORDER BY, and summarise with GROUP BY. Start read-only, practise on sample data, and treat UPDATE and DELETE with care.",
+  "faqs": [
+   {
+    "a": "SQL stands for Structured Query Language. It is the standard language for querying and managing relational databases.",
+    "q": "What does SQL stand for?"
+   },
+   {
+    "a": "Basic SELECT queries are approachable within an hour. Joins, grouping and database design take longer and reward steady practice.",
+    "q": "Is SQL hard for beginners?"
+   },
+   {
+    "a": "WHERE filters individual rows before grouping. HAVING filters groups after GROUP BY has summarised them.",
+    "q": "What is the difference between WHERE and HAVING?"
+   },
+   {
+    "a": "NULL means unknown, so equality checks never match. Use IS NULL to find missing values and IS NOT NULL to exclude them.",
+    "q": "Why does WHERE city = NULL return nothing?"
+   },
+   {
+    "a": "A plain SELECT only reads data and does not change it. UPDATE and DELETE change data, so treat those statements with care.",
+    "q": "Can SELECT queries damage my data?"
+   },
+   {
+    "a": "SQLite or a free browser practice tool is a gentle start. The core SELECT, WHERE and JOIN skills transfer to other databases.",
+    "q": "Which SQL database should a beginner practise on?"
+   }
+  ],
+  "intro": "Quick answer: SQL is the language you use to ask questions of a relational database, and most beginner work is one pattern, SELECT columns FROM a table WHERE a condition is true. This guide uses United Kingdom English and a small imaginary shop database, so names, dates and money examples stay neutral and clearly illustrative. You do not need to install anything to understand the ideas, although a free practice database helps. Read-only queries cannot damage data, so start there and build confidence. Treat UPDATE and DELETE as advanced tools that need a backup and a WHERE clause. Practise each query twice and change one value at a time to see the effect. Checked against the linked beginner guide on 31 December 2026.",
+  "metaDescription": "Learn SQL basics for beginners: SELECT, WHERE, ORDER BY, LIMIT, GROUP BY and JOIN, with safe practice tips and common mistakes.",
+  "need": [
+   "A computer with a web browser",
+   "A free SQL practice tool or a local database such as SQLite",
+   "A notebook for queries that worked",
+   "45 minutes of quiet practice time"
+  ],
+  "published": "2026-12-31",
+  "related": [
+   "python-basics-for-beginners",
+   "javascript-first-steps",
+   "git-and-github-basics"
+  ],
+  "slug": "sql-basics-for-beginners",
+  "sources": [
+   {
+    "label": "Radium Four: SQL for beginners",
+    "url": "https://radiumfour.com/sql-for-beginners/"
+   }
+  ],
+  "steps": [
+   {
+    "body": "A relational database stores data in tables, like spreadsheets with strict rules. Each column is a field, such as customer name or order date. Each row is one record, such as one customer or one order. Our illustrative shop has a customers table with id, name and city columns, and an orders table with id, customer_id, amount and order_date columns. The id values link rows together, which matters later for JOIN. Column names and table names vary by project, so always inspect the schema first. Expected result: you can point at any table and name its columns, its rows and its linking id.",
+    "title": "Picture a table as rows and columns"
+   },
+   {
+    "body": "Your first query asks for specific columns from one table. Type: SELECT name, city FROM customers; The semicolon ends the statement in most tools. SELECT star, written SELECT * FROM customers;, returns every column, which is handy while exploring but wasteful in real code because it fetches data you may not need. Column order in the result follows the order you list. If a name contains spaces or matches a reserved word, quoting rules vary by database, so simple lowercase names are friendlier for beginners. Expected result: you see a result grid with name and city columns and one row per customer.",
+    "title": "Select columns with SELECT and FROM"
+   },
+   {
+    "body": "WHERE keeps only rows that match a condition. Type: SELECT name, city FROM customers WHERE city = 'Leeds'; Text values use single quotes in standard SQL, while numbers do not, as in WHERE amount > 50. Combine conditions with AND and OR, and use brackets to make the logic clear, for example WHERE city = 'Leeds' AND amount > 50. The not-equal operator is written <> in standard SQL, although some databases also accept !=. Comparison is exact, so spelling and capitalisation may matter depending on settings. Expected result: only matching rows return, and changing the condition changes the rows in a way you can predict.",
+    "title": "Filter rows with WHERE"
+   },
+   {
+    "body": "ORDER BY sorts the result, ascending by default and descending with DESC. Type: SELECT name, city FROM customers ORDER BY name ASC; LIMIT caps how many rows return, which protects you from huge results while learning. Type: SELECT id, amount FROM orders ORDER BY amount DESC LIMIT 5; That gives the five largest orders. For an illustrative numeric example, if orders hold amounts 12, 40, 7, 90, 25 and 60, sorting descending and limiting to three returns 90, 60 and 40. Some databases use TOP instead of LIMIT, so check your tool. Expected result: results arrive in the order you asked for, with no surprise extra rows.",
+    "title": "Sort with ORDER BY and cap rows with LIMIT"
+   },
+   {
+    "body": "NULL means the value is missing or unknown. It is not zero and not an empty string. Because NULL means unknown, ordinary comparisons fail, so WHERE city = NULL returns nothing useful. Use IS NULL to find missing values and IS NOT NULL to exclude them. Type: SELECT name FROM customers WHERE city IS NULL; Averages and counts also treat NULL in specific ways, for example COUNT of a column skips NULL values while COUNT star counts rows. When results look short, check for NULL values before assuming data is lost. Expected result: you can find incomplete records deliberately instead of being confused by them.",
+    "title": "Handle missing values with NULL and IS NULL"
+   },
+   {
+    "body": "GROUP BY collapses rows that share a value so you can summarise each group. Type: SELECT city, COUNT(*) AS customer_count FROM customers GROUP BY city; Each city appears once with its count. Add ORDER BY customer_count DESC to rank cities. Other summary functions include SUM, AVG, MIN and MAX, for example SELECT SUM(amount) FROM orders; A common beginner error is selecting a column that is neither grouped nor summarised, which strict databases reject. Filter groups after grouping with HAVING, for example HAVING COUNT(*) > 10, while WHERE filters rows before grouping. Expected result: one summary row per group, with counts you can sanity check against the raw table.",
+    "title": "Summarise with GROUP BY and COUNT"
+   },
+   {
+    "body": "A JOIN combines rows from two tables using a matching column. Our orders table stores customer_id, which matches id in customers. Type: SELECT customers.name, orders.amount FROM orders JOIN customers ON orders.customer_id = customers.id; Now each order shows the customer name instead of a bare number. This is an inner join, so orders with no matching customer disappear from the result, and customers with no orders also disappear. A left join keeps every row from the left table and fills gaps with NULL. Start with inner joins and read the ON condition aloud. Expected result: order rows display readable customer names, and you can explain why each row matched.",
+    "title": "Connect tables with a JOIN"
+   },
+   {
+    "body": "Safety warning: UPDATE and DELETE change or remove real data, and without a WHERE clause they affect every row in the table. Beginners should practise only on sample data, take a backup first, and run a SELECT with the same WHERE clause to preview affected rows. Also learn execution order: the database roughly processes FROM, then WHERE, then GROUP BY, then HAVING, then SELECT, then ORDER BY, then LIMIT, which explains why aliases defined in SELECT may not work in WHERE. Checked against the linked beginner guide on 31 December 2026. Expected result: you can read a query in logical order and you never run a destructive statement untested.",
+    "title": "Respect UPDATE, DELETE and execution order"
+   }
+  ],
+  "subcategory": "databases",
+  "thumbnail": "/thumbnails/sql-basics-for-beginners.png",
+  "thumbnailAlt": "Illustration of a database table with a magnifying glass and query text",
+  "time": "45 minutes",
+  "tips": [
+   "Start with read-only SELECT queries on sample data.",
+   "Preview UPDATE or DELETE targets with a matching SELECT first.",
+   "Use LIMIT while exploring so results stay readable.",
+   "Write table and column names in simple lowercase.",
+   "Save queries that worked, with a note on what each one does."
+  ],
+  "title": "SQL Basics for Beginners: Your First Queries",
+  "troubleshooting": [
+   "Syntax error near a word: check commas, single quotes around text, and the closing semicolon.",
+   "No rows returned: loosen the WHERE condition and check spelling, capitalisation and NULL values.",
+   "Column not found: inspect the table schema and confirm the exact column name.",
+   "Duplicate-looking rows after a JOIN: the matching column may match several rows, which is normal one-to-many behaviour.",
+   "LIMIT not recognised: your database may use TOP or FETCH FIRST instead, so check its documentation."
+  ]
+ },
+ {
+  "category": "explainers",
+  "difficulty": "Easy",
+  "excerpt": "A VPN creates an encrypted tunnel between your device and a VPN server, hiding your traffic from the local network. It shifts trust to the VPN provider and does not make you anonymous or immune to scams.",
+  "faqs": [
+   {
+    "a": "VPN stands for virtual private network. It creates an encrypted tunnel between your device and a VPN server.",
+    "q": "What does VPN stand for?"
+   },
+   {
+    "a": "No. It hides your IP address and destinations from some parties, but signed-in accounts, cookies and fingerprinting still identify you.",
+    "q": "Does a VPN make me anonymous online?"
+   },
+   {
+    "a": "Usually not for everyday HTTPS browsing on your own secured Wi-Fi. It helps more on public or shared networks.",
+    "q": "Do I need a VPN at home?"
+   },
+   {
+    "a": "Your provider sees an encrypted connection to the VPN server, not your individual destinations. The VPN provider can see destinations instead.",
+    "q": "Can my internet provider see my browsing with a VPN?"
+   },
+   {
+    "a": "Often slightly, because traffic takes an extra leg and encryption adds work. Nearer servers usually perform better than distant ones.",
+    "q": "Will a VPN slow my connection?"
+   },
+   {
+    "a": "VPNs are legal in many countries, including the United Kingdom, but rules vary worldwide. Check local law and network policies before use.",
+    "q": "Is using a VPN legal?"
+   }
+  ],
+  "intro": "Quick answer: a VPN, or virtual private network, wraps your internet traffic in an encrypted tunnel between your device and a server run by the VPN provider, so the local network sees the tunnel rather than your destinations. This explainer uses United Kingdom English and plain examples that apply in most countries, while noting that laws on VPN use vary by country. Speeds, where mentioned, use megabits per second. A VPN is a useful privacy and security tool in specific situations, especially on untrusted Wi-Fi. It is not invisibility, and it does not replace careful habits. Keep this picture in mind whenever a provider makes a bold privacy claim to you. Checked against the linked explainer on 31 December 2026.",
+  "metaDescription": "What is a VPN, what does it hide and not hide, when is one useful, and when is HTTPS already enough? A plain English explainer.",
+  "need": [
+   "No software needed to read this explainer",
+   "Your current questions about privacy or public Wi-Fi",
+   "Eight minutes",
+   "A note of where you usually browse: home, work or public networks"
+  ],
+  "published": "2026-12-31",
+  "related": [
+   "how-the-internet-works",
+   "dns-explained",
+   "how-to-spot-phishing-emails"
+  ],
+  "slug": "what-is-a-vpn-explained",
+  "sources": [
+   {
+    "label": "Lettete: What is a VPN",
+    "url": "https://lettete.com/what-is-a-vpn/"
+   }
+  ],
+  "steps": [
+   {
+    "body": "Without a VPN, your device talks to websites through your internet provider, and the local network can see which services you connect to, even when page content is encrypted. With a VPN, your device first builds an encrypted tunnel to a VPN server. Your traffic travels inside that tunnel, then leaves the server towards the website. The website sees the VPN server address rather than your home address. The local network sees an encrypted connection to one server. Think of a sealed pipe through a shared building: people see the pipe, not the letters inside. Expected result: you can describe the path your traffic takes with and without a VPN.",
+    "title": "Start with the tunnel picture"
+   },
+   {
+    "body": "A VPN hides your browsing destinations from the local network, such as cafe Wi-Fi, a hotel network or your internet provider, because they see only the tunnel. It hides your real IP address from websites, showing the VPN server address instead, which can change the location a site infers. It also encrypts traffic on the local leg, which matters most on open networks with no password. For an illustrative example, on airport Wi-Fi the network operator sees a connection to a VPN server, not your bank, email and news sites listed one by one. Expected result: you can list three things a VPN hides and from whom.",
+    "title": "Know what a VPN hides"
+   },
+   {
+    "body": "A VPN does not hide you from accounts you sign in to, because the service knows your username. It does not stop tracking cookies, browser fingerprinting or malware, and it does not make a scam website honest. It does not hide your activity from the VPN provider itself, who operates the server your traffic passes through. It also does not guarantee anonymity, and using one does not change the law in your country. If a site asks for your password, a VPN cannot tell whether that request is genuine. Expected result: you stop expecting invisibility and judge a VPN as one layer among several.",
+    "title": "Know what a VPN does not hide"
+   },
+   {
+    "body": "A VPN moves trust rather than removing it. Without one, your internet provider can see connection destinations. With one, the VPN provider is in that position instead. That is why provider behaviour matters: logging policies, ownership, jurisdiction and independent audits are claims you must weigh, and marketing words alone prove little. This guide makes no provider recommendations and quotes no prices, because plans and policies change and your needs differ. Ask who runs the service, what they record, and how they earn money. A free service still has costs, so ask what pays the bills. Expected result: you evaluate any provider by trust and evidence, not slogans.",
+    "title": "Understand the trust shift"
+   },
+   {
+    "body": "Most modern websites use HTTPS, shown by the padlock in the browser address bar, which encrypts page content between your browser and that website. On home broadband, that already protects passwords and card details from local snooping in most cases. A VPN adds protection for destination metadata and for any traffic that is not encrypted, and it covers other apps, not just the browser. For an illustrative numeric example, if your connection runs at 100 megabits per second and a VPN route delivers 80, the 20 percent drop is the cost of the extra leg and encryption. Expected result: you know HTTPS and a VPN solve overlapping but different problems.",
+    "title": "Remember HTTPS already encrypts most pages"
+   },
+   {
+    "body": "A VPN helps most on untrusted networks: cafe, hotel, airport and conference Wi-Fi, where other users share the same network. It can help when travelling, for reaching services as if from home where the service terms allow it, and for reducing destination visibility to your internet provider. Businesses use VPNs to connect staff securely to office systems, which is the original corporate use. Safety note: check local law and workplace or school rules before use, because some networks and countries restrict VPNs. Never use a VPN to break the law or evade a safety control you agreed to. Expected result: you can name situations where a VPN earns its keep.",
+    "title": "Use a VPN when it genuinely helps"
+   },
+   {
+    "body": "At home on your own secured Wi-Fi, browsing HTTPS sites, a VPN often adds little beyond hiding destinations from your provider. It can slow downloads, break some banking or streaming sign-ins that dislike shared server addresses, and complicate troubleshooting. It will not fix weak passwords, reused passwords, missing updates or phishing, which cause far more harm for most people. Spend effort first on unique passwords, two-factor authentication, updates and backups. Add a VPN for the specific situations in the previous step, and turn it off when it gets in the way. Checked against the linked explainer on 31 December 2026. Expected result: you choose a VPN deliberately, not by default fear.",
+    "title": "Skip it when it adds little"
+   }
+  ],
+  "subcategory": "internet",
+  "thumbnail": "/thumbnails/what-is-a-vpn-explained.png",
+  "thumbnailAlt": "Illustration of a secure tunnel between a laptop and a server with a padlock",
+  "time": "8 minutes",
+  "tips": [
+   "Treat a VPN as one layer, alongside updates and unique passwords.",
+   "Ask who runs a provider, what they log, and how they earn money.",
+   "Expect some speed loss, especially to distant servers.",
+   "Check local law and network rules before using a VPN.",
+   "Turn the VPN off if banking or work sign-in breaks, then retry."
+  ],
+  "title": "What Is a VPN? Explained Simply",
+  "troubleshooting": [
+   "Websites block sign-in: the shared server address may look suspicious, so pause the VPN or choose a nearer server.",
+   "Connection feels slow: pick a server closer to you and compare speeds with the VPN off.",
+   "Some apps ignore the tunnel: check split tunnelling settings in the VPN app.",
+   "Public Wi-Fi login page will not load: sign in to the network first, then start the VPN.",
+   "Video calls stutter: try a wired connection or a nearer server, and close heavy downloads."
+  ]
+ },
+ {
+  "category": "software-apps",
+  "difficulty": "Easy",
+  "excerpt": "Merge PDFs on a Mac with Preview or Finder, use a trusted local tool on Windows, and avoid uploading sensitive files to unknown websites. Always check page order, bookmarks and signatures afterwards.",
+  "faqs": [
+   {
+    "a": "Yes. Preview and Finder Quick Actions are built into macOS and merge PDFs at no extra cost.",
+    "q": "Can I merge PDFs for free on a Mac?"
+   },
+   {
+    "a": "No. File Explorer and Edge cannot merge PDFs, so use a trusted local application instead.",
+    "q": "Does Windows have a built-in PDF merge tool?"
+   },
+   {
+    "a": "It depends on the document. Avoid uploading sensitive files, because retention and security on unknown sites are unclear.",
+    "q": "Is it safe to merge PDFs on a website?"
+   },
+   {
+    "a": "It can. A signature covers the exact original content, so keep signed PDFs unchanged and supply them separately.",
+    "q": "Will merging break a digital signature?"
+   },
+   {
+    "a": "Add the page counts of the source files and compare with the merged total, then flick through every page.",
+    "q": "How do I check nothing was missed?"
+   },
+   {
+    "a": "Usually you must open each file with its password first, and only for documents you are authorised to use.",
+    "q": "Can I merge password-protected PDFs?"
+   }
+  ],
+  "intro": "Quick answer: on a Mac, open one PDF in Preview, show thumbnails, and drag the other PDFs into the sidebar in order, then save as a new file. On Windows there is no built-in merge tool, so use a trusted local application rather than uploading sensitive documents to an unknown website. This guide uses United Kingdom English, A4 page examples common in the United Kingdom and Europe, and file sizes in megabytes. Merging is simple, but contracts, bank statements and identity documents deserve local handling. Keep your original files untouched until the merged copy is checked. A short test with harmless files first makes the real merge calm and predictable. Checked against the linked local PDF guide on 31 December 2026.",
+  "metaDescription": "Merge PDF files safely and free on Mac and Windows, avoid risky uploads, handle password and signed PDFs, and check the result.",
+  "need": [
+   "The PDF files you want to combine, backed up",
+   "A Mac with Preview, or a Windows PC with a trusted local PDF tool",
+   "Passwords for any protected PDFs, if you are authorised to open them",
+   "Ten minutes to check page order afterwards"
+  ],
+  "published": "2026-12-31",
+  "related": [
+   "how-to-compress-a-pdf",
+   "how-to-convert-pdf-to-word",
+   "how-to-sign-a-pdf-without-printing"
+  ],
+  "slug": "how-to-merge-pdf-files",
+  "sources": [
+   {
+    "label": "Osabee LocalPDF guide: Merge PDF without uploading",
+    "url": "https://www.osabee.com/localpdf/guides/merge-pdf-without-uploading/"
+   }
+  ],
+  "steps": [
+   {
+    "body": "Copy the PDFs into one folder and rename them with leading numbers, such as 01-cover, 02-report and 03-appendix, so the intended order is obvious in any file list. Open each file once to confirm it is the right document and note its page count. Safety warning: never merge over your only copies. Work on duplicates and keep originals until the merged file passes every check, because a wrong merge saved over a source can be hard to undo. Check total size too, since email limits may reject a very large result later. Expected result: ordered copies sit in one folder, originals stay safe, and you know each page count.",
+    "title": "Prepare and back up the originals"
+   },
+   {
+    "body": "Open the first PDF in Preview and choose View, then Thumbnails, so the sidebar shows page previews. Drag the second PDF file into the thumbnail sidebar at the position where its pages should appear, then repeat for further files. Menus may vary by macOS version, and dragging onto a page rather than between pages can replace or misplace content in some versions, so watch the insertion line carefully. Scroll the sidebar to confirm the sequence. Then choose File, Export as PDF, and save with a new name. Expected result: one new PDF contains every page in the order shown in the thumbnail sidebar.",
+    "title": "Merge on a Mac with Preview"
+   },
+   {
+    "body": "For a quick merge, select the PDFs in Finder in the order you want, using Command-click to pick them one by one, then right-click and choose Quick Actions, then Create PDF. Finder combines them in the selection order, which can surprise you if the folder is sorted by date rather than name, so numbered filenames from step one pay off here. This route offers less control than Preview, with no page-level rearrangement before saving. Rename the result immediately so it is not confused with a source file. Expected result: Finder creates a combined PDF beside your sources, ready for the checks in later steps.",
+    "title": "Use Finder Quick Actions on a Mac"
+   },
+   {
+    "body": "Windows has no built-in PDF merge feature in File Explorer or Microsoft Edge, so you need an application. Prefer a reputable local tool that processes files on your own computer, such as the PDF software you already use for work, over a random website. Install only from the official source, and decline bundled extras during setup. Open the tool, choose its combine or merge function, add files in order, and save to a new filename. If your workplace provides approved document software, use that for work files. Expected result: a merged PDF is created locally, with no document leaving your computer.",
+    "title": "Merge on Windows with a local tool"
+   },
+   {
+    "body": "Online merge sites are convenient, but uploading sends your document to someone else computer, where retention and security practices may be unclear. For a public leaflet that risk may be acceptable. For passports, bank statements, medical letters, contracts or payslips, it is not. Safety warning: never upload identity or financial documents to a site you cannot verify, and never enter a PDF password into an unknown page. Local tools avoid the question entirely. If you must use a web tool for a harmless file, check the privacy policy and deletion promise first. Expected result: sensitive files stay local, and any upload is a deliberate, informed choice.",
+    "title": "Think twice before uploading to a website"
+   },
+   {
+    "body": "A password-protected PDF usually must be opened with its password before merging, and you should only do this for documents you own or are authorised to use. Never use password-removal services for files that are not yours. Digitally signed PDFs are trickier: merging or editing can invalidate the signature, because the signature covers the exact original content. Keep the signed original unchanged and, if a combined pack is needed, add a note explaining that the signed file is also supplied separately. Ask the sender for an unsigned copy if the signature must survive. Expected result: protected files are handled lawfully and signed originals remain valid and untouched.",
+    "title": "Handle password-protected and signed PDFs"
+   },
+   {
+    "body": "Open the merged PDF and flick through every page, checking headers, page numbers and section breaks against your plan. Confirm bookmarks or the table of contents still point to sensible places, since some tools drop or flatten them. Use the page counts from step one as arithmetic proof. For an illustrative example, files of 3, 12 and 5 pages must produce 20 pages, because 3 plus 12 plus 5 equals 20. If the total differs, a file was missed or duplicated. Also check that scanned pages are readable and not rotated. Expected result: page count matches your sum, order reads correctly, and bookmarks behave.",
+    "title": "Check order, bookmarks and page count"
+   },
+   {
+    "body": "Give the merged file a clear name with a date, such as application-pack-2026-12-31.pdf, and store it with the project it belongs to. If you email it, confirm the size fits the recipient limit and consider a download link from your usual storage for very large files. Keep the originals until the recipient confirms the pack is complete, then archive them according to your normal rules. For sensitive packs, share through a channel you trust and confirm receipt. Checked against the linked local PDF guide on 31 December 2026. Expected result: one clearly named merged PDF is shared, and originals remain available until confirmation.",
+    "title": "Name, share and archive the result"
+   }
+  ],
+  "subcategory": "pdf-documents",
+  "thumbnail": "/thumbnails/how-to-merge-pdf-files.png",
+  "thumbnailAlt": "Illustration of several PDF pages combining into one document",
+  "time": "10 minutes",
+  "tips": [
+   "Number filenames first so merge order is obvious.",
+   "Work on copies and keep originals until checks pass.",
+   "Prefer local tools for sensitive documents.",
+   "Verify the merged page count against your sum.",
+   "Keep signed PDFs unchanged and supply them separately."
+  ],
+  "title": "How to Merge PDF Files Safely and Free",
+  "troubleshooting": [
+   "Pages in the wrong order: rename sources with leading numbers and merge again from copies.",
+   "Bookmarks missing after merging: try Preview or a fuller local tool, and check the sidebar before saving.",
+   "Protected PDF will not merge: open it with its password if you are authorised, or ask the sender for a copy.",
+   "Merged file too large to email: compress images in a copy, or share through your usual storage link.",
+   "Signature shows invalid: merging changed the signed content, so resend the untouched signed original."
+  ]
+ },
+ {
+  "slug": "how-to-summarise-a-long-document-with-ai",
+  "title": "How to Summarise a Long Document With AI Safely",
+  "category": "ai-tools",
+  "subcategory": "ai-productivity",
+  "difficulty": "Beginner",
+  "time": "20 to 40 minutes",
+  "thumbnail": "/thumbnails/how-to-summarise-a-long-document-with-ai.png",
+  "thumbnailAlt": "Illustration of a long document being condensed into a short checked summary with a privacy shield",
+  "published": "2026-12-31",
+  "excerpt": "Sort the document into privacy buckets first, redact a copy properly, then summarise in chunks with a prompt that demands quotes and page references. Spot-check every quote, date and number before you trust or share the result.",
+  "metaDescription": "Summarise a long document with AI safely: privacy buckets, proper redaction, chunking, quote-backed prompts and spot-checks before you share.",
+  "intro": "Quick answer: decide what may leave your device, redact a copy of anything sensitive, split long text into labelled chunks, and ask for a summary tied to quotes and page references. Then check the quotes, dates and numbers against the original before you use it. This guide is written for UK readers using UK spelling and day-month-year dates, and it suits reports, policies, manuals and meeting packs. Checked against the source listed below on 31 December 2026. Menus and upload limits vary by AI tool and version, so treat button names as guidance. If the document is confidential, regulated or legally sensitive, stop and use an approved tool or no AI at all.",
+  "need": [
+   "The original document, kept unchanged",
+   "A copy you can redact",
+   "An AI tool your employer or client allows for this material",
+   "A notes file for quotes, page references and checks"
+  ],
+  "steps": [
+   {
+    "title": "Sort the document into privacy buckets",
+    "body": "Read the title page, contents and any confidentiality notice before you upload anything. Put each section into one of three buckets. Green means public or harmless, such as a published brochure. Amber means internal but low risk, such as a general process note. Red means personal data, passwords, financial records, health details, legal advice or trade secrets. Red material stays out of consumer AI tools unless your organisation has approved that exact use in writing. When you are unsure, treat the section as red. This one decision prevents most summary mistakes. Expected result: every section is labelled green, amber or red before any text is shared."
+   },
+   {
+    "title": "Make a redacted copy, not black boxes",
+    "body": "Work on a copy and keep the original untouched in its usual folder. Delete sensitive names, account numbers, addresses and codes from the copy itself. Do not draw black rectangles over text in a PDF and assume the words are gone. The hidden text layer can often still be selected, searched or extracted by software. Replace removed details with plain labels such as [Customer A] or [Account removed] so the summary still makes sense. Save the copy with a clear name that includes the word redacted. Expected result: the copy contains no sensitive details in visible text or in its hidden text layer."
+   },
+   {
+    "title": "Split long documents into labelled chunks",
+    "body": "Long documents can exceed upload limits or lose detail near the end. Split the redacted copy by chapter or heading, not at random mid-sentence. Label each part clearly, for example Part 1 of 4, pages 1 to 12, Introduction and Scope. Keep tables with the paragraph that explains them, because a table alone is easy to misread. As an illustrative example only, a 48-page report split into four 12-page parts gives four chunks, and four short summaries are easier to check than one huge summary. Expected result: each chunk has a part number, page range and heading, with nothing important cut in half."
+   },
+   {
+    "title": "Use a prompt that demands evidence",
+    "body": "Ask for structure and evidence, not just a short version. A useful prompt is: Summarise this part for a busy manager. Give five key points. For each point, add a short exact quote and the page reference. List dates, deadlines, numbers and named owners separately. Say clearly if something is unclear. The quote request forces the tool to anchor claims in your text. It also gives you something concrete to verify later. Repeat the same prompt for every chunk so the outputs match in shape. Expected result: each chunk summary has key points, supporting quotes, page references and a separate list of dates and numbers."
+   },
+   {
+    "title": "Combine chunk summaries carefully",
+    "body": "Paste the checked chunk summaries into one notes file in page order. Look for repeated points, contradictions between sections and decisions that change later in the document. Keep the latest dated decision and note that it replaced an earlier one. Ask the AI to combine the summaries only if you give it the checked versions, not the raw document again. Tell it not to add facts that are not in the summaries. Keep quotes attached to the points they support, even in the final version. Expected result: one combined summary follows the document order, with duplicates removed and contradictions flagged rather than hidden."
+   },
+   {
+    "title": "Spot-check quotes, dates and numbers",
+    "body": "Open the original beside the summary and check a sample from every chunk. Search for each quoted phrase and confirm it appears word for word. Check every date, deadline, percentage, total and named owner, because small number changes can alter meaning. Pay special attention to words such as not, only, before and after. If one quote is invented or one number is wrong, recheck the whole chunk and treat the rest with caution. Mark each checked item in your notes so you know what is verified. Expected result: quotes match the original, dates and numbers are confirmed, and any error triggers a full recheck of that chunk."
+   },
+   {
+    "title": "Know when not to use AI at all",
+    "body": "Some documents should not be summarised by a general AI tool. Contracts you are about to sign, medical records, safeguarding notes, exam material and privileged legal documents need human reading or an approved specialist system. AI can also miss tone, sarcasm, handwritten notes and scanned pages with poor text recognition. If the summary will drive a payment, a safety decision or a formal complaint, read the relevant original sections yourself. Use the summary as a map, not as a replacement for the source. Expected result: high-risk documents are read by a person, and AI summaries are used only where the risk is acceptable."
+   }
+  ],
+  "tips": [
+   "Keep the original and the redacted copy in separate folders so you never upload the wrong file.",
+   "Ask for a list of unanswered questions as well as key points. Gaps are useful information.",
+   "Summarise tables separately and check totals by hand or in a spreadsheet.",
+   "Save the prompt you used. Reusing it keeps summaries consistent across a project.",
+   "If the tool refuses a file type, export the redacted copy as plain text or PDF and try again."
+  ],
+  "troubleshooting": [
+   "The summary invents a quote: search the original for the phrase. If it is absent, discard that point and recheck the whole chunk.",
+   "The tool truncates a long upload: split the document into smaller labelled chunks and summarise each part separately.",
+   "Names keep appearing in the output: your redaction missed a header, footer, filename or table. Fix the copy and start again.",
+   "Two sections contradict each other: keep both versions with page references and ask the document owner which one stands.",
+   "Scanned pages summarise badly: run text recognition first, then check names and numbers against the page images."
+  ],
+  "faqs": [
+   {
+    "q": "Is it safe to upload a work document to an AI chatbot?",
+    "a": "Only if your employer or client allows that tool for that material. Sort sections into privacy buckets first, and keep personal, financial, legal and secret content out of consumer tools."
+   },
+   {
+    "q": "Why are black boxes not proper redaction?",
+    "a": "A black rectangle can hide words on screen while the text layer underneath remains selectable and extractable. Delete the sensitive text from a copy instead, and replace it with a plain label."
+   },
+   {
+    "q": "How long should each chunk be?",
+    "a": "Use natural sections such as chapters or headings, and stay within your tool limit. Smaller labelled chunks with page ranges are easier to summarise and far easier to spot-check."
+   },
+   {
+    "q": "What prompt gives the most reliable summary?",
+    "a": "Ask for key points with a short exact quote and page reference for each point, plus separate lists of dates, numbers and owners. Evidence in the prompt makes checking possible."
+   },
+   {
+    "q": "How do I check an AI summary quickly?",
+    "a": "Search the original for every quoted phrase, then verify all dates, totals, percentages and named owners. One invented quote means the whole chunk needs a full recheck."
+   },
+   {
+    "q": "When should I avoid AI summaries completely?",
+    "a": "Avoid them for contracts, medical or safeguarding records, exam material and privileged legal documents. Read those yourself or use a system your organisation has approved for that purpose."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Think Plain AI: Summarize a long document with AI and check the summary",
+    "url": "https://thinkplainai.com/blog/summarize-a-long-document-with-ai-and-check-the-summary.html"
+   }
+  ],
+  "related": [
+   "what-not-to-share-with-ai-chatbots",
+   "how-to-fact-check-ai-answers",
+   "how-to-write-better-ai-prompts"
+  ]
+ },
+ {
+  "slug": "how-to-time-block-your-calendar",
+  "title": "How to Time Block Your Calendar Without Burning Out",
+  "category": "productivity",
+  "subcategory": "notes-tasks",
+  "difficulty": "Beginner",
+  "time": "30 minutes to set up, then 10 minutes a day",
+  "thumbnail": "/thumbnails/how-to-time-block-your-calendar.png",
+  "thumbnailAlt": "Illustration of a calm weekly calendar with one focus block, admin batches and open buffer time",
+  "published": "2026-12-31",
+  "excerpt": "Put fixed commitments in first, protect one focus block, batch admin, and leave buffers and an open block for the day to breathe. Replan at midday instead of forcing a broken plan.",
+  "metaDescription": "Time block your calendar without burning out: fixed commitments first, one focus block, batched admin, buffers, an open block and a midday replan.",
+  "intro": "Quick answer: enter fixed commitments first, protect one focus block for your most important task, batch admin into one or two slots, and leave buffers plus an open block every day. Then replan briefly at midday when real life interrupts. This guide is written for UK readers, uses the 24-hour clock common in UK work calendars, and works in Google Calendar, Outlook or a paper diary. Checked against the source listed below on 31 December 2026. Exact buttons vary by app and version. The aim is a realistic day you can repeat, not a perfect colour-coded wall that collapses by 10:00. Start tomorrow, not next month, and judge the method after one honest week of use.",
+  "need": [
+   "Your calendar app or paper diary",
+   "A short list of this week fixed commitments",
+   "One priority task for tomorrow",
+   "A realistic list of admin jobs that can be batched"
+  ],
+  "steps": [
+   {
+    "title": "Enter fixed commitments first",
+    "body": "Start with things that cannot move. Add meetings, classes, school runs, appointments, travel time and regular breaks to the calendar before any task blocks. Include travel and preparation time honestly, because a 14:00 meeting across town does not start at 14:00 for you. Mark personal commitments too, such as lunch and the end of your working day. These anchors show the true shape of the day. Everything else must fit around them, not on top of them. Check tomorrow as well as today, because early commitments often need preparation the night before. Expected result: the calendar shows every fixed commitment with travel and breaks, and the free gaps are clearly visible."
+   },
+   {
+    "title": "Protect one focus block",
+    "body": "Choose one priority task and give it the best free gap, ideally when your energy is highest. For many people that is mid-morning, but night owls may prefer later. Start with 60 to 90 minutes rather than a heroic four-hour block. Name the block after the outcome, such as Draft report introduction, not just Work. Turn on Do Not Disturb during the block if your role allows it, and keep your phone face down. One finished priority beats five half-started tasks. Put the phone in another room if willpower alone has not worked in the past. Expected result: one named focus block sits in a realistic gap, with notifications reduced and a clear outcome."
+   },
+   {
+    "title": "Do the hours arithmetic before you commit",
+    "body": "Add up the day before you promise yourself too much. Here is an illustrative example only, with assumed numbers, not a recommended schedule. Suppose the working day is 8 hours. Fixed meetings take 3 hours, lunch and breaks take 1 hour, and travel takes 30 minutes. That leaves 3.5 hours. A 90-minute focus block plus two 30-minute admin batches use 2.5 hours. One hour remains for buffers and open time. If your sums leave no spare hour, the plan is too full. Expected result: the total planned time fits inside the available hours, with spare time left over on purpose."
+   },
+   {
+    "title": "Batch admin into set slots",
+    "body": "Email, messages, forms, expenses and small requests expand to fill the day if you let them. Batch them into one or two admin blocks, for example late morning and late afternoon. During a batch, work through a written list and finish each small job or note the next action. Outside the batch, capture new requests on the list instead of acting at once, unless something is genuinely urgent. Tell close colleagues when you usually reply, so expectations stay calm. Keep the admin list visible during the batch so nothing small slips through the cracks. Expected result: admin has a home in one or two blocks, and small jobs stop interrupting focus time all day."
+   },
+   {
+    "title": "Leave buffers and one open block",
+    "body": "Meetings overrun, trains run late and tasks take longer than hoped. Put 10 to 15 minute buffers after meetings and before anything time-critical. Then leave one open block of 30 to 60 minutes with no label except Open. Use it for overruns, a walk, a call you owe someone, or simply finishing early. An open block is not laziness. It is the shock absorber that stops one delay wrecking the whole afternoon. Protect it when people ask for that slot. Guard this space in booking tools by marking yourself busy during the open block. Expected result: buffers follow tight commitments, and one open block absorbs surprises without breaking the plan."
+   },
+   {
+    "title": "Replan at midday, briefly",
+    "body": "At lunch, spend five minutes comparing the morning plan with reality. Move unfinished blocks to the open block, a later gap or tomorrow, and delete blocks that no longer matter. Do not stack moved tasks on top of each other and pretend they fit. If the focus block was lost, shrink it to 30 minutes later rather than abandoning the priority completely. A short replan keeps trust in the system. Forcing a broken plan teaches you to ignore your own calendar. Tell anyone affected by a moved block promptly, rather than letting them discover it later. Expected result: the afternoon plan matches reality, moved blocks fit in real gaps, and nothing is double-booked."
+   },
+   {
+    "title": "End the day with a five-minute review",
+    "body": "Before you stop, tick off what finished and note what slipped and why. Move tomorrow fixed commitments into view and choose tomorrow one priority task. Notice patterns over a week. If admin always overflows, the batch is too short or the list is too long. If focus blocks keep dying, the time of day or the meeting load needs attention. Adjust one thing at a time. Small honest tweaks beat a total system overhaul every Monday. Keep the review short enough that you will still do it on tired days. Expected result: tomorrow has fixed commitments and one priority ready, and one pattern from today is noted for adjustment."
+   }
+  ],
+  "tips": [
+   "Colour-code by type if it helps, but keep the palette small: fixed, focus, admin and open is enough.",
+   "Block your lunch and finishing time like meetings. Unprotected breaks are the first thing to vanish.",
+   "Put recurring blocks in as templates, then adjust them each week instead of rebuilding from zero.",
+   "If a block keeps failing, make it shorter or move it. Do not just try harder at the same time.",
+   "Share free and busy status with your team so people book into real gaps, not your focus block."
+  ],
+  "troubleshooting": [
+   "My day is all meetings: protect one 30-minute focus block anyway, and batch admin into the gaps between calls.",
+   "Blocks make me feel trapped: use fewer, larger blocks and keep the open block sacred. The calendar serves you.",
+   "I keep ignoring the plan: your blocks are probably too long or too many. Halve them for one week and rebuild trust.",
+   "Urgent requests keep breaking focus: agree an urgent channel with your team, such as a phone call, and mute the rest.",
+   "Estimates are always wrong: track actual times for a week, then set block lengths from evidence, not hope."
+  ],
+  "faqs": [
+   {
+    "q": "How long should a focus block be?",
+    "a": "Start with 60 to 90 minutes for one priority task. Shorter blocks you actually finish build more trust and momentum than long blocks that collapse every day."
+   },
+   {
+    "q": "What is an open block and why do I need one?",
+    "a": "An open block is 30 to 60 minutes left deliberately unlabelled. It absorbs overruns and surprises so one delay does not wreck the rest of the day."
+   },
+   {
+    "q": "How many admin batches should I schedule?",
+    "a": "One or two a day suits most people, such as late morning and late afternoon. Capture requests on a list between batches instead of acting on each one at once."
+   },
+   {
+    "q": "What do I do when the morning plan falls apart?",
+    "a": "Replan for five minutes at midday. Move blocks into real gaps, shrink the focus block if needed, and delete what no longer matters instead of double-booking."
+   },
+   {
+    "q": "Does time blocking work in Google Calendar and Outlook?",
+    "a": "Yes. Create events for fixed commitments, focus, admin and open blocks in either app. Button names vary by version, but the method is the same in both."
+   },
+   {
+    "q": "How do I stop time blocking causing burnout?",
+    "a": "Leave buffers and open time, cap the plan with honest hours arithmetic, and protect lunch and your finishing time. A repeatable realistic day beats a perfect packed one."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Homely Guides: Time blocking for interrupted days",
+    "url": "https://clockwise-desk.homelyguides.com/time-blocking-for-interrupted-days/"
+   }
+  ],
+  "related": [
+   "how-to-tame-phone-notifications-and-focus",
+   "keyboard-shortcuts-everyone-should-know",
+   "how-to-organise-files-and-folders"
+  ]
+ },
+ {
+  "slug": "how-to-choose-a-usb-c-cable",
+  "title": "How to Choose a USB-C Cable: 60W, 100W or 240W",
+  "category": "gadgets",
+  "subcategory": "battery-care",
+  "difficulty": "Beginner",
+  "time": "10 minutes",
+  "thumbnail": "/thumbnails/how-to-choose-a-usb-c-cable.png",
+  "thumbnailAlt": "Illustration of three USB-C cables labelled 60W, 100W and 240W beside a phone, tablet and laptop",
+  "published": "2026-12-31",
+  "excerpt": "Match the cable wattage to your hungriest device: 60W suits most phones and tablets, 100W covers many laptops, and 240W is for powerful laptops and future-proofing. Check the certified rating and data speed separately.",
+  "metaDescription": "Choose a USB-C cable with confidence: 60W, 100W or 240W explained, e-marker chips, certified logos, data speeds, length and what your device decides.",
+  "intro": "Quick answer: buy for the hungriest device you will plug in. A 60W cable suits most phones and tablets, 100W covers many laptops, and 240W suits powerful laptops and future-proofing. Check the certified wattage logo and the data speed separately, because they are different ratings. This guide is written for UK readers, uses watts, volts and amps, and gives lengths in metres. Checked against the source listed below on 31 December 2026. No prices or brand recommendations are given, because both change often. The device, charger and cable all negotiate together, and the lowest rating in the chain wins. Five minutes of checking labels now prevents a drawer full of mystery cables that charge slowly.",
+  "need": [
+   "The wattage your laptop or tablet charger is rated at",
+   "A note of whether you need fast data transfer, not just charging",
+   "The cable length you actually need, measured roughly in metres"
+  ],
+  "steps": [
+   {
+    "title": "Start with your hungriest device",
+    "body": "Look at the charger that came with your laptop or tablet. Its rating, printed on the plug or in the manual, tells you the most power that device expects. A phone might draw under 30W, a tablet around 30W to 45W, and a laptop anywhere from 45W to well over 100W. Your cable must be rated at or above the device figure to charge at full speed. A higher-rated cable is safe, because the device decides how much current to draw. Expected result: you know the highest wattage in your kit, and that number sets the cable rating to buy."
+   },
+   {
+    "title": "Understand watts, volts and amps",
+    "body": "Wattage is simple arithmetic: watts equal volts multiplied by amps. Here is a worked example with round illustrative numbers. A charger offering 20 volts at 3 amps delivers 20 multiplied by 3, which is 60W. The same 20 volts at 5 amps gives 100W. The newest extended power range reaches 48 volts at 5 amps, which is 240W. Cables are rated for the current they can carry safely, so higher wattage needs thicker conductors and better construction. The same arithmetic explains why thin phone cables cannot safely carry laptop-level power for long. Expected result: the 60W, 100W and 240W labels make sense as volts multiplied by amps, not marketing tiers."
+   },
+   {
+    "title": "Know what the e-marker chip does",
+    "body": "Cables rated above 60W contain a small chip called an e-marker. The chip tells the charger and device what the cable can safely carry, so they can negotiate higher power. Without that chip, charging is limited to 60W even if the plug fits perfectly. This is why two cables that look identical can charge a laptop at very different speeds. You cannot see the chip, so you must rely on the printed rating and certification. Printed ratings beat guesswork every time. Expected result: you understand that 100W and 240W cables need an e-marker, and an unlabelled cable should be assumed to be 60W at best."
+   },
+   {
+    "title": "Look for certified wattage logos",
+    "body": "Certified cables carry USB-IF logos showing their power rating, commonly 60W or 240W, and sometimes their data speed too. A printed logo from a reputable maker is worth more than a bold claim in a listing title. Vague wording such as fast charge or laptop compatible tells you nothing measurable. If the packaging states no wattage at all, walk away, because you cannot verify what the cable can carry. Keep the packaging or a photo of it, so you can identify the cable later. Expected result: the cable you buy shows a clear certified wattage that meets or beats your hungriest device."
+   },
+   {
+    "title": "Check data speed as a separate rating",
+    "body": "Charging power and data speed are independent. Some high-wattage cables transfer data slowly, at basic USB 2.0 speeds, because they are built for power. Others support fast transfer for external drives and docks. If you only charge, data speed hardly matters. If you move large photo or video files, check the data rating in gigabits per second before buying. Display support is another separate feature again. One cable rarely maxes out everything, so rank your needs first. If a listing hides the wattage in fine print, treat that as a warning sign. Expected result: you have checked power, data and display ratings separately, and none of them is a surprise later."
+   },
+   {
+    "title": "Choose length and build quality sensibly",
+    "body": "Longer cables are convenient but can lose a little voltage and tangle more easily. A 1 metre cable suits a desk, while 1.8 to 2 metres suits a sofa or bedside. Very long thin cables are a false economy for laptop charging. Look for a sturdy jacket, well-moulded connectors and strain relief where the cable meets the plug, because that joint fails first. Braided jackets resist fraying but can be stiff. Avoid cables with cracked insulation or loose plugs. A short, well-made cable often beats a long, thin cable at the same printed rating. Expected result: the cable reaches comfortably without strain, and its connectors feel solid rather than flimsy."
+   },
+   {
+    "title": "Label your cables and test the result",
+    "body": "Once the cable arrives, label it with its wattage using a small tag or tape flag. Future you will thank present you when three identical-looking cables sit in a drawer. Test it with your hungriest device and its proper charger. The device should charge at its normal rate and the cable should stay cool to the touch. Warmth at the connector, intermittent charging or a loose fit means stop using it for high-power charging. Photograph the label before the packaging goes in the recycling bin. Expected result: every cable in the drawer is labelled by wattage, and the new one charges at full speed while staying cool."
+   }
+  ],
+  "tips": [
+   "One good 240W cable can serve phone, tablet and laptop, which simplifies travel kits.",
+   "The charger matters as much as the cable. A 240W cable on a 30W charger still delivers only 30W.",
+   "Keep a short cable in your bag and a long one at home, rather than carrying the long one daily.",
+   "If a laptop charges slowly, test with its original charger and cable to find the weak link.",
+   "Replace any cable with exposed wires. Damaged high-power cables are a safety risk, not a saving."
+  ],
+  "troubleshooting": [
+   "Laptop charges slowly with a new cable: check the cable wattage and the charger wattage. The lowest rating in the chain limits speed.",
+   "Cable gets warm at the plug: stop high-power charging with it. Warmth suggests resistance from damage or poor construction.",
+   "Charging cuts in and out: try another cable and clean lint from the port gently with a wooden toothpick, power off.",
+   "Fast data transfer is slow: your cable may be a power-focused model with basic data speed. Check its data rating.",
+   "No wattage printed anywhere: assume 60W maximum and keep it for phones, or replace it with a certified cable."
+  ],
+  "faqs": [
+   {
+    "q": "Is a 240W cable safe for a phone?",
+    "a": "Yes. The phone decides how much power to draw, and the charger and cable negotiate within safe limits. A higher-rated cable does not force extra power into a device."
+   },
+   {
+    "q": "What does 60W, 100W and 240W actually mean?",
+    "a": "It is the maximum power the cable can carry, from watts equals volts multiplied by amps. For example, 20 volts at 5 amps equals 100W."
+   },
+   {
+    "q": "Why does my laptop charge slowly with some cables?",
+    "a": "The cable may be limited to 60W or lack an e-marker chip, or the charger may be low powered. The lowest rating among device, charger and cable sets the speed."
+   },
+   {
+    "q": "Do I need a 240W cable today?",
+    "a": "Only if your laptop needs more than 100W, or you want one future-proof cable for everything. Many laptops are fully served by a certified 100W cable."
+   },
+   {
+    "q": "Does a high-wattage cable also transfer data quickly?",
+    "a": "Not always. Power and data are separate ratings, and some charging cables have basic data speeds. Check the data rating if you move large files."
+   },
+   {
+    "q": "How long should a USB-C charging cable be?",
+    "a": "About 1 metre suits a desk and 1.8 to 2 metres suits a sofa or bedside. Very long thin cables can lose voltage and charge laptops poorly."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Worth It Shelf: USB-C cable 60W vs 100W vs 240W",
+    "url": "https://worthitshelf.com/tech-gadgets/usb-c-cable-60w-vs-100w-vs-240w/"
+   }
+  ],
+  "related": [
+   "phone-wont-charge-what-to-check",
+   "how-to-pair-wireless-earbuds",
+   "how-to-extend-battery-life"
+  ]
+ },
+ {
+  "slug": "ssd-vs-hdd-compared",
+  "title": "SSD vs HDD Compared: Which Drive Should You Buy?",
+  "category": "comparisons",
+  "subcategory": "storage",
+  "difficulty": "Beginner",
+  "time": "10 minutes to read",
+  "thumbnail": "/thumbnails/ssd-vs-hdd-compared.png",
+  "thumbnailAlt": "Illustration comparing a slim solid-state drive with a spinning hard disk drive and their platters",
+  "published": "2026-12-31",
+  "excerpt": "Buy an SSD for the drive you wait on, such as Windows, apps and games. Buy an HDD when you need many terabytes cheaply for backups, media libraries and archives.",
+  "metaDescription": "SSD vs HDD compared on speed, durability, noise, capacity and price per terabyte, with clear verdicts for boot drives, gaming, backups and archives.",
+  "intro": "Quick answer: choose an SSD for your main drive, programs and games, because it is far faster and silent. Choose an HDD when you need large capacity at low cost for backups, media and archives. Many good setups use both. This guide is written for UK readers, uses gigabytes and terabytes, and quotes price ranges in US dollars because the source reports US street ranges. Checked against the source listed below on 31 December 2026. Speed and price figures are typical ranges from that source, not guarantees for any single model. Check your computer slots and connectors before buying, because fit matters as much as speed. The sections below compare speed, durability, noise, capacity, price and failure behaviour, then give a verdict for each common job.",
+  "need": [
+   "A note of the job the drive must do: boot, games, backup or archive",
+   "Your computer drive slots and connectors, from the manual",
+   "A rough capacity target in gigabytes or terabytes"
+  ],
+  "steps": [
+   {
+    "title": "Understand how each drive stores data",
+    "body": "An HDD stores data magnetically on spinning platters, read by a moving arm. That mechanism explains its strengths and weaknesses. It holds many terabytes cheaply, but every small file request costs a physical journey. An SSD stores data in flash memory chips with no moving parts. Any part of the drive is reachable almost instantly, which is why computers feel responsive on flash. Neither technology is magic. They are tools with opposite trade-offs, and the right choice depends on the job. Expected result: you can explain the core difference, moving platters versus flash chips, and why it drives every other comparison."
+   },
+   {
+    "title": "Compare typical speeds honestly",
+    "body": "Typical sequential speeds from the source, checked 31 December 2026, show the gap clearly. A typical HDD manages about 80 to 160 MB/s. A SATA SSD reaches about 500 to 550 MB/s. NVMe drives go further, around 3,500 MB/s for Gen3 and about 5,000 to 7,400 MB/s for Gen4. The bigger daily difference is random access to thousands of small files, where SSDs are vastly quicker. That is why booting, launching apps and loading games feel transformed. Real copying speeds also depend on file sizes, so treat every range as typical, not promised. Expected result: you know the typical speed ranges and that small-file responsiveness matters more than headline numbers."
+   },
+   {
+    "title": "Know SATA versus NVMe before buying",
+    "body": "SSD is one name for two product types. A SATA SSD uses the older hard drive connector and is capped near 550 MB/s, yet still transforms an old laptop. An NVMe SSD is a small stick that uses PCI Express and runs several times faster. Your computer must have the right slot. Check the manual for M.2 support, drive length and generation before ordering. Buying the fastest generation your slot cannot use wastes money. Expected result: you know which SSD type your machine accepts, and you will not buy a drive that cannot fit or run at its rated speed."
+   },
+   {
+    "title": "Weigh durability, noise and power",
+    "body": "With no moving parts, an SSD shrugs off knocks that can kill a running HDD, whose read head flies just above the platter. SSDs are silent and use little power, which suits laptops and quiet rooms. HDDs spin, seek and sometimes click or hum, and larger models use more power and produce more heat. In a stationary backup box that never moves, those HDD drawbacks matter less. In a laptop bag or a travelling external drive, flash is the safer choice. A desktop that never moves can tolerate a spinning drive far better than a travelling laptop can. Expected result: you have matched durability, noise and power to where the drive will actually live."
+   },
+   {
+    "title": "Compare capacity and price per terabyte",
+    "body": "Capacity is where the HDD fights back. SSDs commonly run from 250GB to 4TB, while HDDs commonly run from 1TB to 16TB and beyond. US street ranges from the source, checked 31 December 2026, put HDDs at roughly $10 to $20 per terabyte at larger capacities. SATA SSDs were roughly $50 to $80 per terabyte and NVMe roughly $60 to $100 or more. Flash prices swing with the memory market, so treat these as a weather report. Capacity you never use is wasted money, so size the drive for the job plus sensible growth. Expected result: you can see why speed is bought in gigabytes and bulk capacity in terabytes."
+   },
+   {
+    "title": "Work through a cost example",
+    "body": "Here is an illustrative example only, using the source ranges above, not a quote for any shop. Suppose you need 4TB of backup space. At $10 to $20 per terabyte, an HDD might cost about $40 to $80. At $50 to $80 per terabyte, a SATA SSD of the same size might cost about $200 to $320. The arithmetic is capacity multiplied by price per terabyte. UK prices, taxes and delivery will differ, so use the method with local listings. Recheck live UK listings before buying, because flash prices move faster than hard drive prices. Expected result: you can estimate any drive cost from its capacity and a price-per-terabyte range before comparing real listings."
+   },
+   {
+    "title": "Plan for how each drive fails",
+    "body": "Warning first: neither drive is a backup. Keep copies of important files on a separate device, whatever you buy. HDDs often fail gradually with noises, errors and slowdowns, although a head crash can be instant. SSDs can fail suddenly and electronically, sometimes with health warnings and sometimes without, and data recovery is usually harder. SSDs also wear through writing over many years, while HDDs wear mechanically. Health reports are hints, not promises, on both types. A backup that shares the same desk, bag or power strip shares many of the same risks. Expected result: your buying plan includes a separate backup copy, and failure behaviour is part of the decision, not an afterthought."
+   },
+   {
+    "title": "Match the drive to the job",
+    "body": "For a main Windows or macOS drive, buy an SSD without debate, ideally 500GB or more. For games you play now, an SSD cuts loading times, while an HDD can hold the wider library. For backups, media collections and archives, HDD capacity per pound is hard to beat, and a healthy HDD holds data well on a shelf. A hybrid setup, fast SSD plus large HDD, suits most homes. Buy the speed you wait on and the capacity you fill. Expected result: each job in your setup has the right drive type, and no money is wasted on speed or size you do not need."
+   }
+  ],
+  "tips": [
+   "Check slots, connectors and drive length in your manual before ordering any SSD.",
+   "A 500GB SSD is a sensible floor for a main drive, and 1TB is the comfortable choice.",
+   "Keep at least one backup copy on a separate device, ideally with another copy elsewhere.",
+   "Listen to an ageing HDD. New clicking, grinding or repeated errors mean back up now.",
+   "Compare price per terabyte, not just the sticker price, when capacities differ."
+  ],
+  "troubleshooting": [
+   "New SSD not recognised: check it is seated fully, then look in the BIOS or Disk Management and initialise it if needed.",
+   "Computer still slow after an SSD upgrade: check free space, startup apps and memory. The drive may no longer be the bottleneck.",
+   "HDD clicking repeatedly: stop using it for new files, copy important data off first, and plan a replacement.",
+   "Drive fills faster than expected: check downloads, game libraries and old backups, then move archives to bulk storage.",
+   "External drive not mounting: try another cable and port, and never format it when prompted until data is safe."
+  ],
+  "faqs": [
+   {
+    "q": "Is an SSD always better than an HDD?",
+    "a": "For speed, silence and shock resistance, yes. For cheap bulk capacity, backups and archives, an HDD still wins. The job decides, and many setups use both."
+   },
+   {
+    "q": "How much faster is an SSD in daily use?",
+    "a": "Typical sequential speeds run about 80 to 160 MB/s for HDDs, 500 to 550 MB/s for SATA SSDs and far higher for NVMe. Small-file responsiveness improves even more."
+   },
+   {
+    "q": "What is the difference between SATA and NVMe SSDs?",
+    "a": "SATA uses the older hard drive connector and caps near 550 MB/s. NVMe uses PCI Express and is several times faster, but your computer needs a compatible M.2 slot."
+   },
+   {
+    "q": "Which drive is cheaper per terabyte?",
+    "a": "The HDD, by a wide margin. US street ranges from the source checked 31 December 2026 were roughly $10 to $20 per terabyte for HDDs versus $50 and up for SSDs."
+   },
+   {
+    "q": "Do SSDs wear out?",
+    "a": "Yes, through writing over time, but typical consumer endurance lasts many years of normal use. HDDs wear mechanically instead. Either type can fail, so backups remain essential."
+   },
+   {
+    "q": "What should I buy for backups?",
+    "a": "A large HDD usually gives the most backup capacity for the money. Keep important files on at least two separate devices, whatever drive types you choose."
+   }
+  ],
+  "sources": [
+   {
+    "label": "TechSarim: SSD vs HDD, which drive should you buy",
+    "url": "https://techsarim.com/ssd-vs-hdd/"
+   }
+  ],
+  "related": [
+   "how-to-speed-up-windows",
+   "how-to-free-up-disk-space-windows",
+   "cloud-storage-compared"
+  ]
+ },
+ {
+  "slug": "how-to-back-up-your-mac-with-time-machine",
+  "title": "How to Back Up Your Mac With Time Machine",
+  "category": "macos",
+  "subcategory": "storage",
+  "difficulty": "Beginner",
+  "time": "15 minutes to set up, first backup may take hours",
+  "thumbnail": "/thumbnails/how-to-back-up-your-mac-with-time-machine.png",
+  "thumbnailAlt": "Illustration of a Mac laptop backing up to an external drive with a clock and circular arrow",
+  "published": "2026-12-31",
+  "excerpt": "Connect an external drive at least twice your Mac storage, set it up in System Settings, encrypt the backup, and let the first backup finish. Then test a restore and keep a second copy elsewhere.",
+  "metaDescription": "Back up your Mac with Time Machine: choose a drive twice your storage, set up safely, encrypt the backup, check retention and test a restore.",
+  "intro": "Quick answer: connect an external USB or Thunderbolt drive with at least twice your Mac storage, add it under System Settings, General, Time Machine, turn on Encrypt Backup, and let the first backup finish. Then test restoring one file. This guide is written for UK readers and follows Apple Support UK guidance, checked on 31 December 2026. Menu names below match macOS Ventura 13 or later, and older versions differ slightly. Warning: setup may erase the backup drive, so read Step 3 before clicking anything. A backup you have never tested is a hope, not a plan. The whole setup takes about fifteen minutes of your attention, even though the first backup itself may run for hours.",
+  "need": [
+   "An external USB or Thunderbolt drive, ideally at least twice your Mac storage",
+   "Your Mac plugged into power for the first backup",
+   "A safe place to record the backup password, such as a password manager",
+   "Time for the first backup, which may take hours on a full Mac"
+  ],
+  "steps": [
+   {
+    "title": "Choose a drive at least twice your Mac storage",
+    "body": "Apple recommends a backup disk with at least twice the storage capacity of your Mac. Here is the arithmetic with illustrative sizes. If your Mac has 512GB of storage, twice that is about 1TB, so choose a 1TB drive or larger. If your Mac has 1TB, choose at least 2TB. Extra space holds older backup history, so bigger is genuinely better here. Use the drive only for Time Machine, not for storing other files, unless you are an advanced user with separate volumes. Expected result: your backup drive is at least twice your Mac capacity and reserved for Time Machine."
+   },
+   {
+    "title": "Connect the drive and plug in power",
+    "body": "Connect the external drive directly to a suitable port on your Mac, using a cable you trust. Plug your Mac into mains power, because the first backup can take a long time and should not be interrupted by a flat battery. If the drive contains files you still need, copy them somewhere safe now. The next step may erase the drive completely. Check the drive name in Finder so you can recognise it during setup and avoid selecting the wrong disk. Expected result: the correct drive is connected, the Mac is on mains power, and anything needed from the drive is copied elsewhere."
+   },
+   {
+    "title": "Warning: setup may erase the drive",
+    "body": "Safety warning before you continue: during setup, your Mac may ask to erase the storage device so Time Machine can use it. Erasing deletes everything on that drive, permanently. Confirm the drive name matches the one you prepared, and stop if you see a drive you did not expect. If the drive holds the only copy of family photos or work files, cancel, copy those files elsewhere, and start again. Never rush this screen. When in doubt, cancel and ask someone technical to look at the screen with you. Expected result: you have confirmed the exact drive to be erased, and it holds nothing you still need."
+   },
+   {
+    "title": "Add the backup disk in System Settings",
+    "body": "On macOS Ventura 13 or later, open the Apple menu and choose System Settings. Click General in the sidebar, then Time Machine. Click Add Backup Disk, select your connected drive, and click Set Up Disk. If asked about existing backups from another computer, claim them only if you want them to become part of this Mac backups. Older macOS versions use System Preferences instead, but the idea is identical. If the drive does not appear, fix the connection before changing any other settings. Expected result: the drive is set up as your Time Machine backup disk, and the first backup begins automatically."
+   },
+   {
+    "title": "Encrypt the backup and guard the password",
+    "body": "Turn on Encrypt Backup during setup to protect the backup from unauthorised access. You will create a backup password, and you will need it later to restore files. Choose a strong password you do not use elsewhere. Store it in a password manager, and consider a sealed paper copy in a safe place at home. Never share the password by email or message, and nobody from Apple will ask for it. Without the password, an encrypted backup cannot be opened. Do not store the only password copy on the Mac that the backup is meant to protect. Expected result: the backup is encrypted, and its password is recorded safely in a password manager."
+   },
+   {
+    "title": "Let the first backup finish, then check the schedule",
+    "body": "The first backup copies everything and may take longer than you expect, but you can keep using your Mac while it runs. Later backups copy only changed files, so they are much faster. Time Machine automatically keeps hourly backups for the past 24 hours, daily backups for the past month and weekly backups for earlier months. The oldest backups are deleted when the disk fills. Check progress or the latest backup time from the Time Machine menu in the menu bar. A laptop that sleeps through the night will simply catch up at the next opportunity. Expected result: the first backup completes, and the menu shows a recent backup time."
+   },
+   {
+    "title": "Test a restore and add a second copy",
+    "body": "Test the backup while nothing is wrong. Open a folder, enter Time Machine from the menu, go back in time, and restore one harmless file to check it works. A successful test proves the drive, password and process all function. Then remember the limit of one drive in one home. Fire, theft or a spilled drink can take Mac and backup together. Keep a second copy elsewhere, such as another drive stored offsite or a cloud backup. Repeat the restore test every few months, because drives and cables age quietly. Expected result: one file restores successfully, and a second copy of important data exists away from the Mac."
+   }
+  ],
+  "tips": [
+   "Leave the drive connected at your desk so hourly backups happen without you thinking about them.",
+   "Eject the backup drive properly, or shut down the Mac, before unplugging it.",
+   "Check the latest backup time monthly. A silent failure is worse than no backup plan.",
+   "Bigger drives keep older history. If the disk fills quickly, upgrade rather than excluding important folders.",
+   "Label the backup drive with the Mac name and setup date, especially in multi-Mac homes."
+  ],
+  "troubleshooting": [
+   "Backup disk not offered in settings: reconnect the drive directly, try another cable or port, and check it appears in Finder.",
+   "First backup seems stuck: large first backups take hours. Keep the Mac on power, check progress in the Time Machine menu, and wait.",
+   "Disk full message: Time Machine deletes oldest backups automatically. If history is too short, move to a larger drive.",
+   "Forgot the backup password: an encrypted backup cannot be opened without it. Check your password manager and any sealed paper copy.",
+   "Backups stopped after disconnecting: reconnect the drive and Time Machine resumes its schedule automatically. Eject properly next time."
+  ],
+  "faqs": [
+   {
+    "q": "How big should a Time Machine drive be?",
+    "a": "At least twice your Mac storage. A 512GB Mac needs about 1TB or more, and a 1TB Mac needs at least 2TB. Extra space keeps older backup history."
+   },
+   {
+    "q": "Will Time Machine erase my external drive?",
+    "a": "It may ask to erase the drive during setup, which deletes everything on it. Copy anything you need elsewhere first, and confirm the drive name before agreeing."
+   },
+   {
+    "q": "Should I encrypt my Time Machine backup?",
+    "a": "Yes. Encryption protects your files if the drive is lost or stolen. Store the backup password in a password manager, because restores will ask for it."
+   },
+   {
+    "q": "How often does Time Machine back up?",
+    "a": "Automatically, keeping hourly backups for 24 hours, daily backups for the past month and weekly backups for earlier months. Oldest backups are deleted when the disk fills."
+   },
+   {
+    "q": "Can I use the backup drive for other files?",
+    "a": "Apple advises using it only for Time Machine. Advanced users can add a separate APFS volume for storage, keeping the Time Machine volume twice the Mac capacity."
+   },
+   {
+    "q": "Is one Time Machine drive enough protection?",
+    "a": "Not on its own. Fire, theft or damage can take the Mac and drive together. Keep a second copy offsite or in cloud storage for important files."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Apple Support UK: Back up your Mac with Time Machine",
+    "url": "https://support.apple.com/en-gb/104984"
+   }
+  ],
+  "related": [
+   "how-to-free-up-storage-on-mac",
+   "how-to-speed-up-a-slow-mac",
+   "how-to-back-up-iphone-photos"
+  ]
+ }
+]
