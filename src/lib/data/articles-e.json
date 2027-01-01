@@ -1,0 +1,1086 @@
+[
+ {
+  "slug": "how-to-check-your-windows-version",
+  "category": "windows",
+  "subcategory": "settings-basics",
+  "title": "How to Check Your Windows Version and Build",
+  "difficulty": "Easy",
+  "time": "2 minutes",
+  "metaDescription": "Check your Windows version, edition and OS build with winver or Settings, and learn what 24H2, 25H2 and build numbers mean.",
+  "excerpt": "Press Windows key plus R, type winver, and press Enter. The About Windows box shows your edition, version such as 25H2, and OS build. Settings, System, About shows the same details plus 32-bit or 64-bit.",
+  "intro": "Quick answer: press the Windows key plus R, type winver, and press Enter. You will see your Windows edition, version and OS build in one small box. This guide uses United Kingdom English and Windows 11 and Windows 10 menu names. Menus may vary slightly by version and region, but winver works the same everywhere. Support pages and software downloads often ask for these three details, not just Windows 11. Knowing them saves guesswork before you install anything. Checked against Microsoft Support guidance on 1 January 2027.",
+  "need": [
+   "A Windows 11 or Windows 10 computer",
+   "Two minutes, with no downloads needed",
+   "A note of where you will record the result, if support asked for it"
+  ],
+  "thumbnailAlt": "Illustration of a Windows laptop showing a version information box with edition, version and build number",
+  "sources": [
+   {
+    "label": "Microsoft Support: Find information about your Windows device",
+    "url": "https://support.microsoft.com/en-us/windows/experience/find-information-about-your-windows-device"
+   }
+  ],
+  "related": [
+   "how-to-speed-up-windows",
+   "how-to-free-up-disk-space-windows",
+   "how-to-record-your-screen-on-windows"
+  ],
+  "steps": [
+   {
+    "title": "Use winver for the fastest check",
+    "body": "Press the Windows key plus R to open the Run box. Type winver and press Enter. A box titled About Windows opens. Read the lines carefully: they name the edition, such as Windows 11 Home or Pro, then the version, such as 25H2, then the OS build in brackets. Microsoft Support gives this same winver route as a standard way to check your version. Nothing changes on your computer, because winver only displays information. Expected result: you can state your edition, version and build in one sentence."
+   },
+   {
+    "title": "Open Settings for the full picture",
+    "body": "Select Start, then Settings, then System, then About. You can also right-click Start and choose System. Scroll to Windows specifications. There you will find Edition, Version, Installed on, OS build and Experience. Below that, Device specifications shows your processor, installed RAM and system type. System type tells you whether Windows is 64-bit or 32-bit, and whether the processor is x64 based or ARM based. Use the Copy button if you need to paste the details into a support message. Expected result: the Settings values match the winver box."
+   },
+   {
+    "title": "Understand edition, version and build",
+    "body": "These three labels answer different questions. Edition is the licence level, such as Home, Pro, Enterprise or Education. Version is the feature release, named by year and half: 24H2 means the second half of 2024, and 25H2 means the second half of 2025. OS build is the exact compiled release plus an update revision after the dot. For a worked example with illustrative numbers only, a build written as 26100.2894 has base build 26100 and revision 2894. The revision rises with monthly updates, so two computers on the same version can show different revisions. Expected result: you no longer mix up version and build."
+   },
+   {
+    "title": "Check 32-bit or 64-bit before downloading software",
+    "body": "Some downloads still ask you to choose 32-bit or 64-bit. On the About page, read System type under Device specifications. Most modern computers say 64-bit operating system, x64-based processor. ARM based computers say ARM64 based processor instead, and they need ARM versions of some apps. Choosing the wrong type usually makes an installer refuse to run, rather than damaging anything. When a download page offers one universal installer, prefer that option. Expected result: you pick the installer that matches your system type first time."
+   },
+   {
+    "title": "Know what Windows 10 means in 2027",
+    "body": "If winver says Windows 10, take that seriously. Microsoft states that support for Windows 10 ended on 14 October 2025. The computer still works, but it no longer receives free security updates through normal Windows Update. Version 22H2 was the final Windows 10 feature version. In the United Kingdom and everywhere else, the safe options are to upgrade to Windows 11 if the hardware supports it, replace the computer, or keep it off sensitive accounts. Do not pay random websites that promise unofficial Windows 10 security patches. Expected result: you know whether your computer still receives security fixes."
+   },
+   {
+    "title": "Record the details where you will find them",
+    "body": "Write down the edition, version, OS build and system type together, with the date you checked. A phone photo of the About page works well. Support teams, employers and software installers ask for these exact fields, and having them ready shortens every conversation. Recheck after a feature update, because the version label changes then. Monthly updates only change the build revision, so they do not need a new record each time. Never share your product key or account password when someone asks for your version. Expected result: you can answer version questions in seconds, without opening Settings again."
+   },
+   {
+    "title": "Use System Information for support-level detail",
+    "body": "When support asks for more than the version, press the Windows key, type msinfo32, and open System Information. It lists the operating system name, version, build, system manufacturer, model and BIOS version in one window. You can export the report through File, Export, which saves a text file you can attach to a support ticket. Read the file before sending it, because it also lists installed software and hardware details. Only send it to support channels you contacted yourself. Expected result: one export answers almost every specification question."
+   }
+  ],
+  "tips": [
+   "winver is read-only, so it is safe to run on a work computer.",
+   "Version names such as 25H2 describe feature releases, not the month you installed them.",
+   "Copy the full OS build, including the number after the dot, when reporting a bug.",
+   "ARM64 computers need ARM app builds for best speed, even when x64 apps run.",
+   "If Settings will not open, winver still works from the Run box.",
+   "Screenshot the About page before a major upgrade, so you can prove the before state."
+  ],
+  "troubleshooting": [
+   "The Run box does not appear: press the Windows key, type winver in search, and select the result.",
+   "Settings shows a different version from winver: restart once, then check both again, because an update may be half applied.",
+   "You cannot find About: in Settings, use the search box and type About.",
+   "A download rejects your computer: recheck system type and processor type on the About page.",
+   "Windows 10 shows version 22H2: that is the final version, and free support ended on 14 October 2025.",
+   "System Information will not open: run msinfo32 from the Run box instead of search."
+  ],
+  "faqs": [
+   {
+    "q": "What is the fastest way to check my Windows version?",
+    "a": "Press the Windows key plus R, type winver, and press Enter. The About Windows box shows edition, version and OS build at once."
+   },
+   {
+    "q": "What do 24H2 and 25H2 mean?",
+    "a": "They are feature release names. The number is the year and H2 means the second half of that year, so 25H2 is a 2025 release."
+   },
+   {
+    "q": "Where do I see 32-bit or 64-bit?",
+    "a": "Open Settings, System, About, then read System type under Device specifications. It also shows x64 based or ARM64 based."
+   },
+   {
+    "q": "Is Windows 10 still supported?",
+    "a": "No. Microsoft states support for Windows 10 ended on 14 October 2025, so it no longer gets free security updates."
+   },
+   {
+    "q": "Why do two Windows 11 computers show different builds?",
+    "a": "The number after the dot is an update revision. Monthly updates raise it, so computers update at slightly different times."
+   },
+   {
+    "q": "Does checking my version change anything?",
+    "a": "No. winver and the About page only display information. They do not install, remove or change any settings."
+   },
+   {
+    "q": "What is msinfo32 used for?",
+    "a": "It opens System Information, a detailed report of Windows version, build, hardware and BIOS for support."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-to-check-your-windows-version.png"
+ },
+ {
+  "slug": "how-to-update-apps-on-android",
+  "category": "android",
+  "subcategory": "settings-basics",
+  "title": "How to Update Apps on Android Safely",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Update Android apps one at a time or all together in Google Play, set auto-update over Wi-Fi only, and fix updates that will not install.",
+  "excerpt": "Open Google Play, tap your profile icon, tap Manage apps and device, then See details under Updates available. Tap Update beside one app, or Update all. Set auto-update to Wi-Fi only to protect mobile data.",
+  "intro": "Quick answer: open the Google Play Store, tap your profile icon, then Manage apps and device, then See details under Updates available. Tap Update beside one app, or Update all for the whole list. This guide uses United Kingdom English and current Google Play menu names. Wording may vary by Android version, phone brand and region. App updates fix security holes and bugs, so they matter as much as system updates. Checked against Google Play Help guidance on 1 January 2027.",
+  "need": [
+   "An Android phone or tablet signed in to Google Play",
+   "Wi-Fi, if your mobile data allowance is small",
+   "Enough free storage for the updates you choose"
+  ],
+  "thumbnailAlt": "Illustration of an Android phone showing app update buttons with upward arrows",
+  "sources": [
+   {
+    "label": "Google Play Help: How to update apps on Android",
+    "url": "https://support.google.com/googleplay/answer/113412?hl=en-GB&ai1hc=1"
+   }
+  ],
+  "related": [
+   "how-to-clear-cache-android",
+   "which-apps-drain-your-android-battery",
+   "how-to-free-up-storage-android"
+  ],
+  "steps": [
+   {
+    "title": "Update one app or all apps by hand",
+    "body": "Open the Google Play Store app. Tap your profile icon at the top right. Tap Manage apps and device. Under Updates available, tap See details. Tap Update beside the app you want, or tap Update all to take every waiting update. Google Play Help gives this exact path. Updates install in a queue, so a long list can take a while on slow Wi-Fi. You can keep using the phone while they install. Expected result: the Updates available count falls as each app finishes."
+   },
+   {
+    "title": "Turn on automatic updates over Wi-Fi only",
+    "body": "In Google Play, tap your profile icon, then Settings, then Network preferences, then Auto-update apps. Choose Update over Wi-Fi only if your mobile data is limited or expensive. Choose the Wi-Fi or mobile data option only if your plan has data to spare. Some accounts also see an option to update with a limited amount of mobile data, and Google says that option reaches a limited group. In the United Kingdom, many plans still cap data, so Wi-Fi only is the safer default. Expected result: apps update at home without using your allowance."
+   },
+   {
+    "title": "Control automatic updates for a single app",
+    "body": "Sometimes one app should stay on its current version, for example a work app your employer manages. Open Google Play, tap your profile icon, then Manage apps and device, then Manage. Open the app details page, tap the More menu, and turn Enable auto update on or off. Turning it off for one app does not stop updates for the rest. Remember to check that app by hand now and then, because security fixes will wait for you. Expected result: only the chosen app follows its own rule."
+   },
+   {
+    "title": "Check Samsung and other app stores separately",
+    "body": "Google Play only updates apps installed from Google Play. Samsung phones also have the Galaxy Store, with its own update list under Menu, then Updates. Apps from other stores update through those stores. If an app shows Open instead of Update in Play, Play is not offering an update for that installation. That can happen when the app came from a different store, or when an update has not reached your device yet. Expected result: no app stays outdated just because you checked the wrong store."
+   },
+   {
+    "title": "Fix updates that fail or stick",
+    "body": "Start with free storage, because updates need room to download and install. Then check your connection and try again on Wi-Fi. Google notes that a sign-in error on an account can stop automatic updates silently, so open Play and confirm you are signed in without warnings. Restart the phone if one update stays stuck at pending. For a worked example with illustrative numbers only, 12 waiting updates at 80 megabytes each need about 960 megabytes of downloads. That is roughly 1 gigabyte, so Wi-Fi beats mobile data. Expected result: the queue clears, or one clear error message remains to act on."
+   },
+   {
+    "title": "Know the security exception",
+    "body": "Google states that if an app update fixes a critical security vulnerability, it may apply that update regardless of your update settings. That is a safety feature, not a fault. It means turning auto-update off does not block every change. Keep your Google account sign-in healthy and your storage above a small safety margin, so those fixes can land. Also update the Play Store itself when prompted, under Settings, About, Update Play Store. Expected result: critical fixes arrive even when routine updates wait for Wi-Fi."
+   },
+   {
+    "title": "Review permissions after a major app update",
+    "body": "Big updates sometimes add features that request new permissions, such as notifications, photos or location. After updating banking, messaging and photo apps, open Android Settings, Apps, choose the app, then Permissions. Confirm each permission matches what the app does: a torch app does not need contacts. Remove permissions you do not recognise, then test the app once. Android also flags permissions for apps you have not used in a while. Expected result: updates improve the app without quietly widening its access."
+   }
+  ],
+  "tips": [
+   "Wi-Fi only auto-update protects small data allowances.",
+   "An Open button instead of Update means Play offers no update for that install.",
+   "Check Galaxy Store separately on Samsung phones.",
+   "Keep at least 1 gigabyte free so updates have room to install.",
+   "A sign-in error can stop automatic updates without any warning.",
+   "Update banking and authenticator apps first when a long queue waits."
+  ],
+  "troubleshooting": [
+   "No Updates available section appears: your apps are current, or you are signed in to a different account.",
+   "An update stays pending: restart the phone, then open Manage apps and device again.",
+   "Install fails with a storage message: free space first, then retry one app at a time.",
+   "Auto-update never runs: check the Wi-Fi only setting and look for account sign-in errors.",
+   "One app never updates in Play: it may come from Galaxy Store or another store.",
+   "An app broke after updating: restart the phone, then check for a follow-up update in Play."
+  ],
+  "faqs": [
+   {
+    "q": "How do I update all Android apps at once?",
+    "a": "Open Google Play, tap your profile icon, tap Manage apps and device, tap See details, then tap Update all."
+   },
+   {
+    "q": "How do I stop updates using mobile data?",
+    "a": "In Play, open Settings, Network preferences, Auto-update apps, and choose Update over Wi-Fi only."
+   },
+   {
+    "q": "Can I turn off auto-update for one app only?",
+    "a": "Yes. Open the app details page in Play, tap the More menu, and turn off Enable auto update for that app."
+   },
+   {
+    "q": "Why does an app show Open instead of Update?",
+    "a": "Google Play is not offering an update for that installation, often because the app came from another store."
+   },
+   {
+    "q": "Do Samsung apps update in Google Play?",
+    "a": "Only apps installed from Play. Galaxy Store apps update inside Galaxy Store, under Menu, then Updates."
+   },
+   {
+    "q": "Can Google force an app update?",
+    "a": "Yes, for critical security fixes. Google says such updates may apply regardless of your update settings."
+   },
+   {
+    "q": "Should I check permissions after updating apps?",
+    "a": "Yes after major updates. Open Settings, Apps, the app, Permissions, and remove access the app does not need."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-to-update-apps-on-android.png"
+ },
+ {
+  "slug": "laptop-wont-turn-on-what-to-check",
+  "category": "troubleshooting",
+  "subcategory": "power-charging",
+  "title": "Laptop Will Not Turn On: What to Check First",
+  "difficulty": "Easy to medium",
+  "time": "30 minutes",
+  "metaDescription": "Laptop will not turn on? Check the charger and socket, charge for 15 minutes, do a power reset, and separate no power from a black screen.",
+  "excerpt": "Plug the charger straight into a wall socket and charge for 15 minutes. Then unplug everything, hold the power button for 20 seconds, reconnect only the charger, and try again. Lights with a black screen mean a display problem instead.",
+  "intro": "Quick answer: plug the original charger straight into a wall socket, wait 15 minutes, then try the power button. If nothing happens, unplug everything, hold the power button for 20 seconds, reconnect only the charger, and try again. This guide uses United Kingdom English and covers Windows laptops and MacBooks. Button timings vary by brand and model, so maker notes are labelled. Stop at once if the battery looks swollen or you smell burning. Checked against Microsoft Support blank screen guidance on 1 January 2027.",
+  "need": [
+   "The original charger, or one with matching volts and equal or higher watts",
+   "A wall socket you know works",
+   "A torch or phone light for inspecting the charging port"
+  ],
+  "thumbnailAlt": "Illustration of a laptop with a dark screen beside its charger and a power button symbol",
+  "sources": [
+   {
+    "label": "Microsoft Support: Troubleshooting blank screens in Windows",
+    "url": "https://support.microsoft.com/en-us/topic/51ef7b96-47cb-b454-fcab-fac643784457"
+   }
+  ],
+  "related": [
+   "phone-wont-charge-what-to-check",
+   "how-to-fix-apps-that-keep-crashing",
+   "how-to-speed-up-windows"
+  ],
+  "steps": [
+   {
+    "title": "Stop if you see danger signs",
+    "body": "Before anything else, look at the laptop case and touchpad. If the base bulges, the touchpad has lifted, or you smell something sweet, chemical or burnt, the battery may be swollen. Unplug the charger if it is safe to touch, do not press or bend the case, and do not try to start it. The same applies if liquid went inside. Take it to the maker or a repair shop and explain the signs. No file is worth a battery fire. Expected result: you only continue when the laptop looks and smells normal."
+   },
+   {
+    "title": "Work out which problem you have",
+    "body": "Press the power button once and watch for 10 seconds. No lights, no fan and no sound points to power: charger, socket, flat battery or a stuck power state. Lights or fan noise with a black screen means the laptop is probably on and only the display is dark. Press Caps Lock a few times: if its light toggles, the computer is running. This one test decides which steps matter, so do not skip it. Expected result: you know whether to chase power or chase the screen."
+   },
+   {
+    "title": "Check the socket, charger and port",
+    "body": "Plug the charger straight into a wall socket, not a power strip, dock or extension lead. Test that socket with a lamp or phone charger. Push every cable joint firmly, including where the mains lead meets the power brick, because that joint works loose. Look for a light on the charger or beside the charging port. Shine a torch into the port and check for dust, lint or a bent pin. Never poke metal tools into the port. Expected result: power reaches the laptop, or you find the weak link."
+   },
+   {
+    "title": "Charge for 15 minutes before judging",
+    "body": "A fully flat battery can need time before the laptop responds at all. Leave the charger connected for at least 15 minutes, then press the power button once. If the laptop sat unused for months, give it an hour. For a worked example with illustrative numbers only, a 60 watt charger running for 15 minutes supplies 15 watt-hours before losses. That is often enough to wake a flat battery, even if it is far from full. Expected result: the laptop starts, or shows a charging light that proves power is arriving."
+   },
+   {
+    "title": "Do a power reset to clear a stuck state",
+    "body": "Unplug the charger, dock and every accessory, including USB sticks and memory cards. If the battery is designed to come out, remove it; never open a sealed laptop. Hold the power button for about 20 seconds, then let go. Maker timings vary: HP guidance uses about 15 seconds with the charger unplugged, and some Lenovo models have a tiny reset hole underneath for a straightened paper clip. Reconnect only the charger and press power normally. This clears leftover charge and does not delete files. Expected result: a stuck laptop starts normally."
+   },
+   {
+    "title": "Treat lights with a black screen as a display fault",
+    "body": "Tap the brightness up key several times, with and without Fn. On Windows, press Windows plus Ctrl plus Shift plus B to reset the graphics driver; Microsoft Support lists this step, with a beep or flicker if it works. Press Windows plus P, then P again and Enter, to cycle display modes in case output went to an external screen. Connect a monitor or TV if you have one: a picture there points at the laptop panel. Give any update in progress at least 5 minutes before forcing power off. Expected result: the screen returns, or you have evidence for a repair visit."
+   },
+   {
+    "title": "Record symptoms before you call for repair",
+    "body": "Write down the exact model from the base label, what lights appear, any beep or blink pattern, fan noise, and which steps you already tried. Note when it last worked and whether anything changed, such as an update, a drop or a new charger. Repair shops and maker support use blink codes to identify faults, so a phone video of the start attempt helps. Backup is impossible while it will not start, so ask about data preservation before authorising repair. Expected result: support starts from evidence, not from zero."
+   }
+  ],
+  "tips": [
+   "Caps Lock light toggling means the laptop is on, even with a black screen.",
+   "Test the wall socket with a lamp before blaming the laptop.",
+   "A power reset clears leftover charge and does not delete your files.",
+   "Reconnect accessories one at a time after a reset to find a faulty one.",
+   "Note lights, sounds and beep patterns before calling support; they speed up diagnosis.",
+   "A phone video of lights and sounds helps repair shops read blink codes."
+  ],
+  "troubleshooting": [
+   "Charger light goes out when connected: unplug it and seek repair, as a short circuit is possible.",
+   "Laptop starts then dies within seconds: charge longer, then try a known good charger with matching volts.",
+   "Fan runs but screen stays black: use brightness keys, Windows plus Ctrl plus Shift plus B, and an external monitor.",
+   "It only works while plugged in: the battery may have failed; check battery health in settings once it starts.",
+   "Nothing changes after every step: record the model and symptoms, then contact the maker or a repair shop.",
+   "It starts only after many attempts: treat that as a warning and back up files at once."
+  ],
+  "faqs": [
+   {
+    "q": "Why will my laptop not turn on at all?",
+    "a": "Common causes are a flat battery, a faulty charger or socket, or a stuck power state that a power reset clears."
+   },
+   {
+    "q": "How long should I charge a dead laptop before trying?",
+    "a": "At least 15 minutes on the original charger, and up to an hour if it sat unused for months."
+   },
+   {
+    "q": "Does holding the power button delete files?",
+    "a": "No. A power reset drains leftover charge from the board. It does not erase storage or reset Windows."
+   },
+   {
+    "q": "Lights are on but the screen is black. Is it dead?",
+    "a": "Probably not. It is likely running with a display problem. Try brightness keys and Windows plus Ctrl plus Shift plus B."
+   },
+   {
+    "q": "What if the battery looks swollen?",
+    "a": "Stop. Unplug the charger if safe, do not press the case, and take it to the maker or a repair shop."
+   },
+   {
+    "q": "Can I use a different charger to test?",
+    "a": "Yes, if the volts match and the watts are equal or higher, and the plug fits without force."
+   },
+   {
+    "q": "What should I tell a repair shop?",
+    "a": "The model, lights, sounds, blink patterns, when it last worked, and the checks you already tried."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/laptop-wont-turn-on-what-to-check.png"
+ },
+ {
+  "slug": "how-to-use-passkeys-without-a-password",
+  "category": "security-privacy",
+  "subcategory": "passwords",
+  "title": "How to Use Passkeys Without a Password",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "metaDescription": "Create a passkey for Google and other accounts, sign in with fingerprint, face or PIN, and keep a recovery route if you lose your device.",
+  "excerpt": "A passkey signs you in with your fingerprint, face scan or device PIN instead of a typed password. Create one in your account security settings, approve with your screen unlock, and keep a backup sign-in method.",
+  "intro": "Quick answer: open your account security settings, choose Create a passkey, and approve with your fingerprint, face scan or device PIN. After that, signing in uses the same unlock as your device, with no password to type. This guide uses United Kingdom English and covers Google accounts plus the general pattern other services follow. Menus vary by service, device and region. Passkeys resist phishing because they only work on the real site or app. Checked against Google Account Help guidance on 1 January 2027.",
+  "need": [
+   "A phone or computer with a screen lock, such as fingerprint, face or PIN",
+   "An account that supports passkeys, starting with your Google account",
+   "Your current password, for the one-time setup sign-in"
+  ],
+  "thumbnailAlt": "Illustration of a fingerprint inside a key shape beside a phone sign-in screen",
+  "sources": [
+   {
+    "label": "Google Account Help: Sign in with a passkey",
+    "url": "https://support.google.com/accounts/answer/10956730"
+   },
+   {
+    "label": "Google Chrome Help: Sign in with passkeys",
+    "url": "https://support.google.com/chrome/answer/14124480?hl=en-GB"
+   }
+  ],
+  "related": [
+   "how-to-create-strong-passwords",
+   "how-to-set-up-two-factor-authentication",
+   "password-managers-compared"
+  ],
+  "steps": [
+   {
+    "title": "Understand what a passkey actually is",
+    "body": "A passkey is a pair of linked cryptographic keys made on your device for one account. The service stores the public key, which is not secret. The private key stays with you, in your device or password manager, and the service never sees it. To sign in, the service sends a challenge, you unlock your device, and the device signs the challenge. Google explains that a passkey proves you hold your device and can unlock it. There is nothing to type, reuse or accidentally give to a scammer. Expected result: the idea feels simple, because the maths stays hidden."
+   },
+   {
+    "title": "Check your device is ready",
+    "body": "You need a screen lock first: fingerprint, face scan, PIN or pattern. Google lists supported setups including Windows 10 or later, macOS Ventura or later, Android 9 or later and iOS 16 or later, or a FIDO2 security key. Update your device before you start, because older software may not offer passkeys. On Apple devices, iCloud Keychain syncs passkeys between your Apple devices. On Android, Google Password Manager or another manager can save and sync them. Expected result: your device can create and store a passkey."
+   },
+   {
+    "title": "Create a passkey for your Google account",
+    "body": "Sign in to your Google account and open the security settings for how you sign in. Choose the passkeys option and select Create a passkey. Follow the prompts and approve with your device screen unlock. Google says creating a passkey opts you in to passkey-first sign-in by default, so the passkey is offered before the password. You can change that preference later in account settings. Create passkeys on the devices you actually use, starting with your phone. Expected result: your account lists a passkey for that device."
+   },
+   {
+    "title": "Create passkeys on other services the same way",
+    "body": "Not every app or website supports passkeys yet. Where support exists, the pattern repeats: sign in normally first, open security or sign-in settings, choose Create a passkey, and approve with your screen unlock. Some services prompt you right after a password sign-in. Accept prompts only inside the real app or site you opened yourself, never from a link in an email or text. For a worked example with illustrative numbers only, setting up 6 key accounts at 2 minutes each takes about 12 minutes. Expected result: your most important accounts no longer need typed passwords."
+   },
+   {
+    "title": "Sign in with the passkey and test the fallback",
+    "body": "Sign out of one service, then sign in again. Choose the account, then approve with fingerprint, face or PIN when prompted. With a Google passkey, Google says sign-in bypasses the second authentication step, because holding and unlocking the device already proves possession. Then test the fallback once: choose Try another way and confirm your password still works. Knowing the fallback works removes the fear of being locked out. Expected result: passkey sign-in works, and the old route still exists if needed."
+   },
+   {
+    "title": "Protect recovery before you need it",
+    "body": "Passkeys sync through your password manager or platform account, so a replacement phone can recover them after you sign in. Device-bound passkeys on a security key do not copy, so keep a second method for those accounts. Keep your account recovery email and phone number current, and keep two-step verification on where the service allows it. If you lose a device, sign in another way and remove the lost device passkey from account settings. Never share codes or approve sign-in prompts you did not start. Expected result: losing one device is an inconvenience, not a lockout."
+   },
+   {
+    "title": "Audit where your passkeys live",
+    "body": "Once a month, open your password manager or platform account and list which services have passkeys and on which devices. Remove passkeys for devices you sold, gave away or no longer recognise. Confirm at least two sign-in routes exist for email and banking, such as a passkey plus a password with two-step verification. Check that sync is on, so a new phone receives your passkeys after sign-in. This five-minute audit prevents the classic lockout story. Expected result: every important account has a working passkey and a tested fallback."
+   }
+  ],
+  "tips": [
+   "Start with email and banking accounts, because they unlock password resets elsewhere.",
+   "Passkeys only work on the real site or app, which blocks lookalike phishing pages.",
+   "Keep your password manager account itself protected with a strong password and two-step verification.",
+   "Create passkeys on each device you use daily, not just one.",
+   "Test Try another way once, so you know the fallback works.",
+   "Remove passkeys for devices you no longer own during a monthly audit."
+  ],
+  "troubleshooting": [
+   "No passkey option appears: update the device and browser, then check the service supports passkeys.",
+   "Passkey prompt never shows: sign in with your password, then create the passkey in security settings.",
+   "New device has no passkeys: sign in to the same password manager or platform account to sync them.",
+   "Fingerprint fails: use your device PIN or pattern instead; the passkey still works.",
+   "Lost device: sign in another way and remove that device passkey from account settings.",
+   "Passkey list shows an unknown device: remove it and change the account password at once."
+  ],
+  "faqs": [
+   {
+    "q": "What is a passkey in simple words?",
+    "a": "A sign-in key stored on your device. You approve sign-in with fingerprint, face or PIN instead of typing a password."
+   },
+   {
+    "q": "Are passkeys safer than passwords?",
+    "a": "Yes for phishing. A passkey only works on the real site or app, so a fake page gets nothing useful."
+   },
+   {
+    "q": "Do I still need my password after creating a passkey?",
+    "a": "Keep it as a fallback. Most services still allow password sign-in through Try another way."
+   },
+   {
+    "q": "What happens if I lose my phone?",
+    "a": "Synced passkeys return when you sign in to your password manager on a new device. Remove the lost device passkey."
+   },
+   {
+    "q": "Does my fingerprint get sent to websites?",
+    "a": "No. The biometric check happens on your device. The site only receives proof that you unlocked it."
+   },
+   {
+    "q": "Which devices support passkeys?",
+    "a": "Google lists Windows 10 or later, macOS Ventura or later, Android 9 or later, iOS 16 or later, and FIDO2 keys."
+   },
+   {
+    "q": "How do I see which devices have my passkeys?",
+    "a": "Open your account security settings or password manager. Services list passkeys by device so you can remove old ones."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-to-use-passkeys-without-a-password.png"
+ },
+ {
+  "slug": "how-to-update-your-iphone-safely",
+  "category": "iphone-ios",
+  "subcategory": "settings-basics",
+  "title": "How to Update Your iPhone Safely",
+  "difficulty": "Easy",
+  "time": "30 minutes",
+  "metaDescription": "Update your iPhone safely: back up first, plug in, use Wi-Fi, install from Settings General Software Update, and turn on automatic updates.",
+  "excerpt": "Back up your iPhone, plug it into power, connect to Wi-Fi, then open Settings, General, Software Update and tap Download and Install. Turn on automatic updates so future fixes install overnight.",
+  "intro": "Quick answer: back up your iPhone, plug it into power, join Wi-Fi, then open Settings, General, Software Update and tap Download and Install. Apple lists backup as step one, before anything downloads. This guide uses United Kingdom English and current iOS menu names. Wording may vary by iOS version, model and region, and not every feature reaches every country. Updates carry security fixes, so delay has a real cost. Checked against Apple Support guidance on 1 January 2027.",
+  "need": [
+   "Your iPhone, charged or plugged into power",
+   "A Wi-Fi connection you trust",
+   "Your passcode, and a recent backup or space to make one"
+  ],
+  "thumbnailAlt": "Illustration of an iPhone showing a software update progress bar and a check mark",
+  "sources": [
+   {
+    "label": "Apple Support: Update your iPhone or iPad",
+    "url": "https://support.apple.com/en-nz/118575"
+   }
+  ],
+  "related": [
+   "how-to-back-up-iphone-photos",
+   "how-to-share-your-location-on-iphone",
+   "how-to-free-up-storage-iphone"
+  ],
+  "steps": [
+   {
+    "title": "Back up before you update",
+    "body": "Apple puts backup first for a reason: it is your way back if anything goes wrong. Open Settings, tap your name, tap iCloud, tap iCloud Backup, then tap Back Up Now. Stay on Wi-Fi until it finishes and check the time of the last successful backup. A computer backup through Finder or iTunes also works. Your data and settings normally remain unchanged during an update, but normally is not a guarantee. Expected result: a backup from today exists before the update starts."
+   },
+   {
+    "title": "Plug in and join Wi-Fi",
+    "body": "Connect your iPhone to power and join a Wi-Fi network you trust. Apple Support gives this as step two, because downloads are large and installation should not die with the battery. Turn off any VPN or proxy for the update if the download will not start, because Apple notes VPN connections can block contact with update servers. Avoid public Wi-Fi for a major update where you can. For a worked example with illustrative numbers only, a 6 gigabyte download on a 50 megabit connection takes about 16 minutes. Expected result: power and connection are stable for the whole job."
+   },
+   {
+    "title": "Download and install the update",
+    "body": "Open Settings, tap General, then tap Software Update. The screen shows your current iOS version and whether an update is available. Tap Download and Install, enter your passcode when asked, and follow the onscreen instructions. If an update already downloaded earlier, you may see Update Now or Update Tonight instead. Your iPhone restarts during installation and shows a progress bar. Do not force it off during that stage, even if it looks slow. Expected result: your iPhone restarts on the new version."
+   },
+   {
+    "title": "Free space if the update asks for room",
+    "body": "Major updates need temporary working space. If a message offers to temporarily remove apps to make room, Apple says you can tap Continue and the system removes apps it can restore afterwards. If you prefer control, delete large downloads, old videos or unused apps yourself first, then return to Software Update. Check Settings, General, iPhone Storage to see what is using space. Never delete photos to make room unless they are backed up elsewhere. Expected result: the update proceeds without losing anything you care about."
+   },
+   {
+    "title": "Verify the update and check key apps",
+    "body": "After the restart, open Settings, General, Software Update again and confirm it says your iPhone is up to date, with the new version named. Then open your banking, messaging, email and authenticator apps and confirm each signs in normally. Check that Face ID or Touch ID still unlocks the phone. A few apps may ask you to sign in again after a major update; that alone is not a problem. Expected result: version confirmed, and daily apps working."
+   },
+   {
+    "title": "Turn on automatic updates",
+    "body": "Open Settings, General, Software Update, then Automatic Updates. Turn on Automatically Install and your iPhone downloads and installs updates overnight while charging and on Wi-Fi, with a notification first. If you prefer control, turn Automatically Install off and use Automatically Download instead, then install when ready. Apple calls keeping software up to date one of the most important security steps. There is also a separate system files option for small background improvements. Expected result: future security fixes arrive without you remembering."
+   },
+   {
+    "title": "Update apps after the system update",
+    "body": "A new iOS version sometimes needs updated apps to match. Open the App Store, tap your profile picture, and install waiting app updates, starting with banking, messaging and authenticator apps. Then test Face ID, Apple Pay if you use it, and your main messaging apps. If battery use looks high for a day, that can be normal indexing after a major update; judge it after 48 hours. Report persistent faults through Apple Support with your model and iOS version ready. Expected result: system and apps move together, with fewer surprises."
+   }
+  ],
+  "tips": [
+   "Backup first is Apple step one, not an optional extra.",
+   "Update on home Wi-Fi with the charger connected, never on a dying battery.",
+   "Update Tonight is a good choice when the download finished during the day.",
+   "Check banking and authenticator apps right after a major update.",
+   "Automatic Install notifies you first, so it does not surprise you mid-task.",
+   "Judge battery life 48 hours after a major update, not in the first evening."
+  ],
+  "troubleshooting": [
+   "No update appears: your model may not support it, or an earlier update must install first.",
+   "Download stalls: turn off VPN, restart the iPhone, and rejoin Wi-Fi.",
+   "Not enough storage: review iPhone Storage and remove large items you have backed up.",
+   "Update stuck on progress bar: wait at least 30 minutes on power before seeking Apple support.",
+   "An app breaks after updating: update the app itself in the App Store, then restart the iPhone.",
+   "Face ID fails after updating: restart once, then recheck Face ID settings before resetting it."
+  ],
+  "faqs": [
+   {
+    "q": "Will updating delete my photos and apps?",
+    "a": "Normally no. Apple says data and settings remain unchanged, but back up first in case something goes wrong."
+   },
+   {
+    "q": "How do I update my iPhone manually?",
+    "a": "Open Settings, General, Software Update, then tap Download and Install and follow the prompts."
+   },
+   {
+    "q": "Should I turn on automatic updates?",
+    "a": "Yes for most people. Updates install overnight while charging on Wi-Fi, and you are notified first."
+   },
+   {
+    "q": "Why does my iPhone not show the new update?",
+    "a": "Your model may not support it, or an earlier update must be installed before the newest one appears."
+   },
+   {
+    "q": "Can I update without Wi-Fi?",
+    "a": "Apple recommends Wi-Fi and power. Some updates are large, and mobile data may be slow or capped."
+   },
+   {
+    "q": "What if the update needs more space?",
+    "a": "Let iOS temporarily remove apps when offered, or free space yourself in iPhone Storage first."
+   },
+   {
+    "q": "Should I update apps after updating iOS?",
+    "a": "Yes. Install waiting App Store updates, starting with banking and authenticator apps, then test them."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-to-update-your-iphone-safely.png"
+ },
+ {
+  "slug": "how-to-clear-browser-cache-and-cookies",
+  "category": "internet-wifi",
+  "subcategory": "browsers",
+  "title": "How to Clear Browser Cache and Cookies",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Clear cache and cookies in Chrome, Edge, Firefox and Safari without losing passwords, and learn when cache-only clearing fixes a broken site.",
+  "excerpt": "Open Delete browsing data in Chrome or Edge, choose All time, tick Cached images and files, and clear. Add Cookies only if needed, because cookies sign you out of websites. Firefox and Safari steps differ slightly.",
+  "intro": "Quick answer: in Chrome or Edge, open Delete browsing data, choose All time, tick Cached images and files, and clear. Add Cookies and other site data only when a site still misbehaves, because cookies sign you out. This guide uses United Kingdom English and covers Chrome, Edge, Firefox and Safari on computers. Menu names vary by browser version and region. Cache and cookies are different things, and clearing the right one saves trouble. Checked against Google Chrome Help and Mozilla Support guidance on 1 January 2027.",
+  "need": [
+   "The browser that shows the problem, on your computer",
+   "Your passwords saved or known, if you plan to clear cookies",
+   "Five minutes, including signing back in where needed"
+  ],
+  "thumbnailAlt": "Illustration of a web browser window with a broom sweeping away cookie and file icons",
+  "sources": [
+   {
+    "label": "Google Chrome Help: Delete browsing data in Chrome",
+    "url": "https://support.google.com/chrome/answer/2392709?hl=en-GB"
+   },
+   {
+    "label": "Mozilla Support: How to clear the Firefox cache",
+    "url": "https://support.mozilla.org/en-US/kb/how-clear-firefox-cache"
+   }
+  ],
+  "related": [
+   "web-browsers-compared",
+   "how-to-fix-wifi-that-keeps-dropping",
+   "how-to-clear-cache-android"
+  ],
+  "steps": [
+   {
+    "title": "Know cache from cookies before deleting",
+    "body": "The cache stores copies of images, scripts and page parts so sites load faster next time. Cookies are small files sites use to remember sign-ins, baskets and preferences. A stale cache can show an old or broken page. A bad cookie can break one site account or checkout. Clearing cache alone rarely signs you out. Clearing cookies signs you out of most sites and resets preferences, as Google Chrome Help warns. Start with cache only, test the site, and clear cookies only if the problem remains. Expected result: you fix the site with the smallest possible disruption."
+   },
+   {
+    "title": "Clear cache and cookies in Chrome",
+    "body": "Open Chrome and select the three-dot More menu at the top right, then Delete browsing data. Choose a time range such as Last hour for a fresh problem, or All time for a stubborn one. Tick Cached images and files. Tick Cookies and other site data only if cache alone did not help. Untick browsing history and passwords if you want to keep them. Select Delete data. Google notes that signed-in sync can delete the same data across devices, so read the options before confirming. Expected result: Chrome reloads sites with fresh files."
+   },
+   {
+    "title": "Clear cache and cookies in Edge",
+    "body": "Open Microsoft Edge and select Settings and more, the three-dot menu. Choose Settings, then Privacy, search and services. Under Clear browsing data, select Choose what to clear. Pick a time range, tick Cached images and files, and add Cookies and other site data only if needed. Select Clear now. Edge also offers automatic clearing each time you close the browser, which suits shared computers. On a work computer, check whether your organisation manages these settings before changing them. Expected result: Edge forgets stale files while keeping what you chose to keep."
+   },
+   {
+    "title": "Clear cache and cookies in Firefox",
+    "body": "Open Firefox, select the menu button, then Settings, then Privacy and Security. In the Cookies and Site Data or Browsing data section, select Clear Data or Clear browsing data; wording varies by version. Mozilla Support describes choosing Everything under When, then ticking Temporary cached files and pages for cache only. Add Cookies and site data only if needed, because that can sign you out. Select Clear and confirm. Firefox can also clear data for one site from the padlock icon in the address bar. Expected result: Firefox reloads pages without stale files."
+   },
+   {
+    "title": "Clear website data in Safari on Mac",
+    "body": "Open Safari, choose Safari, then Settings, then Privacy. Select Manage Website Data, then Remove All to clear cookies and website data, and confirm. To empty only the cache, enable the Develop menu under Settings, Advanced, Show features for web developers, then choose Develop, Empty Caches. Menu labels vary by macOS version. Removing website data signs you out of sites in Safari, so have passwords ready. History is separate: History, Clear History removes history as well. Expected result: Safari loads fresh copies and asks you to sign in again where needed."
+   },
+   {
+    "title": "Clear one site instead of everything",
+    "body": "When only one site is broken, clear only that site. For a worked example with illustrative numbers only, suppose you use 30 signed-in sites and one checkout fails. Clearing everything signs you out of 30 sites to fix 1, while site-only clearing disturbs just that 1. In Chrome, open the site, use the site controls icon beside the address, and delete its data. In Firefox, use the padlock icon and Clear cookies and site data. Then reload and sign in again. Expected result: the broken site resets and your other sessions survive."
+   },
+   {
+    "title": "Use a private window to test before clearing",
+    "body": "Before deleting anything, open the broken site in a private or incognito window. Private windows start without your cookies and most extensions, so they mimic a clean browser. If the site works there, your stored data or an extension is the cause, and site-only clearing is the right fix. If it fails there too, the site or your connection is at fault and clearing will not help. This two-minute test prevents pointless sign-outs. Expected result: you clear data only when evidence says it will help."
+   }
+  ],
+  "tips": [
+   "Cache only first; cookies sign you out, so clear them second.",
+   "Last hour suits a problem that started today; All time suits stubborn faults.",
+   "Keep passwords unticked unless you truly want them gone.",
+   "Site-only clearing fixes one broken site without disturbing the rest.",
+   "On shared computers, automatic clearing on close protects the next user.",
+   "A private window test tells you whether clearing data will help at all."
+  ],
+  "troubleshooting": [
+   "Site still broken after clearing: try a private window to rule out extensions.",
+   "Signed out everywhere: cookies were cleared; sign back in and save passwords in a manager.",
+   "Delete option missing: update the browser, or look under Privacy settings for browsing data.",
+   "Work computer blocks changes: your organisation manages the browser; ask IT support.",
+   "Page looks old on every browser: the site itself may be serving the old version.",
+   "Site works in private window only: clear that site data, then disable extensions one by one."
+  ],
+  "faqs": [
+   {
+    "q": "What is the difference between cache and cookies?",
+    "a": "Cache stores page files for speed. Cookies remember sign-ins and preferences. Clearing cookies signs you out."
+   },
+   {
+    "q": "Will clearing cache delete my passwords?",
+    "a": "No, if you leave passwords unticked. Cache clearing removes temporary files, not saved logins."
+   },
+   {
+    "q": "How do I clear cache in Chrome quickly?",
+    "a": "Open the three-dot menu, choose Delete browsing data, tick Cached images and files, then Delete data."
+   },
+   {
+    "q": "Why does clearing cookies sign me out?",
+    "a": "Sites use cookies to remember your session. Deleting them ends those sessions, so you sign in again."
+   },
+   {
+    "q": "Can I clear data for just one website?",
+    "a": "Yes. Chrome and Firefox both offer site controls beside the address bar to delete one site data."
+   },
+   {
+    "q": "How often should I clear cache and cookies?",
+    "a": "Only when a site misbehaves or on shared computers. Routine clearing mainly costs you sign-ins."
+   },
+   {
+    "q": "How can I test if cache is the problem?",
+    "a": "Open the site in a private window. If it works there, stored data or an extension is the cause."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-to-clear-browser-cache-and-cookies.png"
+ },
+ {
+  "slug": "how-to-read-python-error-messages",
+  "category": "coding",
+  "subcategory": "python",
+  "title": "How to Read Python Error Messages",
+  "difficulty": "Beginner",
+  "time": "20 minutes",
+  "metaDescription": "Read Python tracebacks from the last line up: exception type, message, file and line, plus fixes for NameError, TypeError and KeyError.",
+  "excerpt": "Read a Python traceback from the bottom up. The last line names the exception type and message, the frame above it shows your file and line, and earlier frames show how the code got there.",
+  "intro": "Quick answer: read the last line first. It names the exception type, such as NameError or TypeError, and the message explains the exact problem. Then read the frame above it for your file and line number. This guide uses United Kingdom English and Python 3 examples you can run yourself. Wording varies slightly by Python version, and newer versions point at the exact expression. Error messages are reports, not punishments. Checked against the official Python tutorial on errors and exceptions on 1 January 2027.",
+  "need": [
+   "Python 3 installed, or an online Python editor",
+   "A small script you can break on purpose",
+   "Twenty minutes to run each example"
+  ],
+  "thumbnailAlt": "Illustration of a code window with a highlighted error line and a magnifying glass",
+  "sources": [
+   {
+    "label": "Python documentation: Errors and Exceptions",
+    "url": "https://docs.python.org/release/3.8.14/tutorial/errors.html"
+   }
+  ],
+  "related": [
+   "python-basics-for-beginners",
+   "javascript-first-steps",
+   "sql-basics-for-beginners"
+  ],
+  "steps": [
+   {
+    "title": "Read the last line first",
+    "body": "When Python hits an unhandled error, it prints a traceback ending with the exception type and message. The official Python tutorial states that the last line indicates what happened. The part before the colon is the type, such as ZeroDivisionError. The part after the colon is the detail, such as division by zero. Read that line before anything else, because it often names the exact value, key or name at fault. Expected result: you can say what kind of mistake happened, in plain words.",
+    "code": {
+     "lang": "python",
+     "text": "total = 10\ncount = 0\nprint(total / count)",
+     "output": "ZeroDivisionError: division by zero"
+    }
+   },
+   {
+    "title": "Find your file and line in the frame above",
+    "body": "Above the last line sits a frame naming the file, line number and function, with the source line shown. Python 3.11 and later add markers under the exact expression that failed. If several frames appear, scan upward from the bottom until you reach a file you wrote. Library frames show where the error surfaced, but your frame usually shows the call that caused it. The header says most recent call last, which is why bottom-up reading works. Expected result: you land on the exact line to inspect first."
+   },
+   {
+    "title": "Tell syntax errors from runtime exceptions",
+    "body": "Syntax errors mean Python could not parse the file, so no line ran at all. Exceptions happen while code runs, after earlier lines already worked. If you saw any output, it was not a syntax error. IndentationError is a syntax family error about spacing. A syntax error sometimes points at the line after the real mistake, such as a missing closing bracket above. Check the named line, then the line before it. Expected result: you know whether to fix structure or fix logic."
+   },
+   {
+    "title": "Fix the five errors beginners meet most",
+    "body": "NameError means a name is not defined, often a typo or a variable used before assignment. TypeError means an operation got the wrong kind of value, such as adding text and a number. ValueError means the right kind but bad content, such as converting the word banana to a number. KeyError names the missing dictionary key. IndexError means a list position does not exist. For a worked example with illustrative numbers only, a list of 3 items has indexes 0, 1 and 2, so index 3 fails. Expected result: the type alone tells you where to look.",
+    "code": {
+     "lang": "python",
+     "text": "prices = {\"apple\": 2}\nprint(prices[\"pear\"])",
+     "output": "KeyError: 'pear'"
+    }
+   },
+   {
+    "title": "Print values to confirm your theory",
+    "body": "Before changing code, print the values involved just before the failing line. Print the variable, its type with type(), and for lists its length with len(). Compare what you expected with what Python actually holds. Most beginner bugs are a value that is empty, text instead of a number, or None where data was expected. Change one thing at a time and run again, so you know which change fixed it. Remove the debug prints when the fix works. Expected result: evidence replaces guessing, and the fix is provable."
+   },
+   {
+    "title": "Search the exact message, safely",
+    "body": "Copy the exception type and message, remove your file names and personal data, and search that text. Official Python documentation and well-known question sites usually explain the cause. Read answers for the reason, not just code to paste, because pasted code can hide the real bug or introduce new ones. When asking for help, share the full traceback and the smallest script that reproduces the error. Never share passwords, keys or private data in code you post. Expected result: you get help that matches your actual error."
+   },
+   {
+    "title": "Turn the error into a checklist",
+    "body": "For every error, write three short lines: the exception type, the exact value named, and the line in your file. Then state one theory and one test, such as printing the variable before the line. This habit turns a wall of text into a small investigation. Keep a notebook of errors you have solved; the same five types return for years. Within weeks you will read tracebacks the way you read headlines. Expected result: each new error feels familiar instead of final."
+   }
+  ],
+  "tips": [
+   "Last line first, then your file and line, then the frames above.",
+   "If any output printed, the error is not a syntax error.",
+   "KeyError and NameError messages name the exact missing key or name.",
+   "Print the value and its type before changing code.",
+   "Change one thing at a time so the fix is provable.",
+   "Keep a solved-errors notebook; the same five types return for years."
+  ],
+  "troubleshooting": [
+   "Error points at a library file: scan upward to the first frame in your own code.",
+   "SyntaxError line looks correct: check the line above for a missing bracket or quote.",
+   "NameError for a defined variable: check spelling and capital letters; Python is case sensitive.",
+   "TypeError with input(): input returns text, so convert with int() or float() before maths.",
+   "Error changed after your fix: that is progress; read the new last line and repeat the process.",
+   "Traceback is huge: search within it for your file name to find your frame fast."
+  ],
+  "faqs": [
+   {
+    "q": "How do I read a Python traceback?",
+    "a": "From the bottom up. The last line gives the exception type and message; frames above show file and line."
+   },
+   {
+    "q": "What does NameError mean?",
+    "a": "A name is not defined. Usually a typo, wrong capitalisation, or a variable used before it is assigned."
+   },
+   {
+    "q": "What is the difference between TypeError and ValueError?",
+    "a": "TypeError is the wrong kind of value. ValueError is the right kind with unacceptable content."
+   },
+   {
+    "q": "Why does SyntaxError point at the wrong line?",
+    "a": "Python reports where parsing failed, which can be the line after a missing bracket or quote."
+   },
+   {
+    "q": "What should I share when asking for Python help?",
+    "a": "The full traceback and the smallest script that reproduces the error, with secrets removed."
+   },
+   {
+    "q": "Do error messages differ between Python versions?",
+    "a": "Wording varies slightly, and Python 3.11 and later mark the exact failing expression. The method stays the same."
+   },
+   {
+    "q": "What is the fastest way to get better at Python errors?",
+    "a": "Write the type, the named value and your line for each error, then test one theory at a time."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-to-read-python-error-messages.png"
+ },
+ {
+  "slug": "how-does-bluetooth-work-explained",
+  "category": "explainers",
+  "subcategory": "devices",
+  "type": "explainer",
+  "title": "How Does Bluetooth Work? Explained Simply",
+  "difficulty": "Easy",
+  "time": "8 minutes",
+  "metaDescription": "Bluetooth explained simply: the 2.4 GHz band, Classic versus Low Energy, pairing, frequency hopping, range limits and why walls weaken it.",
+  "excerpt": "Bluetooth is a short-range radio in the 2.4 GHz band. Devices pair once, store keys, then hop between channels while exchanging data directly, with no router or internet needed. Classic suits audio; Low Energy suits sensors and wearables.",
+  "intro": "Quick answer: Bluetooth is a short-range radio that lets two devices talk directly, with no router or internet connection. They pair once, store secret keys, then hop between radio channels many times a second while exchanging data. This guide uses United Kingdom English and figures from the Bluetooth SIG, the group that maintains the standard. Range and speed vary by device, walls and country power rules. Checked against the Bluetooth SIG technology overview on 1 January 2027.",
+  "need": [
+   "No equipment needed; earbuds or a phone make a good example",
+   "Eight minutes of reading",
+   "Curiosity about why range drops through walls"
+  ],
+  "thumbnailAlt": "Illustration of a phone and wireless earbuds linked by radio waves",
+  "sources": [
+   {
+    "label": "Bluetooth SIG: Bluetooth technology overview",
+    "url": "https://www.bluetooth.com/bluetooth-le-primer/"
+   }
+  ],
+  "related": [
+   "how-to-pair-wireless-earbuds",
+   "how-to-fix-bluetooth-pairing-problems",
+   "how-the-internet-works"
+  ],
+  "steps": [
+   {
+    "title": "One name, two radios",
+    "body": "Bluetooth covers two radio systems. Bluetooth Classic, also called BR/EDR, streams data over 79 channels and suits audio, speakers and car systems. Bluetooth Low Energy, or LE, uses 40 channels and sips power, suiting watches, trackers, sensors and hearing aids. The Bluetooth SIG overview lists both radios in the 2.4 GHz band, with Classic data rates up to 3 megabits per second and LE up to 2 megabits per second. Many phones contain both radios, but a Classic-only device cannot talk to an LE-only device. Expected result: you know why some devices never see each other."
+   },
+   {
+    "title": "The shared 2.4 GHz band",
+    "body": "Both radios use the unlicensed 2.4 GHz industrial, scientific and medical band, roughly 2.402 to 2.480 GHz in the SIG overview. Wi-Fi routers, microwave ovens and many gadgets share this band, which is why interference happens. Because the band is licence-free in almost every country, Bluetooth works worldwide without a subscription. The trade-off is crowding: your earbuds compete with every nearby router. Moving closer to the source device is the simplest fix for dropouts. Expected result: interference stops looking mysterious."
+   },
+   {
+    "title": "Frequency hopping keeps the link alive",
+    "body": "Instead of staying on one channel, paired devices hop between channels in a pattern both can compute. Classic Bluetooth hops up to 1,600 times a second. If one channel hits interference, the next hop likely lands somewhere cleaner, and lost data can be resent. For a worked example with illustrative numbers only, 1,600 hops a second means each channel visit lasts about 0.625 milliseconds. That is 1 divided by 1,600, converted to milliseconds. Hopping also makes the conversation harder to follow for outsiders. Expected result: you understand why Bluetooth survives a crowded band."
+   },
+   {
+    "title": "Pairing creates and stores secret keys",
+    "body": "Pairing is the first connection, where devices agree on secret keys and store them, a step called bonding. Later connections use those stored keys to recognise each other and reconnect automatically. Modern pairing may show a six-digit number on both devices for you to confirm they match. Only pair with devices you own or trust, and reject pairing requests you did not start. If a device misbehaves after an update, removing it and pairing again creates fresh keys. Expected result: automatic reconnection makes sense, and so does re-pairing as a fix."
+   },
+   {
+    "title": "Profiles decide what devices can do",
+    "body": "A radio link alone does not make earbuds play music. Profiles define jobs such as audio streaming, hands-free calls, keyboards and heart-rate data. Both devices must support a matching profile for that job. This is why a phone can connect to a car for calls but not show messages, or why a fitness band needs its app for detailed data. LE devices advertise small packets so phones can discover them, then connect for the real exchange. Expected result: connected but not working usually means a profile or app gap."
+   },
+   {
+    "title": "Range depends on power, walls and bodies",
+    "body": "There is no single Bluetooth range. The SIG caps transmit power at 100 milliwatts, and local regulations can set lower limits. Phones and earbuds typically manage about 10 metres indoors, which is about 33 feet. Walls, metal and even your body weaken 2.4 GHz signals, because water absorbs them. Class 1 devices and long-range LE modes reach much further in open space. Keep the phone on the same side as the earbud that drops out, and range often improves. Expected result: you set realistic expectations and fix dropouts by distance first."
+   },
+   {
+    "title": "Bluetooth versions in one minute",
+    "body": "Version numbers name editions of the Bluetooth Core Specification. Version 4.0 in 2010 added Low Energy. Version 5.0 in 2016 brought faster and longer-range LE modes. Later versions added LE Audio, better direction finding and channel sounding for distance measurement. A higher version helps only when both devices support the feature you want. For earbuds, codec and fit usually matter more than chasing the newest number. Check the exact features listed, not just the version badge. Expected result: version numbers become a checklist, not a ranking."
+   }
+  ],
+  "tips": [
+   "Classic suits audio; Low Energy suits sensors, watches and trackers.",
+   "Pairing stores keys, which is why devices reconnect by themselves.",
+   "Reject pairing requests you did not start.",
+   "Walls and bodies weaken Bluetooth; distance is the first fix.",
+   "Connected but not working usually means a missing profile or app.",
+   "Both devices must support a Bluetooth feature before it works."
+  ],
+  "troubleshooting": [
+   "Device never appears: it may be Classic-only while the other is LE-only, or it is not in pairing mode.",
+   "Audio drops in one earbud: move the phone closer and to the same side of your body.",
+   "Reconnect fails after an update: remove the device and pair again for fresh keys.",
+   "Range suddenly shrank: check for new interference, such as a router moved beside the device.",
+   "Car connects for calls only: message access may need a separate profile and phone permission.",
+   "New earbuds lack a feature on an old phone: the phone Bluetooth version or profile may limit it."
+  ],
+  "faqs": [
+   {
+    "q": "Does Bluetooth need Wi-Fi or the internet?",
+    "a": "No. Bluetooth devices talk directly to each other. No router, account or internet connection is involved."
+   },
+   {
+    "q": "What is the difference between Bluetooth Classic and LE?",
+    "a": "Classic streams audio over 79 channels. Low Energy uses 40 channels and very little power for sensors and wearables."
+   },
+   {
+    "q": "How far does Bluetooth reach?",
+    "a": "Phones and earbuds manage about 10 metres indoors. Walls and bodies shorten it; open space extends it."
+   },
+   {
+    "q": "Why do paired devices reconnect automatically?",
+    "a": "Pairing stores secret keys on both devices. Later, they recognise each other and reconnect without asking."
+   },
+   {
+    "q": "Is Bluetooth secure?",
+    "a": "Modern pairing encrypts the link with stored keys. Only pair with devices you trust and reject surprise requests."
+   },
+   {
+    "q": "Why does Bluetooth cut out near my router?",
+    "a": "Both use the 2.4 GHz band. Interference causes dropouts; moving closer to the source device helps most."
+   },
+   {
+    "q": "Does a higher Bluetooth version always mean better?",
+    "a": "Not always. Features need support on both devices, and fit or codec can matter more for earbuds."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-does-bluetooth-work-explained.png"
+ },
+ {
+  "slug": "how-to-rename-many-files-at-once",
+  "category": "software-apps",
+  "subcategory": "office-basics",
+  "title": "How to Rename Many Files at Once",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "metaDescription": "Rename many files at once on Windows with File Explorer or PowerRename, and on Mac with Finder Replace Text, Add Text and Format options.",
+  "excerpt": "On Windows, select files in File Explorer, press F2, type one name, and Windows numbers them. On Mac, select files in Finder, Control-click, choose Rename, then replace text, add text or apply a numbered format.",
+  "intro": "Quick answer: on Windows, select the files, press F2, type one name and press Enter, and Windows numbers each file. On Mac, select files in Finder, Control-click, choose Rename, then replace text, add text or use a numbered format. This guide uses United Kingdom English and Windows 11 and current macOS menu names. Options vary slightly by version and region. Work on a copy first if the files matter. Checked against Apple Support and Microsoft Learn guidance on 1 January 2027.",
+  "need": [
+   "A folder of files to rename, ideally copied as a backup first",
+   "Windows File Explorer or Mac Finder",
+   "A naming pattern in mind, such as place plus number"
+  ],
+  "thumbnailAlt": "Illustration of a folder with photo files being renamed in a numbered sequence",
+  "sources": [
+   {
+    "label": "Apple Support: Rename files, folders and disks on Mac",
+    "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp1144/mac"
+   },
+   {
+    "label": "Microsoft Learn: PowerRename utility for Windows",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/powerrename"
+   }
+  ],
+  "related": [
+   "how-to-organise-files-and-folders",
+   "keyboard-shortcuts-everyone-should-know",
+   "how-to-merge-pdf-files"
+  ],
+  "steps": [
+   {
+    "title": "Prepare the folder and sort order",
+    "body": "Put the files in one folder and sort them the way numbers should run, usually by name or date modified. Numbering follows the order shown, so sorting first prevents a jumbled sequence. Remove files that should not be renamed from the selection. If the files are irreplaceable, copy the folder first and rename the copy. For a worked example with illustrative numbers only, renaming 120 holiday photos by hand at 10 seconds each takes 20 minutes. Batch renaming does the same job in under a minute. Expected result: the selection contains exactly the files you mean to change."
+   },
+   {
+    "title": "Rename with numbers in Windows File Explorer",
+    "body": "Select the files with Ctrl plus A for all, Shift-click for a range, or Ctrl-click for individual files. Press F2, or right-click one selected file and choose Rename. Type the base name, such as Cornwall trip, and press Enter. Windows names them Cornwall trip (1), Cornwall trip (2), and so on, keeping each file extension. The number format cannot be changed in Explorer, and the whole name is replaced. If the result is wrong, press Ctrl plus Z at once to undo. Expected result: tidy numbered names in seconds."
+   },
+   {
+    "title": "Find and replace with PowerRename on Windows",
+    "body": "For changing one word in every name, Microsoft offers PowerRename in the free PowerToys package. Install PowerToys, select files in Explorer, right-click and choose Rename with PowerRename. Type the text to find, such as IMG_, and the replacement text. Microsoft Learn highlights the preview pane, which shows original and renamed names before you commit. Check the preview, then apply. Undo with Ctrl plus Z in Explorer if needed. Work computers may block installs, so ask IT before adding tools there. Expected result: only the targeted text changes, with a preview first."
+   },
+   {
+    "title": "Rename many files in Mac Finder",
+    "body": "Select the items in Finder, Control-click one of them, and choose Rename. Apple Support describes three modes in the Rename Finder Items window. Replace Text swaps one piece of text for another, such as IMG_ for Cornwall. Add Text puts words before or after the current name. Format applies a custom name with an index, counter or date, starting from a number you choose. Click Rename to apply, or press Command plus Z straight away to undo. Expected result: one run handles the whole selection."
+   },
+   {
+    "title": "Use dates and counters that sort well",
+    "body": "Names sort best when numbers share the same width and dates run year, month, day. A pattern such as 2027-01-01-cornwall-001 sorts in order in every file manager. Finder Format counters and PowerRename patterns can produce padded numbers. Avoid slashes and colons in names, because systems reserve them; Mac names cannot contain a colon or start with a full stop. Keep names short enough to read in list view. Expected result: files stay in order on Windows, Mac and cloud storage alike."
+   },
+   {
+    "title": "Check the result before deleting backups",
+    "body": "Scroll the folder and spot-check the first, middle and last files. Open one or two renamed files to confirm they still work, especially if extensions were visible and editable. Confirm no file kept an old name because it was locked or open in another app. Only delete your backup copy after this check. If a name clash stopped some files, rename the clash first, then repeat the batch on the remainder. Expected result: every file renamed once, correctly, with proof before cleanup."
+   },
+   {
+    "title": "Keep a naming scheme you can repeat",
+    "body": "Choose one scheme and reuse it for every batch: date, place or project, then a padded number. Consistency makes search and sorting work across years of files. Avoid names like final, new final and really final, which say nothing later. If other people share the folder, agree the scheme before renaming shared files, because links and documents may reference old names. A short note in the folder explaining the scheme helps future you. Expected result: every new batch matches the archive instead of fighting it."
+   }
+  ],
+  "tips": [
+   "Sort before renaming, because numbering follows the displayed order.",
+   "Ctrl plus Z on Windows and Command plus Z on Mac undo a fresh batch rename.",
+   "Preview in PowerRename before applying find and replace.",
+   "Year-month-day dates sort correctly in every file manager.",
+   "Rename a copy first when the files cannot be replaced.",
+   "Agree the naming scheme before renaming shared folders."
+  ],
+  "troubleshooting": [
+   "Some files kept old names: they may be open in another app; close it and retry those files.",
+   "Numbers run in the wrong order: sort the folder first, undo, and rename again.",
+   "Rename option missing on Mac: select more than one item, then Control-click.",
+   "PowerRename not in the menu: enable it in PowerToys settings, or check Show more options.",
+   "Name rejected: remove slashes, colons and leading full stops from the pattern.",
+   "Shared links broke after renaming: restore from backup or update the links to new names."
+  ],
+  "faqs": [
+   {
+    "q": "How do I rename multiple files at once on Windows?",
+    "a": "Select them in File Explorer, press F2, type one name and press Enter. Windows adds numbers to each file."
+   },
+   {
+    "q": "How do I rename multiple files on a Mac?",
+    "a": "Select them in Finder, Control-click, choose Rename, then replace text, add text or apply a format."
+   },
+   {
+    "q": "Can I undo a batch rename?",
+    "a": "Yes, straight away. Press Ctrl plus Z in Windows Explorer or Command plus Z in Mac Finder."
+   },
+   {
+    "q": "How do I replace one word in many file names?",
+    "a": "Use Finder Replace Text on Mac, or PowerRename find and replace on Windows, checking the preview first."
+   },
+   {
+    "q": "Will renaming change file extensions?",
+    "a": "Batch tools keep extensions. Avoid editing the extension yourself, or files may stop opening."
+   },
+   {
+    "q": "What naming pattern sorts best?",
+    "a": "Year-month-day plus padded numbers, such as 2027-01-01-cornwall-001, sorts in order everywhere."
+   },
+   {
+    "q": "What naming scheme should I reuse?",
+    "a": "Date, project or place, then a padded number. Consistency makes search and sorting work for years."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/how-to-rename-many-files-at-once.png"
+ },
+ {
+  "slug": "wi-fi-6-vs-wi-fi-7-compared",
+  "category": "comparisons",
+  "subcategory": "networking",
+  "type": "comparison",
+  "title": "Wi-Fi 6 vs Wi-Fi 7 Compared: Should You Upgrade?",
+  "difficulty": "Easy",
+  "time": "8 minutes",
+  "metaDescription": "Wi-Fi 6 vs Wi-Fi 7 compared: bands, 160 vs 320 MHz channels, theoretical rates, multi-link operation, and when an upgrade is worth it.",
+  "excerpt": "Wi-Fi 7 doubles the widest channel to 320 MHz in the 6 GHz band, adds multi-link operation, and lifts the theoretical peak from 9.6 to about 46 gigabits per second. Most homes feel the gain only with Wi-Fi 7 devices and fast broadband.",
+  "intro": "Quick answer: Wi-Fi 7 is faster on paper and smarter with multiple bands, but your devices and broadband decide what you feel. Wi-Fi 6 remains plenty for most homes in 2027. This comparison uses United Kingdom English and Wi-Fi Alliance figures, with theoretical rates labelled as theoretical. The 6 GHz band rules vary by country, so check local availability before buying. No prices are quoted, because they change by retailer and region. Checked against Wi-Fi Alliance guidance on 1 January 2027.",
+  "need": [
+   "Your current router model and broadband speed, if known",
+   "A list of your newest phones and laptops",
+   "Eight minutes to compare before spending anything"
+  ],
+  "thumbnailAlt": "Illustration of two home routers with signal arcs labelled Wi-Fi 6 and Wi-Fi 7",
+  "sources": [
+   {
+    "label": "Wi-Fi Alliance: Wi-Fi CERTIFIED 7 introduction, 8 January 2024",
+    "url": "https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-introduces-wi-fi-certified-7"
+   }
+  ],
+  "related": [
+   "how-to-improve-wifi-signal-at-home",
+   "how-to-change-your-wifi-name-and-password",
+   "how-to-restart-your-router-properly"
+  ],
+  "steps": [
+   {
+    "title": "The standards behind the names",
+    "body": "Wi-Fi 6 is the consumer name for IEEE 802.11ax, certified from 2019. Wi-Fi 6E is the same standard extended into the 6 GHz band. Wi-Fi 7 is IEEE 802.11be, and the Wi-Fi Alliance introduced Wi-Fi CERTIFIED 7 on 8 January 2024. Newer routers still talk to older devices, because each generation supports earlier ones. That backwards compatibility means an upgrade never strands your existing kit. It also means old devices keep their old speeds. Expected result: the names map to standards and dates, not marketing."
+   },
+   {
+    "title": "Bands and channel width compared",
+    "body": "Wi-Fi 6 uses the 2.4 GHz and 5 GHz bands, with Wi-Fi 6E adding 6 GHz. Wi-Fi 7 uses all three bands. The widest channel doubles from 160 MHz in Wi-Fi 6 and 6E to 320 MHz in Wi-Fi 7, and the Alliance notes 320 MHz channels exist where countries make 6 GHz available to Wi-Fi. Wider channels carry more data, like extra motorway lanes. The 6 GHz band is also less crowded, but its signal fades faster through walls. Expected result: Wi-Fi 7 gains come mainly from 6 GHz, close to the router."
+   },
+   {
+    "title": "Theoretical speeds, honestly labelled",
+    "body": "The theoretical peak rate rises from 9.6 gigabits per second for Wi-Fi 6 to about 46 gigabits per second for Wi-Fi 7. Those figures assume many antenna streams and the widest channels, which phones and laptops do not have. A typical two-stream client tops out near 2.4 gigabits per second theoretical on Wi-Fi 6, and near 5.8 on Wi-Fi 7 with a 320 MHz channel. For a worked example with illustrative numbers only, a 900 megabit broadband line is slower than either ceiling. Expected result: headline rates stop deciding the purchase."
+   },
+   {
+    "title": "Multi-link operation is the practical gain",
+    "body": "Wi-Fi 7 adds Multi-Link Operation, shortened to MLO. The Alliance says MLO lets devices transmit and receive over multiple links at once, raising throughput and reliability while cutting latency. In plain terms, a phone can use two bands together instead of picking one. If one link hits interference, the other can carry on. Wi-Fi 6 devices pick a single band at a time. MLO needs both router and device to support Wi-Fi 7. Expected result: steadier connections matter more than peak speed for calls and games."
+   },
+   {
+    "title": "Check your devices before your router",
+    "body": "List your phones, laptops and tablets and check each one Wi-Fi generation in its specifications. A Wi-Fi 7 router cannot give Wi-Fi 7 speeds to a Wi-Fi 6 phone. Count how many devices would actually use 6 GHz and MLO this year. Also check placement: a router in a cupboard at the far end of the house wastes any generation. Improving placement or adding a mesh node often beats a generation upgrade. Expected result: you upgrade the bottleneck, not the badge."
+   },
+   {
+    "title": "When upgrading is worth it",
+    "body": "Upgrade to Wi-Fi 7 when your broadband is gigabit class or faster, several devices support Wi-Fi 7, and your current router is old, unstable or short on coverage. Stay with Wi-Fi 6 or 6E when broadband is a few hundred megabits, devices are older, or the current setup is stable. In the United Kingdom, confirm any router you buy is a UK or EU regional model, because 6 GHz rules differ by country. Compare total cost including mesh nodes, not just the headline router. Expected result: a decision based on your home, not the box."
+   },
+   {
+    "title": "Compare total cost, not just the router",
+    "body": "Price the whole change: router, any mesh nodes, and whether your broadband package includes a capable router already. A provider-supplied Wi-Fi 6 router that works well may beat a bought Wi-Fi 7 router placed badly. Check return terms in case 6 GHz coverage disappoints in your walls. In the United Kingdom, also confirm the model is approved for UK use and supports your provider connection type, such as full fibre. Expected result: the upgrade decision includes every cost and constraint."
+   }
+  ],
+  "tips": [
+   "Theoretical peaks assume antenna counts phones do not have.",
+   "320 MHz channels need the 6 GHz band and local permission.",
+   "Both router and device must support Wi-Fi 7 for its gains.",
+   "Router placement often matters more than Wi-Fi generation.",
+   "Buy the correct regional model for 6 GHz rules in your country.",
+   "Check return terms before buying, in case 6 GHz coverage disappoints."
+  ],
+  "troubleshooting": [
+   "Wi-Fi 7 router feels no faster: check device generations and your broadband speed first.",
+   "6 GHz network missing: the router may be dual-band, or regional rules limit the band.",
+   "Range got worse on 6 GHz: higher bands fade faster through walls; move the router or add a node.",
+   "Old devices dropped off: enable the 2.4 GHz network and check compatibility settings.",
+   "Speed tests vary wildly: test wired, then near the router, to separate broadband from Wi-Fi limits.",
+   "Provider router already Wi-Fi 6 and stable: a bought upgrade may add little; test placement first."
+  ],
+  "faqs": [
+   {
+    "q": "Is Wi-Fi 7 faster than Wi-Fi 6?",
+    "a": "On paper yes: about 46 versus 9.6 gigabits per second theoretical. Real gains depend on devices and broadband."
+   },
+   {
+    "q": "What is Wi-Fi 6E?",
+    "a": "Wi-Fi 6 extended into the 6 GHz band. It is the same 802.11ax standard with an extra band."
+   },
+   {
+    "q": "Do I need new devices for Wi-Fi 7?",
+    "a": "For Wi-Fi 7 features, yes. Older devices still connect at their own generation speeds."
+   },
+   {
+    "q": "What is multi-link operation?",
+    "a": "A Wi-Fi 7 feature letting a device use multiple bands at once for throughput, reliability and lower latency."
+   },
+   {
+    "q": "Should I upgrade from Wi-Fi 6 to Wi-Fi 7?",
+    "a": "Upgrade with gigabit broadband and Wi-Fi 7 devices. Otherwise placement or mesh usually helps more."
+   },
+   {
+    "q": "Why is 6 GHz range shorter?",
+    "a": "Higher frequencies fade faster through walls. The band is cleaner but covers less area per router."
+   },
+   {
+    "q": "Is a provider router good enough?",
+    "a": "Often yes if it is Wi-Fi 6 and stable. Placement and mesh coverage usually matter more than generation."
+   }
+  ],
+  "published": "2027-01-01",
+  "thumbnail": "/thumbnails/wi-fi-6-vs-wi-fi-7-compared.png"
+ }
+]
