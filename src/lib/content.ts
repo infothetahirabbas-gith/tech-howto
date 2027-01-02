@@ -4,7 +4,8 @@ import articlesB from "./data/articles-b.json";
 import articlesC from "./data/articles-c.json";
 import articlesD from "./data/articles-d.json";
 import articlesE from "./data/articles-e.json";
-const articlesJson = [...articlesA, ...articlesB, ...articlesC, ...articlesD, ...articlesE];
+import articlesF from "./data/articles-f.json";
+const articlesJson = [...articlesA, ...articlesB, ...articlesC, ...articlesD, ...articlesE, ...articlesF];
 import glossaryJson from "./data/glossary.json";
 
 export type Subcategory = { slug: string; name: string; description: string; tasks: string[] };

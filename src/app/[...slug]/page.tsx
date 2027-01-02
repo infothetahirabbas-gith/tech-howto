@@ -354,7 +354,7 @@ function ArticlePage({ a }: { a: Article }) {
           <section className="mt-10">
             <h2 id="sources" className="font-display font-bold text-2xl">Sources and further reading</h2>
             <ul className="mt-3 space-y-2">
-              {sourcesFor(a).map((s) => <li key={s.url}><a className="underline" style={{ color: "var(--blue)" }} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} (official documentation)</a></li>)}
+              {sourcesFor(a).map((s) => <li key={s.url}><a className="underline" style={{ color: "var(--blue)" }} href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a></li>)}
               <li><Link className="underline" style={{ color: "var(--blue)" }} href="/editorial-policy/">How we research and verify guides</Link></li>
             </ul>
           </section>

@@ -1,0 +1,1112 @@
+[
+ {
+  "slug": "how-to-check-laptop-battery-health",
+  "category": "gadgets",
+  "subcategory": "battery-care",
+  "title": "How to Check Laptop Battery Health on Windows and Mac",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Check laptop battery health on Windows with powercfg battery report and on Mac in Battery settings, then read capacity, cycle count and service warnings.",
+  "excerpt": "On Windows, run powercfg /batteryreport and divide full charge capacity by design capacity. On a Mac, open System Settings, Battery, Battery Health. Below about 80 percent, expect shorter runtime.",
+  "intro": "Quick answer: Windows hides health in a battery report, Mac shows it in Settings. This guide uses United Kingdom English and Windows 11, Windows 10 and recent macOS menu names. Checked against Microsoft and Apple based guidance on 2 January 2027. Health is an estimate, not a laboratory measurement, so judge trend and runtime together.",
+  "need": [
+   "Windows laptop or MacBook, plugged in if battery is low",
+   "Five minutes and a calculator",
+   "Admin permission on Windows for the report command"
+  ],
+  "thumbnailAlt": "Illustration of a laptop showing battery health percentage, capacity bars and cycle count",
+  "sources": [
+   {
+    "label": "Laptop battery health guide",
+    "url": "https://thetechwonder.com/post/check-laptop-battery-health"
+   },
+   {
+    "label": "Battery health on Windows and Mac",
+    "url": "https://technestbase.com/how-to-check-laptop-battery-health/"
+   }
+  ],
+  "related": [
+   "how-to-extend-battery-life",
+   "laptop-wont-turn-on-what-to-check",
+   "which-apps-drain-your-android-battery"
+  ],
+  "steps": [
+   {
+    "title": "Generate the Windows battery report",
+    "body": "Select Start, type Command Prompt, right click it and choose Run as administrator. Select Yes if Windows asks. Type powercfg /batteryreport with a space before the slash, then press Enter. Windows saves an HTML report and prints its file path. Open that folder in File Explorer and double click battery-report.html. Expected result: a report opens in your browser with Installed batteries near the top. Nothing is installed and no personal files are changed."
+   },
+   {
+    "title": "Read design and full charge capacity",
+    "body": "Find Design Capacity, what the battery held when new, and Full Charge Capacity, what it holds now. Both are usually in milliwatt hours. Divide full charge by design and multiply by 100. For an illustrative example, 38,000 divided by 50,000 equals 76 percent. That battery has lost about a quarter of original capacity. Cycle Count may also appear if the battery reports it. Expected result: you can state health as a percentage and explain the two numbers behind it."
+   },
+   {
+    "title": "Check Battery Health on a Mac",
+    "body": "Choose Apple menu, System Settings, then Battery in the sidebar. Look at Battery Health and select the info button beside it. Recent Macs show condition, Normal or Service Recommended, and Maximum Capacity compared with when new. Apple designs Mac laptop batteries to retain up to 80 percent of original capacity at maximum cycle count under normal use. Expected result: you know condition and maximum capacity without third party apps, which Apple warns may be inaccurate."
+   },
+   {
+    "title": "Find Mac cycle count",
+    "body": "Hold the Option key and choose Apple menu, System Information. Select Power in the sidebar and read Cycle Count under Battery Information. A cycle is cumulative use equal to 100 percent of capacity, not every plug in. Charging from 50 to 100 percent twice is about one cycle. High cycle count with good capacity can still be fine. Low capacity with swelling, shutdowns or heat is not fine. Expected result: cycle count supports, but does not replace, the capacity reading."
+   },
+   {
+    "title": "Use the maker app as a second opinion",
+    "body": "Dell, HP and Lenovo ship their own battery checks. Dell Power Manager or Optimizer shows battery information. HP Support Assistant can run a battery check. Lenovo Vantage shows condition and cycle count under power settings. Menus vary by model. If maker app and operating system disagree by a few points, trust the trend over weeks. If they disagree wildly or warn of failure, follow maker diagnostics. Expected result: two readings agree closely, or you have a clear fault code to quote to support."
+   },
+   {
+    "title": "Decide whether replacement makes sense",
+    "body": "Above about 80 percent with normal runtime, keep using the battery and review in a few months. Between 70 and 80 percent, plan replacement if you work away from sockets. Below 70 percent, sudden shutdowns, swelling, a lifting trackpad or a case gap means stop and seek service. A swollen battery is a safety issue. Do not press, puncture or keep charging it. Back up files before any repair. Expected result: decision based on capacity, symptoms and how you use the laptop, not fear."
+   },
+   {
+    "title": "Slow future wear without superstition",
+    "body": "Heat ages batteries faster than careful charging habits. Keep vents clear, avoid leaving the laptop in a hot car and use maker charge limits if you stay plugged in at a desk for weeks. Occasional full discharge for calibration is rarely needed on modern laptops and adds wear. Use the charger specified for the model. In the United Kingdom, buy replacement batteries and chargers from reputable sellers, because counterfeit packs are a fire and reliability risk. Expected result: cooler running, fewer deep discharges and a dated health note to compare later."
+   },
+   {
+    "title": "Worked example and decision table",
+    "body": "Illustrative Windows report: design 50,000 mWh, full charge 38,000 mWh, health 76 percent, cycle count 620. Runtime has fallen from seven hours to about five. That pattern fits normal wear. Desk based user can keep it and use charge limit. Train commuter should plan replacement. Same percentage, different decision. Record date, health, cycles, runtime and symptoms together. A later reading at 74 percent after six months is slow wear. A drop to 60 percent in a month is a fault pattern worth maker diagnostics."
+   },
+   {
+    "title": "Verify after replacement or repair",
+    "body": "After battery replacement, run the same Windows report or Mac Battery Health check and save baseline. New battery should read near 100 percent, sometimes slightly above design capacity. Test runtime on your normal workload, not a video loop alone. Keep invoice, battery model and warranty terms. Recycle old battery through proper battery recycling, never household rubbish. If swelling returns, stop using device and contact repairer. Expected result: proof the repair worked and a baseline for future checks."
+   }
+  ],
+  "tips": [
+   "Record date, capacity and cycle count together. Trend beats one reading.",
+   "Full charge capacity can move slightly after updates or recalibration.",
+   "Settings charge percentage is not battery health.",
+   "Back up before battery replacement or service."
+  ],
+  "troubleshooting": [
+   "powercfg not recognised: check spelling and the space before the slash.",
+   "Report path not shown: search File Explorer for battery-report.html.",
+   "No cycle count on Windows: some batteries do not report it. Capacity still works.",
+   "Mac shows Service Recommended: you can keep using it, but plan service if runtime hurts work.",
+   "Battery swollen or case lifting: stop charging and seek professional service."
+  ],
+  "faqs": [
+   {
+    "q": "What is a good laptop battery health percentage?",
+    "a": "Above about 80 percent is generally healthy. Below that, runtime drops noticeably and replacement planning makes sense."
+   },
+   {
+    "q": "How do I calculate battery health on Windows?",
+    "a": "Divide Full Charge Capacity by Design Capacity in the battery report, then multiply by 100."
+   },
+   {
+    "q": "Does cycle count tell the whole story?",
+    "a": "No. Capacity, symptoms and runtime matter more. Cycle count explains wear, it does not measure current capacity alone."
+   },
+   {
+    "q": "Can I keep using a Mac with Service Recommended?",
+    "a": "Apple says you can keep using it. Get service if shorter battery life affects you, or sooner if there is swelling or shutdowns."
+   },
+   {
+    "q": "Should I drain my battery to calibrate it?",
+    "a": "Usually no. Modern laptops manage calibration themselves. Repeated deep discharge adds wear without fixing lost capacity."
+   },
+   {
+    "q": "Why did health change after an update?",
+    "a": "Systems can recalibrate capacity estimates after software updates. Small moves are normal. Watch the trend."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-check-laptop-battery-health.svg"
+ },
+ {
+  "slug": "how-to-find-lost-iphone-find-my",
+  "category": "iphone-ios",
+  "subcategory": "privacy-settings",
+  "title": "How to Find a Lost iPhone With Find My",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Find a lost iPhone with Find My or iCloud Find Devices, play a sound, turn on Lost Mode, protect Apple Pay and avoid scams asking for codes.",
+  "excerpt": "Open Find My on another Apple device or iCloud Find Devices, select your iPhone, play a sound if nearby, then turn on Lost Mode. Apple will never ask for your passcode or verification code.",
+  "intro": "Quick answer: locate first, lock second, erase only as a last step. This guide uses United Kingdom English and current Apple Support steps checked on 2 January 2027. Find My must have been turned on before the iPhone was lost for location and Lost Mode to work.",
+  "need": [
+   "Another Apple device, family member device, or web browser",
+   "Your Apple Account sign in details, entered only on Apple sites",
+   "A safe contact number if you will display a message"
+  ],
+  "thumbnailAlt": "Illustration of a phone on a map with a location pin and Lost Mode lock",
+  "sources": [
+   {
+    "label": "Apple Support Find My",
+    "url": "https://support.apple.com/en-us/104978"
+   },
+   {
+    "label": "Apple Support lost iPhone",
+    "url": "https://support.apple.com/en-ae/101593"
+   }
+  ],
+  "related": [
+   "how-to-share-your-location-on-iphone",
+   "how-to-use-passkeys-without-a-password",
+   "how-to-set-up-two-factor-authentication"
+  ],
+  "steps": [
+   {
+    "title": "Open Find My or iCloud Find Devices",
+    "body": "On another iPhone, iPad or Mac, open Find My and choose Devices. Select the missing iPhone to see it on a map. Without an Apple device, use iCloud Find Devices in a browser and sign in only on the official Apple site. Family Sharing members may see the device under their list. Expected result: you see current location, last known location, or a message that location is unavailable. Apple says last known location can show for up to seven days in Find My."
+   },
+   {
+    "title": "Play a sound if it may be nearby",
+    "body": "If the map places the iPhone at home, work or another safe place, choose Play Sound. Search cushions, coat pockets, car seats and bags while it rings. Do not go to an unfamiliar address alone if the location suggests theft. Contact police with the location and device details instead. Expected result: nearby phone found by sound, or you move to Lost Mode without putting yourself at risk."
+   },
+   {
+    "title": "Turn on Lost Mode",
+    "body": "In Find My, select the iPhone, open the More options and turn on Lost Mode, then follow on screen steps and activate. Lost Mode locks the iPhone with its passcode, suspends Apple Pay cards and passes, and can display a contact message. If you know it was stolen, Apple advises not sharing contact information. Expected result: device shows Lost Mode activated, or pending until it next connects to Wi-Fi or mobile data."
+   },
+   {
+    "title": "Protect accounts while you search",
+    "body": "From a trusted device, change important passwords if the iPhone had no strong passcode, review Apple Account devices and check bank apps for unusual activity. Contact your mobile network to suspend the SIM or eSIM if theft is likely, and note the IMEI from original packaging or account records if police ask. In the United Kingdom, report theft to police and get a crime reference for insurance. Expected result: money and accounts are protected even if the handset is not recovered."
+   },
+   {
+    "title": "Refuse recovery scams",
+    "body": "Apple will never contact you to say your iPhone has been found, and will never ask for passcode, password or verification codes. Messages claiming Find My located your phone and asking you to sign in through a link are a common trap. Type Apple addresses yourself or use the Find My app. Never enter codes sent to you into a site someone else sent. Expected result: scammers get nothing, and Lost Mode stays under your control."
+   },
+   {
+    "title": "Erase only when recovery is unlikely",
+    "body": "Remote erase protects data when the iPhone will not come back. In Find My, select the device and choose Erase, then confirm. With recent iOS, Find My can still locate an erased device in some cases, but erase is a serious step and can affect insurance or theft claims. If you have AppleCare with Theft and Loss, Apple advises not removing the iPhone from Find My or your account until a claim is approved. Expected result: data protected without harming a claim."
+   },
+   {
+    "title": "Prepare the next phone before it is lost",
+    "body": "Turn on Find My, use a strong passcode, enable Face ID or Touch ID, keep iCloud backup current and record serial number and IMEI somewhere safe. Turn on Stolen Device Protection where available. Share location with trusted family only if everyone agrees. Test Find My once while the phone is in your hand. Expected result: next time, location, lock and backup are ready before panic starts."
+   },
+   {
+    "title": "Worked example: phone left in taxi",
+    "body": "Illustrative case: map shows iPhone moving along a main road, then stopping at a depot. Play Sound will not help. Turn on Lost Mode with a contact number only if theft is not suspected. Call taxi firm with time, route and vehicle details. Screenshot location with timestamp. Do not follow the dot yourself. If location moves to a residential address and firm cannot help, give police the timeline. Expected result: safe recovery route through firm or police, not confrontation."
+   },
+   {
+    "title": "After recovery, secure and review",
+    "body": "When iPhone returns, turn off Lost Mode with passcode, check Apple Pay cards, messages, photos and account sign ins. Change passcode if anyone may have seen it. Review Find My sharing, trusted devices and iCloud backup date. If phone was erased, restore from backup and check banking apps separately. Thank finder without sharing codes or account details. Expected result: device back in use with accounts reviewed, not assumed safe."
+   }
+  ],
+  "tips": [
+   "Last known location is not live location. Note the time shown.",
+   "Lost Mode pending means the phone has not connected yet.",
+   "Do not remove the device from your account if you want Activation Lock protection.",
+   "Screenshot location and time for police or insurance."
+  ],
+  "troubleshooting": [
+   "Device not listed: Find My may have been off, or you are signed into the wrong account.",
+   "Location unavailable: battery may be flat. Use last known location and Lost Mode.",
+   "Verification code requested on web: choose Find Devices option as Apple directs.",
+   "Someone messages saying they found it: do not share codes or sign in through their link.",
+   "Phone offline: Lost Mode and erase commands wait until it connects."
+  ],
+  "faqs": [
+   {
+    "q": "Can I find my iPhone if it is switched off?",
+    "a": "Find My may show last known location for up to seven days. Lost Mode activates when the phone next connects."
+   },
+   {
+    "q": "What does Lost Mode do?",
+    "a": "It locks the iPhone, suspends Apple Pay cards and can show a contact message on the lock screen."
+   },
+   {
+    "q": "Should I erase a lost iPhone straight away?",
+    "a": "Usually locate and lock first. Erase when recovery is unlikely, and check insurance claim rules before removing it from your account."
+   },
+   {
+    "q": "Will Apple contact me if my iPhone is found?",
+    "a": "No. Apple says it will never contact you that way. Treat such messages as scams and never share codes."
+   },
+   {
+    "q": "Can I use a family member device?",
+    "a": "Yes. Family Sharing devices can appear in Find My, and you can also use iCloud Find Devices in a browser."
+   },
+   {
+    "q": "What if Find My was turned off?",
+    "a": "The iPhone will not appear in Find My and cannot be marked lost or erased that way. Contact network, police and protect accounts."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-find-lost-iphone-find-my.svg"
+ },
+ {
+  "slug": "how-to-convert-heic-to-jpg",
+  "category": "software-apps",
+  "subcategory": "file-formats",
+  "title": "How to Convert HEIC to JPG on iPhone, Mac and Windows",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Convert HEIC to JPG safely on iPhone, Mac and Windows without uploading private photos, and stop new iPhone photos saving as HEIC if you prefer JPG.",
+  "excerpt": "On Mac, export from Preview as JPEG. On iPhone, share as Most Compatible or save to Files and convert. On Windows, open in Photos and save as JPG. Renaming the file does not convert it.",
+  "intro": "Quick answer: use built in tools and keep private photos off random converter websites. This guide uses United Kingdom English. Menu names vary by system version. Checked against Apple based guidance on 2 January 2027. HEIC is the file extension for HEIF photos, which save space but confuse some Windows apps and websites.",
+  "need": [
+   "The HEIC photo or photos",
+   "iPhone, Mac or Windows computer",
+   "Enough storage for JPG copies, which are often larger"
+  ],
+  "thumbnailAlt": "Illustration of a photo file changing from HEIC to JPG with image mountains",
+  "sources": [
+   {
+    "label": "HEIC to JPG conversion guide",
+    "url": "https://uncrop.si/guides/how-to-convert-heic-to-jpg/"
+   },
+   {
+    "label": "Convert HEIC on iPhone Windows Mac",
+    "url": "https://www.onewavehq.com/blog/how-to-convert-heic-to-jpg"
+   }
+  ],
+  "related": [
+   "how-to-back-up-iphone-photos",
+   "how-to-free-up-storage-iphone",
+   "how-to-organise-files-and-folders"
+  ],
+  "steps": [
+   {
+    "title": "Understand HEIC before converting",
+    "body": "HEIC photos use HEIF compression to keep quality in smaller files. JPG, also called JPEG, opens almost everywhere. Converting creates a copy. It does not improve quality, and repeated JPG saving can reduce quality each time. Keep originals for editing and archives. Convert copies for uploads, forms, older Windows apps and people who cannot open HEIC. Expected result: you know whether you need one JPG copy or a permanent camera change."
+   },
+   {
+    "title": "Convert on a Mac with Preview",
+    "body": "Open the HEIC photo in Preview. Choose File, Export, then JPEG in the Format menu. Adjust quality, name the copy and save it in a different folder or with a clear suffix. For several photos, open them together in Preview, select thumbnails in the sidebar and export. Finder also offers Quick Actions, Convert Image on many macOS versions. Expected result: a JPG copy opens in browsers and older apps, original HEIC untouched."
+   },
+   {
+    "title": "Convert or share from iPhone",
+    "body": "To send a compatible copy, open Photos, select the photo, tap Share, open Options where shown and choose Most Compatible. Many shares by email or messages convert automatically when the receiver cannot read HEIF. For a file copy, save the photo to Files, then use Quick Actions, Convert Image where your iOS version offers it, or Preview export on newer iOS. Expected result: receiver gets JPG without you uploading family photos to a stranger website."
+   },
+   {
+    "title": "Convert on Windows with Photos",
+    "body": "Open the HEIC file in Windows Photos. If it displays, use the menu, Save as, and choose JPG. Save with a new name and check the copy opens. If Windows cannot read HEIC, install Microsoft HEIF Image Extensions from Microsoft Store and check whether HEVC support is already present before paying for anything. Restart Photos after installing. Expected result: JPG copy saved locally, with no browser converter holding your photo."
+   },
+   {
+    "title": "Convert many photos without chaos",
+    "body": "Create a folder named JPG copies and keep originals separate. Convert in small batches, then spot check first, middle and last files. Watch file names so dates and order stay clear. A name such as 2027-01-02-family-001.jpg sorts well. Do not delete HEIC originals until backups exist in two places. Expected result: a tidy JPG set for sharing and an untouched original archive for quality."
+   },
+   {
+    "title": "Stop new iPhone photos saving as HEIC",
+    "body": "If JPG matters more than storage saving, open Settings, Camera, Formats and choose Most Compatible. New photos save as JPEG and videos use H.264. Files will be larger and some advanced capture features may differ by model. To keep HEIC capture but receive JPG on computer transfer, check Photos transfer setting and choose Automatic rather than Keep Originals where offered. Expected result: future imports match the workflow you actually use."
+   },
+   {
+    "title": "Check quality, location and privacy",
+    "body": "Open the JPG at full size and check faces, text and edges. Export quality too low creates blocky artefacts. Before sending to employers, schools or public sites, check location metadata. Photos can carry where they were taken. Use share options to remove location where appropriate. In the United Kingdom, be careful with children photos, documents and number plates. Expected result: JPG looks clean and shares only the information you meant to share."
+   },
+   {
+    "title": "Worked example: form upload rejects HEIC",
+    "body": "Illustrative case: a school or employer portal rejects IMG_2041.HEIC. Save copy to Files or computer, convert to JPG at high quality, rename clearly and upload copy. Check preview in portal before submitting. Keep original in photo library. If portal also rejects JPG for size, resize copy to portal limit and keep full size copy elsewhere. Expected result: upload accepted without sending original photo to a random converter website."
+   },
+   {
+    "title": "Batch naming and archive check",
+    "body": "For a holiday set, convert copies into a dated folder and keep names in sequence. Open several JPG files on a different device, ideally Windows or Android, to prove compatibility. Compare count of HEIC originals and JPG copies. Back up originals before deleting anything from phone. Expected result: complete set, correct order and no silent missing photos."
+   }
+  ],
+  "tips": [
+   "Renaming photo.heic to photo.jpg does not convert it.",
+   "Keep HEIC originals. JPG copies are for compatibility.",
+   "Avoid uploading private photos to unknown converter sites.",
+   "Most Compatible uses more storage on iPhone."
+  ],
+  "troubleshooting": [
+   "Windows shows blank thumbnail: install Microsoft HEIF extension and reopen Photos.",
+   "JPEG missing in Preview export: hold Option when opening Format menu on some Macs.",
+   "JPG much larger: normal. HEIF compresses more efficiently.",
+   "Colours look flat: check export quality and view original beside copy.",
+   "Website rejects JPG: check file size limits and resize a copy, not the original."
+  ],
+  "faqs": [
+   {
+    "q": "Is HEIC better than JPG?",
+    "a": "HEIC saves space at similar quality. JPG wins compatibility. Keep HEIC originals and convert copies when needed."
+   },
+   {
+    "q": "Can I convert HEIC without uploading photos?",
+    "a": "Yes. Mac Preview, iPhone share options and Windows Photos convert locally on your device."
+   },
+   {
+    "q": "Why will Windows not open HEIC?",
+    "a": "It may lack HEIF support. Install Microsoft HEIF Image Extensions from Microsoft Store and check HEVC support."
+   },
+   {
+    "q": "How do I stop iPhone taking HEIC photos?",
+    "a": "Settings, Camera, Formats, Most Compatible. New photos save as JPEG, using more storage."
+   },
+   {
+    "q": "Does converting to JPG lose quality?",
+    "a": "Some quality can be lost, especially at low export settings. Keep originals and export at high quality."
+   },
+   {
+    "q": "Can I batch convert HEIC files?",
+    "a": "Yes on Mac with Preview or Finder Quick Actions. Work in batches and check copies before deleting anything."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-convert-heic-to-jpg.svg"
+ },
+ {
+  "slug": "how-to-check-internet-speed-properly",
+  "category": "internet-wifi",
+  "subcategory": "speed-signal",
+  "title": "How to Check Internet Speed Properly in the UK",
+  "difficulty": "Easy",
+  "time": "10 minutes",
+  "metaDescription": "Check UK broadband speed properly with a wired test, repeat at peak and quiet times, read download, upload and ping, and compare with your guaranteed speed.",
+  "excerpt": "Plug a laptop into the router with Ethernet, pause other activity, run a trusted speed test three times at different times, and record download, upload and ping before blaming your provider.",
+  "intro": "Quick answer: a phone test over Wi-Fi measures Wi-Fi as well as broadband. This guide uses United Kingdom English and Ofcom based advice checked on 2 January 2027. One fast or slow result proves little. Pattern, wiring and time of day prove the case.",
+  "need": [
+   "Laptop or computer, Ethernet cable if possible",
+   "Your broadband package and minimum guaranteed speed if known",
+   "Ten minutes for repeat tests"
+  ],
+  "thumbnailAlt": "Illustration of a broadband speedometer showing download upload and ping",
+  "sources": [
+   {
+    "label": "Test broadband speed in the UK",
+    "url": "https://webtechtips.co.uk/how-to-test-broadband-speed-in-the-uk/"
+   },
+   {
+    "label": "Measure internet speed UK guide",
+    "url": "https://orbus.uk/broadband/guides/measure-my-internet-speed/"
+   }
+  ],
+  "related": [
+   "how-to-improve-wifi-signal-at-home",
+   "how-to-fix-wifi-that-keeps-dropping",
+   "how-to-restart-your-router-properly"
+  ],
+  "steps": [
+   {
+    "title": "Test wired before Wi-Fi",
+    "body": "Connect a laptop to the router with an Ethernet cable and turn laptop Wi-Fi off so the test must use the cable. Ofcom advice favours wired testing because Wi-Fi can slow results through distance, walls and interference. Close downloads, cloud backups, game updates and streaming on other devices. Expected result: the test measures your broadband line as fairly as home equipment allows, not the weakest bedroom signal."
+   },
+   {
+    "title": "Choose a trusted checker",
+    "body": "Use Ofcom broadband performance checker, Speedtest by Ookla, or your provider checker. Run the same checker for comparison tests, then try a second checker if results look odd. Avoid sites that push downloads, VPN sales or scary warnings before showing numbers. Note date, time, device, wired or Wi-Fi, download, upload and ping. Expected result: a small log you can show your provider instead of a memory of one bad evening."
+   },
+   {
+    "title": "Read download, upload and ping",
+    "body": "Download speed is data coming to you for streaming, web pages and downloads. Upload speed is data leaving you for video calls, cloud backup and sending files. Ping, or latency, is round trip delay in milliseconds. Lower ping feels snappier for calls and gaming. Speeds are in megabits per second, Mbps, not megabytes. Divide Mbps by eight for rough megabytes per second. Expected result: you can explain which number matches your problem."
+   },
+   {
+    "title": "Repeat at quiet and peak times",
+    "body": "Run tests morning, evening peak around 8pm to 10pm, and another day. Broadband can slow when many people are online, and Wi-Fi neighbours add interference. Take the range, not the best single score. If wired results stay below minimum guaranteed speed, that matters. If only Wi-Fi in one room is slow, router position or mesh coverage matters. Expected result: you separate line fault, peak congestion and home Wi-Fi weakness."
+   },
+   {
+    "title": "Test Wi-Fi room by room after the line test",
+    "body": "Once wired speed is known, test on your phone beside the router, then in the problem room with doors in normal positions. A big drop points to walls, distance, router placement or interference. Move router out of cupboards, away from thick walls and metal, and higher where possible. Do not judge a whole house by a test behind a closed door at the far end. Expected result: a map of where Wi-Fi fails, not just a complaint that internet is slow."
+   },
+   {
+    "title": "Compare with your contract fairly",
+    "body": "Find advertised speed, estimated speed and minimum guaranteed speed from sign up documents. Providers signed to Ofcom voluntary code give speed information and a minimum guarantee. If wired speed regularly falls below that and the provider cannot fix it within the code period, you may be able to leave without penalty. Keep dated wired logs. Expected result: conversation with provider uses contract numbers and repeat evidence, not one screenshot."
+   },
+   {
+    "title": "Fix the right layer",
+    "body": "Slow wired line: report fault, check router firmware and test with provider instructions. Fast wired, slow Wi-Fi: reposition router, reduce interference, consider mesh or wired access point. Fast speed, high ping: check uploads saturating connection, VPN, game server distance and background backup. Slow one device only: update drivers, check storage, malware and browser extensions. Expected result: money spent on the layer that is actually failing."
+   },
+   {
+    "title": "Worked example: fast line, slow bedroom",
+    "body": "Illustrative results: wired beside router 420 Mbps download, 38 Mbps upload, ping 9 ms. Phone in back bedroom 28 Mbps, ping 64 ms. Line is not the main fault. Wi-Fi path through walls is. Moving router, adding wired access point or mesh node near hall will help more than upgrading broadband package. Expected result: spending aimed at coverage, not a faster line that still cannot reach bedroom."
+   },
+   {
+    "title": "Log template for provider evidence",
+    "body": "Record date, time, wired or Wi-Fi, room, checker, download, upload, ping and what else was running. Three wired evening tests below minimum guarantee carry weight. One phone screenshot at midnight does not. Keep contract minimum speed beside log. Ask provider to note fault reference and test from their side. Expected result: clear evidence, faster fault handling and no repeated basic questions."
+   }
+  ],
+  "tips": [
+   "Mbps divided by eight gives rough MB per second download rate.",
+   "Pause cloud backup before testing. Upload saturation raises ping.",
+   "Evening peak tests matter for UK broadband complaints.",
+   "Router in a cupboard is a Wi-Fi problem waiting to happen."
+  ],
+  "troubleshooting": [
+   "Wired fast, phone slow: home Wi-Fi coverage or interference, not line speed.",
+   "All tests slow at 8pm only: peak congestion or local fault. Log several evenings.",
+   "Ping high but speed fine: check uploads, VPN and server distance.",
+   "One laptop slow everywhere: device, driver, storage or security software check.",
+   "Results vary by checker: use same checker for trend, second checker for sanity."
+  ],
+  "faqs": [
+   {
+    "q": "What is a good internet speed in the UK?",
+    "a": "It depends on household use. Streaming and calls need far less than many people think, while large uploads need strong upload speed. Compare with your package."
+   },
+   {
+    "q": "Why is Wi-Fi speed lower than broadband speed?",
+    "a": "Distance, walls, interference and router position reduce Wi-Fi. A wired test shows line speed more fairly."
+   },
+   {
+    "q": "What does ping mean?",
+    "a": "Ping is delay in milliseconds for data to travel to a server and back. Lower is better for calls and gaming."
+   },
+   {
+    "q": "How many speed tests should I run?",
+    "a": "At least three, at different times including evening peak, ideally wired and logged with date and time."
+   },
+   {
+    "q": "What is minimum guaranteed speed?",
+    "a": "A contract figure from providers in Ofcom code. Regular wired results below it strengthen a fault or exit case."
+   },
+   {
+    "q": "Does a VPN affect speed tests?",
+    "a": "Yes. VPN routing can lower speed and raise ping. Test with VPN off for line speed, on for real use."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-check-internet-speed-properly.svg"
+ },
+ {
+  "slug": "how-to-connect-laptop-to-tv-hdmi",
+  "category": "windows",
+  "subcategory": "settings-basics",
+  "title": "How to Connect a Laptop to a TV With HDMI",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Connect a laptop to a TV with HDMI on Windows and Mac, choose Duplicate or Extend, set sound output and fix no signal, wrong resolution or no audio.",
+  "excerpt": "Plug HDMI into laptop and TV, select that HDMI input with the remote, then press Windows key plus P for Duplicate or Extend. On Mac, use System Settings, Displays.",
+  "intro": "Quick answer: cable, TV input, then display mode. Most failures are wrong input or PC screen only mode. This guide uses United Kingdom English and Windows 11, Windows 10 and recent macOS names checked on 2 January 2027.",
+  "need": [
+   "HDMI cable, or USB-C to HDMI adapter that supports video",
+   "TV remote",
+   "Laptop charger for films or presentations"
+  ],
+  "thumbnailAlt": "Illustration of a laptop connected by HDMI cable to a television",
+  "sources": [
+   {
+    "label": "Connect laptop to TV via HDMI",
+    "url": "https://insiderup.com/how-to-connect-laptop-to-tv-via-hdmi/"
+   },
+   {
+    "label": "Connect computer to TV HDMI and wireless",
+    "url": "https://learn.larely.com/hardware/connect-computer-to-tv-hdmi-and-wireless/"
+   }
+  ],
+  "related": [
+   "how-to-record-your-screen-on-windows",
+   "how-to-split-screen-windows",
+   "how-to-check-your-windows-version"
+  ],
+  "steps": [
+   {
+    "title": "Check ports before buying adapters",
+    "body": "Look for full size HDMI on the laptop. Thin laptops may have USB-C or Thunderbolt only. Not every USB-C port or charging cable carries video, so adapter must state HDMI video output or DisplayPort Alt Mode support. Note TV HDMI port number you will use. For 4K at higher refresh rates, cable and adapter ratings matter. For ordinary films and slides, a sound basic HDMI cable is enough. Expected result: correct cable or adapter, no drawer of wrong dongles."
+   },
+   {
+    "title": "Plug in and select TV input",
+    "body": "Connect HDMI firmly to laptop and TV. Turn TV on, press Input or Source on remote and choose the exact HDMI number, such as HDMI 2. Windows cannot change the TV input for you. Wait a few seconds for detection. Expected result: desktop, duplicate screen or a message that the laptop detected a display. No signal usually means wrong input, loose cable or display mode set to laptop only."
+   },
+   {
+    "title": "Choose Duplicate or Extend on Windows",
+    "body": "Press Windows key plus P. PC screen only hides TV. Duplicate shows same picture on both, best for presentations and showing photos. Extend makes TV a second desktop you can drag windows onto, best for film on TV while notes stay on laptop. Second screen only turns laptop screen off. Expected result: TV shows the mode you intended, and mouse movement matches screen layout."
+   },
+   {
+    "title": "Set Mac mirroring or extended desktop",
+    "body": "On Mac, connect cable or adapter, select TV input, then open Apple menu, System Settings, Displays. Select the TV and use Use as menu to choose mirroring or extended desktop where offered. Arrange displays so dragging left and right feels natural. Choose Default resolution first. Expected result: Mac and TV agree on mirror or extend, with readable text from sofa distance."
+   },
+   {
+    "title": "Fix resolution, scaling and sound",
+    "body": "On Windows, open Settings, System, Display, select TV and choose Recommended resolution. Use Identify if unsure which box is TV. If text is tiny, increase scaling for TV display. For sound, open sound output settings and choose TV or HDMI output. On Mac, check Sound output and Displays resolution. Expected result: sharp picture, readable text and sound from TV speakers or soundbar, not laptop speakers behind you."
+   },
+   {
+    "title": "Use wireless only when cable is impractical",
+    "body": "Wireless display, AirPlay or casting can work for slides and casual video, but adds delay and compression. Games and lip sync suffer first. Keep laptop and TV on same strong Wi-Fi network and expect occasional drops in busy flats. For exams, presentations and films you care about, cable remains calmer. Expected result: wireless chosen for convenience, not mistaken for equal quality."
+   },
+   {
+    "title": "Disconnect cleanly and protect ports",
+    "body": "Before unplugging, press Windows key plus P and choose PC screen only, or simply unplug HDMI and let laptop rearrange windows. Support heavy adapters so they do not lever on USB-C ports. Coil cable loosely, not tight around the laptop. In United Kingdom homes, keep trailing HDMI away from walkways and hot radiators. Expected result: laptop screen returns to normal and ports stay undamaged."
+   },
+   {
+    "title": "Worked example: film night without trailing chaos",
+    "body": "Illustrative setup: laptop on side table, HDMI to TV HDMI 2, Windows plus P on Extend, film window dragged to TV, laptop screen shows messages privately. Sound output set to TV. Charger plugged in. Cable taped or routed away from walkway. Test before guests sit down, including pause and volume. Expected result: film on big screen, notifications off TV and no cable trip hazard."
+   },
+   {
+    "title": "Presentation check before you start",
+    "body": "Arrive early, connect cable, select input and Duplicate so slides match laptop. Open presentation, check fonts, video sound and clicker range. Turn on Do Not Disturb. Keep charger connected. Have PDF backup on USB or cloud. Expected result: audience sees slides, not desktop notifications, update prompts or battery warnings."
+   }
+  ],
+  "tips": [
+   "Duplicate for presenting, Extend for working with two screens.",
+   "Recommended resolution is usually TV native resolution.",
+   "Sound output is separate from picture output.",
+   "Label HDMI cables at the TV end in shared homes."
+  ],
+  "troubleshooting": [
+   "No signal: check TV input number, cable seating and Windows plus P mode.",
+   "TV not detected: Settings, System, Display, Multiple displays, Detect.",
+   "Picture but no sound: choose TV or HDMI in sound output.",
+   "Text blurry: set Recommended resolution and adjust scaling.",
+   "USB-C adapter no video: port or adapter may not support video output."
+  ],
+  "faqs": [
+   {
+    "q": "How do I connect my laptop to TV with HDMI?",
+    "a": "Plug HDMI into both, select that HDMI input on TV, then press Windows key plus P and choose Duplicate or Extend."
+   },
+   {
+    "q": "What is Duplicate versus Extend?",
+    "a": "Duplicate mirrors the same screen. Extend adds a second desktop you can drag windows onto."
+   },
+   {
+    "q": "Why does TV say no signal?",
+    "a": "Wrong HDMI input, loose cable, faulty adapter or laptop set to PC screen only are the usual causes."
+   },
+   {
+    "q": "Why is there picture but no sound?",
+    "a": "Sound output may still point to laptop speakers. Choose TV or HDMI output in sound settings."
+   },
+   {
+    "q": "Can USB-C connect to HDMI?",
+    "a": "Yes if the port and adapter support video output. Charging only cables and adapters will not work."
+   },
+   {
+    "q": "Is wireless casting as good as HDMI?",
+    "a": "For casual viewing, sometimes. Cable gives lower delay and fewer drops for films, games and presentations."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-connect-laptop-to-tv-hdmi.svg"
+ },
+ {
+  "slug": "how-to-recover-deleted-photos-iphone",
+  "category": "iphone-ios",
+  "subcategory": "photos-backup",
+  "title": "How to Recover Deleted Photos on iPhone",
+  "difficulty": "Easy",
+  "time": "3 minutes",
+  "metaDescription": "Recover deleted iPhone photos from Recently Deleted within 30 days, check Hidden and Recovered albums, iCloud limits and what to do after permanent deletion.",
+  "excerpt": "Open Photos, Collections, Utilities, Recently Deleted, unlock with Face ID, select photos and tap Recover. Deleted items stay there for 30 days unless permanently removed sooner.",
+  "intro": "Quick answer: Recently Deleted is your 30 day safety net. This guide uses United Kingdom English and Apple Support steps checked on 2 January 2027. Act before the countdown ends, and do not tap Delete All by mistake.",
+  "need": [
+   "iPhone with Photos app",
+   "Face ID, Touch ID or passcode to unlock Recently Deleted",
+   "A few minutes before the 30 day limit expires"
+  ],
+  "thumbnailAlt": "Illustration of a phone photo gallery with a recover arrow and calendar",
+  "sources": [
+   {
+    "label": "Apple Support recover deleted photos",
+    "url": "https://support.apple.com/en-az/124460"
+   },
+   {
+    "label": "Apple Support delete photos",
+    "url": "https://support.apple.com/en-mide/104967"
+   }
+  ],
+  "related": [
+   "how-to-back-up-iphone-photos",
+   "how-to-free-up-storage-iphone",
+   "how-to-convert-heic-to-jpg"
+  ],
+  "steps": [
+   {
+    "title": "Open Recently Deleted",
+    "body": "Open Photos and tap Collections, then scroll to Utilities and tap Recently Deleted. On older iOS, swipe up in Photos to find Utilities. Tap View Album and unlock with Face ID, Touch ID or passcode. Apple keeps deleted photos and videos there for 30 days. Expected result: you see deleted items with days remaining, locked away from casual browsing."
+   },
+   {
+    "title": "Recover selected photos",
+    "body": "Tap Select, choose photos or videos, tap the More button, then Recover and confirm. Recovered items return to your library with original date, so look where they were taken, not at the end of the library. To recover everything, use Recover All carefully and read the confirmation. Expected result: photos reappear in Library and, with iCloud Photos, on other devices signed into the same account."
+   },
+   {
+    "title": "Check Hidden and Recovered albums",
+    "body": "A missing photo may be hidden, not deleted. In Collections, Utilities, open Hidden and unlock it. Some iOS versions also show a Recovered album when Photos finds items that need attention. Restore from there if offered. Do not delete from Recovered unless sure, because Apple warns those items may not be recoverable after deletion. Expected result: hidden or recovered photos found without assuming permanent loss."
+   },
+   {
+    "title": "Understand the 30 day limit",
+    "body": "After 30 days in Recently Deleted, Apple permanently deletes items from iPhone and, with iCloud Photos, from iCloud and other devices. Deleting from Recently Deleted yourself ends recovery immediately. If iCloud storage was over its limit when you deleted, items may be removed sooner and not wait in Recently Deleted. Expected result: you know whether time, manual deletion or storage limit explains a missing photo."
+   },
+   {
+    "title": "Check iCloud and other copies",
+    "body": "Sign in to iCloud Photos on the web with your own account details typed on the official site, and check Recently Deleted there. Look in Messages, email, shared albums, Files, computer imports and backups made before deletion. A backup restore can recover older photos but may overwrite newer data, so treat it as last resort and back up current phone first. Expected result: copies found without wiping newer memories."
+   },
+   {
+    "title": "Avoid recovery scams and risky apps",
+    "body": "Apps or websites promising to recover permanently deleted iPhone photos often cannot bypass Apple encryption and may ask for account passwords, payment or invasive computer access. Never enter Apple Account password into a recovery site someone sent you. If a photo matters for legal, insurance or family reasons, stop using the phone heavily and seek reputable advice. Expected result: privacy protected and no false hope sold."
+   },
+   {
+    "title": "Prevent the next loss",
+    "body": "Turn on iCloud Photos or another backup you actually check. Keep enough iCloud storage for the library, review Recently Deleted before emptying it, and export irreplaceable photos to a second place such as computer or external drive. In the United Kingdom, family photos on one phone are one theft or drop away from loss. Expected result: deletion becomes a 30 day decision, not a disaster."
+   },
+   {
+    "title": "Worked example: deleted yesterday versus last month",
+    "body": "Illustrative case one: photo deleted yesterday appears in Recently Deleted with 29 days left. Recover it in a minute. Case two: photo deleted 45 days ago is gone from Recently Deleted. Search shared album, messages to family, computer import and backup made before deletion. Do not pay a website promising magic. Expected result: fast recovery inside window, honest search outside it."
+   },
+   {
+    "title": "Free storage without deleting memories",
+    "body": "If storage pressure caused deletion, check iPhone Storage and iCloud storage before removing more. Offload unused apps, delete downloaded videos you can stream again and move large files to computer. Keep Recently Deleted review as a deliberate step, not a panic button. Expected result: space recovered without sacrificing irreplaceable photos."
+   }
+  ],
+  "tips": [
+   "Recovered photos return to original date in Library.",
+   "Delete All in Recently Deleted is permanent. Read confirmations.",
+   "iCloud Photos deletion syncs across devices.",
+   "Back up current phone before any backup restore."
+  ],
+  "troubleshooting": [
+   "Recently Deleted empty: 30 days passed, manual deletion, or iCloud storage limit.",
+   "Photo not in Recently Deleted: check Hidden, Recovered, shared albums and messages.",
+   "Face ID unlock fails: use passcode fallback.",
+   "Recovered photo not at end: search by original date or place.",
+   "Storage full: free space or upgrade storage before more deletions sync."
+  ],
+  "faqs": [
+   {
+    "q": "How long do deleted iPhone photos stay recoverable?",
+    "a": "Thirty days in Recently Deleted, unless you permanently delete them sooner or iCloud storage limits removed them."
+   },
+   {
+    "q": "Where do recovered photos go?",
+    "a": "Back to your library with original date and details, and to other iCloud Photos devices."
+   },
+   {
+    "q": "Can I recover photos after 30 days?",
+    "a": "Not from Recently Deleted. Look for backups, shared copies, messages, email or computer imports made before deletion."
+   },
+   {
+    "q": "Why is Recently Deleted locked?",
+    "a": "Apple locks Hidden and Recently Deleted by default with Face ID, Touch ID or passcode for privacy."
+   },
+   {
+    "q": "Does deleting on iPhone delete from iCloud?",
+    "a": "With iCloud Photos on, deletion syncs to iCloud and other devices after the Recently Deleted period or permanent deletion."
+   },
+   {
+    "q": "Should I use a photo recovery app?",
+    "a": "Be cautious. Many cannot recover permanently deleted encrypted photos and may risk privacy. Check Apple routes and backups first."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-recover-deleted-photos-iphone.svg"
+ },
+ {
+  "slug": "excel-formulas-for-beginners",
+  "category": "software-apps",
+  "subcategory": "office-basics",
+  "title": "Excel Formulas for Beginners: First Formulas to Learn",
+  "difficulty": "Easy",
+  "time": "20 minutes",
+  "metaDescription": "Learn Excel formulas for beginners with SUM, AVERAGE, COUNT, IF, ROUND, COUNTIF and SUMIF, using a worked example, error fixes and copy down rules.",
+  "excerpt": "Every Excel formula starts with equals. Learn cell references, SUM, AVERAGE, MIN, MAX, COUNT, IF and SUMIF with a small worked example you can type and check.",
+  "intro": "Quick answer: start with equals, point at cells, then learn SUM and IF. This guide uses United Kingdom English and formulas that also work in Excel for the web and Google Sheets for the basics. Checked on 2 January 2027. Examples use plain numbers so you can prove each result by hand.",
+  "need": [
+   "Excel on Windows, Mac or web, or Google Sheets",
+   "Twenty minutes to type examples",
+   "A blank workbook you can change safely"
+  ],
+  "thumbnailAlt": "Illustration of a spreadsheet grid with formula bar and SUM result",
+  "sources": [
+   {
+    "label": "Excel formulas for beginners",
+    "url": "https://myexcelcourse.com/blog/excel-formulas-for-beginners"
+   },
+   {
+    "label": "Use formulas in Excel for beginners",
+    "url": "https://howtos.video/how-to/use-formulas-in-excel-for-beginners"
+   }
+  ],
+  "related": [
+   "how-to-organise-files-and-folders",
+   "keyboard-shortcuts-everyone-should-know",
+   "how-to-rename-many-files-at-once"
+  ],
+  "steps": [
+   {
+    "title": "Start with equals and cell addresses",
+    "body": "Click a cell, type equals, then tell Excel what to calculate. B2 means column B, row 2. A range such as B2:B5 means every cell from B2 down to B5. Type costs 40, 25, 15 and 20 in B2 to B5. In B6 type =SUM(B2:B5) and press Enter. Expected result: 100. Change B2 to 50 and total becomes 110, because formula points at cells, not fixed numbers typed into the sum."
+   },
+   {
+    "title": "Use SUM, AVERAGE, MIN, MAX and COUNT",
+    "body": "SUM adds numbers and ignores text. AVERAGE adds then divides by count of numbers, ignoring empty cells but counting zero. MIN finds smallest, MAX largest, COUNT counts numeric cells. With costs above, =AVERAGE(B2:B5) gives 25, =MAX(B2:B5) gives 40, =MIN(B2:B5) gives 15 and =COUNT(B2:B5) gives 4. Expected result: five summary answers from one small list, each checkable by hand."
+   },
+   {
+    "title": "Make decisions with IF",
+    "body": "IF tests a condition, then returns one value if true and another if false. Text needs double quotes. Put Limit in E1 and 30 in F1. In C2 type =IF(B2>$F$1,\"Large\",\"Small\"). Books at 40 beats limit, so result is Large. Dollar signs lock F1 when formula copies down, while B2 moves to B3, B4 and B5. Expected result: Large, Small, Small, Small for costs 40, 25, 15 and 20."
+   },
+   {
+    "title": "Copy formulas down safely",
+    "body": "Select the formula cell, drag fill handle at bottom right, or copy and paste into cells below. Relative references move by row. Locked references with dollar signs stay fixed. Check first and last copied formula in formula bar. A common beginner error is locking everything, so every row tests the same cell, or locking nothing, so limit cell drifts. Expected result: each row tests its own cost against the same limit."
+   },
+   {
+    "title": "Round money and percentages clearly",
+    "body": "ROUND controls decimal places. =ROUND(B2*1.2,2) multiplies by 1.2 and rounds to two decimals. Formatting a cell as currency changes display, not stored value. Rounding changes value used later. For household budgets in pounds, two decimals suit money. For percentages, format as percentage after calculating part divided by whole. Expected result: totals that match bank style rounding where needed, without hiding long decimals."
+   },
+   {
+    "title": "Count and sum by category with COUNTIF and SUMIF",
+    "body": "COUNTIF counts matching cells. SUMIF adds numbers where a category matches. If A2:A5 holds Food, Travel, Food, Food and B2:B5 holds costs, =COUNTIF(A2:A5,\"Food\") gives 3. =SUMIF(A2:A5,\"Food\",B2:B5) adds Food costs only. Keep category spelling consistent, because Food and food shop are different text. Expected result: category totals without sorting or manual adding."
+   },
+   {
+    "title": "Read errors instead of fearing them",
+    "body": "Hash signs usually mean column too narrow. #DIV/0! means division by zero or empty cell. #VALUE! means text sits where number expected. #NAME? often means misspelled function or missing quotes around text. #REF! means referenced cell was deleted. Click error cell and read formula bar. Fix one cause at a time. Expected result: error becomes a clue, not a reason to abandon the sheet."
+   },
+   {
+    "title": "Worked example: household budget sheet",
+    "body": "Illustrative sheet: categories in column A, costs in column B, total with SUM, average weekly spend with AVERAGE, largest bill with MAX and Food total with SUMIF. Add IF flag for bills over a limit you set. Change one cost and watch summaries update. That is the moment formulas click. Expected result: a small budget that answers total, typical, largest and category questions without manual adding."
+   },
+   {
+    "title": "Save, name and protect your sheet",
+    "body": "Save workbook with clear name and date. Keep one raw data area and one summary area. Do not type over formula cells with numbers. Use comments or a notes cell for assumptions, such as limit value. Back up important sheets in cloud or external drive. Expected result: future you can audit formulas instead of guessing what a number meant."
+   }
+  ],
+  "tips": [
+   "Check formula bar, not just displayed result.",
+   "AutoSum guesses ranges. Verify highlighted cells before Enter.",
+   "Zero counts in AVERAGE. Empty cells do not.",
+   "Keep raw data and calculations in separate columns."
+  ],
+  "troubleshooting": [
+   "Formula shows as text: cell may be formatted Text or equals sign missing.",
+   "SUM includes total cell: circular reference. Shrink range to data only.",
+   "IF gives #NAME?: text values need double quotes.",
+   "Copied formula wrong row: check relative and locked references.",
+   "Totals differ by pennies: rounding and display formatting differ."
+  ],
+  "faqs": [
+   {
+    "q": "What formulas should beginners learn first?",
+    "a": "Arithmetic, SUM, AVERAGE, MIN, MAX, COUNT, IF, ROUND, COUNTIF and SUMIF cover most everyday sheets."
+   },
+   {
+    "q": "Why does every Excel formula start with equals?",
+    "a": "Equals tells Excel to calculate. Without it, Excel treats entry as text or a number."
+   },
+   {
+    "q": "What does B2:B5 mean?",
+    "a": "A range from cell B2 through B5 inclusive, four cells in column B."
+   },
+   {
+    "q": "Why use dollar signs in formulas?",
+    "a": "Dollar signs lock row or column when copying, such as $F$1 for a fixed limit cell."
+   },
+   {
+    "q": "Do these formulas work in Google Sheets?",
+    "a": "Basic SUM, AVERAGE, COUNT, IF, COUNTIF and SUMIF work similarly in Google Sheets."
+   },
+   {
+    "q": "How do I check a formula result?",
+    "a": "Use small numbers you can calculate by hand, read formula bar and change one input to see result update."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/excel-formulas-for-beginners.svg"
+ },
+ {
+  "slug": "how-to-back-up-whatsapp-chats",
+  "category": "security-privacy",
+  "subcategory": "backup-privacy",
+  "title": "How to Back Up WhatsApp Chats on Android and iPhone",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Back up WhatsApp chats on Android to Google Account and iPhone to iCloud, turn on automatic and encrypted backup, and restore safely on a new phone.",
+  "excerpt": "On Android, WhatsApp Settings, Chats, Chat backup, Back up. On iPhone, Settings, Chats, Chat backup, Back up now. WhatsApp cannot restore chats it does not store for you.",
+  "intro": "Quick answer: back up inside WhatsApp, not only in phone backup. This guide uses United Kingdom English and WhatsApp Help Centre based steps checked on 2 January 2027. Menu names vary as WhatsApp rolls out cloud storage options, so follow labels on your phone.",
+  "need": [
+   "WhatsApp on Android or iPhone",
+   "Wi-Fi for large photo and video backups",
+   "Google Account on Android or iCloud space on iPhone"
+  ],
+  "thumbnailAlt": "Illustration of chat bubbles with a cloud backup arrow and lock",
+  "sources": [
+   {
+    "label": "Back up WhatsApp chats guide",
+    "url": "https://fixandcalc.com/en/learn/back-up-and-restore-whatsapp-chats/"
+   },
+   {
+    "label": "WhatsApp backup Android iPhone",
+    "url": "https://www.techto-nic.com/2026/12/backup-whatsapp-chats-android-iphone.html"
+   }
+  ],
+  "related": [
+   "how-to-back-up-iphone-photos",
+   "cloud-storage-compared",
+   "how-to-set-up-two-factor-authentication"
+  ],
+  "steps": [
+   {
+    "title": "Know where WhatsApp backup lives",
+    "body": "WhatsApp chat history lives on your phone, not as a readable copy on WhatsApp servers for support to restore. Android backups go to your Google Account. iPhone backups go to iCloud, with WhatsApp cloud storage appearing for some users. A backup from Android cannot restore directly on iPhone, and iCloud backup cannot restore on Android. Cross platform moves need WhatsApp transfer tools. Expected result: you back up to the account you will sign in with on the next phone."
+   },
+   {
+    "title": "Back up on Android",
+    "body": "Connect to Wi-Fi. Open WhatsApp, tap three dot menu, Settings, Chats, Chat backup. Choose Google Account, set frequency other than Never if you want automatic backup, decide whether to include videos, then tap Back up. Wait for completion and read last backup time and size. Expected result: recent backup timestamp under your Google Account, with videos included only if you chose them."
+   },
+   {
+    "title": "Back up on iPhone",
+    "body": "Check iPhone Settings, your name, iCloud, and confirm WhatsApp can use iCloud and space is enough. Open WhatsApp, Settings, Chats, Chat backup, then Back up now. Set Auto backup to daily, weekly or monthly. WhatsApp iCloud backup is separate from general iPhone backup, so run it before reset or phone change. Expected result: last backup time updates and iCloud space still has headroom."
+   },
+   {
+    "title": "Turn on end to end encrypted backup",
+    "body": "In Chat backup, open End to end encrypted backup and turn it on with passkey, password or 64 digit key where offered. Store password or key somewhere safe, separate from phone. WhatsApp warns that if you lose it and lose access, backup cannot be restored. Encryption protects backup from being read by cloud provider or WhatsApp. Expected result: backup is private, and recovery secret is recorded safely offline or in password manager."
+   },
+   {
+    "title": "Check size, videos and storage",
+    "body": "Photos and videos make backups large and slow. Include videos if memories matter and storage allows. Exclude them only if you have copies elsewhere. On iPhone, free space on phone and iCloud both matter because WhatsApp prepares archive before upload. On Android, Google storage is shared with Gmail, Drive and Photos. Expected result: backup completes without filling account and breaking email or photo backup."
+   },
+   {
+    "title": "Restore on a new phone carefully",
+    "body": "Install official WhatsApp, verify same phone number, sign in with same Google Account or Apple Account, then tap Restore when prompted. Do not skip restore hoping to do it later, because new chats can complicate recovery. Keep old phone untouched until new phone shows chats and media. For number change, use WhatsApp change number feature before moving SIM where possible. Expected result: chats appear on new phone before old phone is wiped or sold."
+   },
+   {
+    "title": "Test backup before you need it",
+    "body": "Check last backup date monthly and before travel, repair or phone upgrade. Export one important chat separately if legal, school or family records matter, understanding exports are not full restores. Turn on two step verification in WhatsApp account settings. In the United Kingdom, SIM swap and account takeover scams target messaging apps, so never share verification codes. Expected result: backup is recent, encrypted and tied to accounts you control."
+   },
+   {
+    "title": "Worked example: changing phones this weekend",
+    "body": "Illustrative plan: Friday evening, update WhatsApp, run Chat backup on Wi-Fi, note timestamp and size, turn on encrypted backup and store key. Saturday, set up new phone with same number and cloud account, restore when prompted, check recent chats and media, then keep old phone for a week. Expected result: no gap where new chats exist only on a phone about to be wiped."
+   },
+   {
+    "title": "Media archive beyond WhatsApp",
+    "body": "WhatsApp backup is not a photo archive. Save irreplaceable family photos and videos to photo library or computer as well. Voice notes and documents that matter should be exported or filed. Check storage before including all videos. Expected result: chats restore, and precious media survives even if messaging account changes."
+   }
+  ],
+  "tips": [
+   "Back up on Wi-Fi. Video backups can be large.",
+   "Same number and same cloud account make restore smoother.",
+   "Encrypted backup password loss can mean backup loss.",
+   "Keep old phone until new phone restore is verified."
+  ],
+  "troubleshooting": [
+   "Backup stuck: check Wi-Fi, storage space, battery and app update.",
+   "iCloud backup fails: confirm WhatsApp iCloud permission and free space.",
+   "Android account wrong: choose Google Account you will use on next phone.",
+   "Restore not offered: number or account differs, or backup too old or incomplete.",
+   "Videos missing: include videos setting may have been off."
+  ],
+  "faqs": [
+   {
+    "q": "Where are WhatsApp chats backed up?",
+    "a": "Android uses Google Account, iPhone uses iCloud, with WhatsApp cloud storage for some users. WhatsApp support cannot restore chats for you."
+   },
+   {
+    "q": "How often should WhatsApp back up?",
+    "a": "Daily automatic backup suits most people if storage allows. At minimum, back up before phone change, repair or reset."
+   },
+   {
+    "q": "Can Android WhatsApp backup restore on iPhone?",
+    "a": "No, not directly. Use WhatsApp chat transfer method for cross platform moves."
+   },
+   {
+    "q": "Should I encrypt WhatsApp backup?",
+    "a": "Yes if you can store password or key safely. Losing it can make encrypted backup unrestorable."
+   },
+   {
+    "q": "Why is WhatsApp backup so large?",
+    "a": "Photos and videos dominate size. Include videos only if needed and storage allows, or archive media elsewhere."
+   },
+   {
+    "q": "Does iPhone backup include WhatsApp?",
+    "a": "Run WhatsApp Chat backup itself. Do not rely only on general iPhone backup before reset."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-back-up-whatsapp-chats.svg"
+ },
+ {
+  "slug": "how-to-block-spam-calls-uk",
+  "category": "security-privacy",
+  "subcategory": "phishing-scams",
+  "title": "How to Block Spam Calls on iPhone and Android in the UK",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Block spam calls on iPhone and Android, silence unknown callers, register with Telephone Preference Service and report scam calls and texts to 7726 in the UK.",
+  "excerpt": "Block one number from Recents, screen unknown callers in Phone settings, register free with Telephone Preference Service and forward scam texts to 7726. Never pay to register.",
+  "intro": "Quick answer: block repeat numbers, filter unknown callers, then report. This guide uses United Kingdom English and Apple, Google and Ofcom based steps checked on 2 January 2027. Screening can silence genuine hospital, school or delivery calls from unsaved numbers, so choose strength carefully.",
+  "need": [
+   "iPhone or Android phone",
+   "Recent calls list",
+   "Five minutes to register with Telephone Preference Service if wanted"
+  ],
+  "thumbnailAlt": "Illustration of a phone blocking a spam call with shield and barred number",
+  "sources": [
+   {
+    "label": "Block spam calls iPhone Android UK",
+    "url": "https://simsorted.co.uk/guides/block-spam-calls"
+   },
+   {
+    "label": "Block scam calls and texts UK",
+    "url": "https://tnny.co.uk/blog/block-scam-calls-and-texts-uk/"
+   }
+  ],
+  "related": [
+   "how-to-spot-phishing-emails",
+   "how-to-check-if-your-email-was-in-a-data-breach",
+   "how-to-tame-phone-notifications-and-focus"
+  ],
+  "steps": [
+   {
+    "title": "Block one number on iPhone",
+    "body": "Open Phone, Recents, tap info button beside number, scroll and tap Block Caller. Blocked callers can still leave voicemail, but you are not notified and they are not told. Manage blocked contacts in Settings, Privacy and Security, Blocked Contacts on many iOS versions. Expected result: that exact number stops ringing you, though scammers may spoof a new number next time."
+   },
+   {
+    "title": "Screen unknown callers on iPhone",
+    "body": "Open Settings, Apps, Phone and find Screen Unknown Callers or Silence Unknown Callers, depending on iOS version. Silence sends unsaved numbers to voicemail. Ask Reason for Calling, where available, asks caller to state who they are before phone rings. Turn on spam call filtering where offered. Expected result: unknown sales and scam calls interrupt less, while contacts ring normally."
+   },
+   {
+    "title": "Block and filter on Android",
+    "body": "In Google Phone app, open Call history, tap call, then Block or report spam. In Phone Settings, Caller ID and spam, turn on See caller ID and spam and Filter spam calls where offered. To block private numbers, Settings, Blocked numbers, Unknown. Samsung phones use Phone Settings, Caller ID and spam protection, often powered by Hiya. Expected result: suspected spam is labelled or filtered before it rings."
+   },
+   {
+    "title": "Register with Telephone Preference Service",
+    "body": "Register mobile and landline free with Telephone Preference Service to reduce live sales calls. It can take up to 28 days for calls to reduce. Never pay a firm to register you. TPS does not stop scam calls, recorded messages from criminals, or calls from companies you gave permission to. If marketing calls continue after registration period, complain through TPS. Expected result: legitimate sales calls reduce, scam filtering still needed."
+   },
+   {
+    "title": "Report scam texts and calls to 7726",
+    "body": "Forward scam texts free to 7726, which spells SPAM on keypad. For scam call, text the caller number to 7726. Reports help networks block numbers. If money was lost or personal details shared, contact bank immediately and report fraud through official United Kingdom routes. Do not call back premium or unknown numbers to argue. Expected result: network gets evidence and you avoid engaging scammers."
+   },
+   {
+    "title": "Protect vulnerable people and landlines",
+    "body": "For older relatives, screening unknown callers can help, but save GP, hospital, pharmacy, school and family numbers first. Ask landline provider about free nuisance call blocking, such as BT Call Protect where available. Put a note by phone: hang up, wait, call bank on number on card. Scammers create urgency. Expected result: fewer interruptions without cutting off genuine care calls."
+   },
+   {
+    "title": "Keep contacts and settings reviewed",
+    "body": "Review blocked list monthly for mistakes. Save delivery, school and medical numbers you expect. Update phone software, because call screening improves over time. If a genuine caller was silenced, add them to contacts and check voicemail. In the United Kingdom, withheld numbers can be hospitals or public services, so total blocking may not suit everyone. Expected result: spam reduced, important calls still reach you."
+   },
+   {
+    "title": "Worked example: vulnerable relative setup",
+    "body": "Illustrative setup: save GP, pharmacy, hospital, family and trusted neighbours as contacts. Turn on unknown caller screening. Put note by phone: hang up on bank callers, wait ten minutes, call number on bank card. Register with TPS and show how to forward scam text to 7726. Test with a family call from saved number. Expected result: fewer scam interruptions, genuine care calls still ring."
+   },
+   {
+    "title": "After a scam call that nearly worked",
+    "body": "Hang up, do not call back number given by caller. Contact bank on official number if details were shared. Change passwords from a clean device if links were tapped. Report to 7726 and official fraud routes. Tell family what happened without shame, because scripts are designed to rush people. Expected result: money protected and others warned."
+   }
+  ],
+  "tips": [
+   "TPS registration is free. Never pay to register.",
+   "7726 reports help networks block scam numbers.",
+   "Save hospital and school numbers before silencing unknown callers.",
+   "Spoofed numbers change. Filtering matters more than one block."
+  ],
+  "troubleshooting": [
+   "Genuine calls silenced: add caller to contacts and check voicemail.",
+   "Spam still rings: update software, enable filter, report number to 7726.",
+   "Samsung menus differ: look for Caller ID and spam protection.",
+   "TPS calls continue: wait 28 days, then complain if marketing calls persist.",
+   "Money sent to scammer: contact bank now, then report fraud officially."
+  ],
+  "faqs": [
+   {
+    "q": "How do I block a number on iPhone?",
+    "a": "Phone, Recents, info button beside number, Block Caller. Manage blocked list in Settings privacy options."
+   },
+   {
+    "q": "How do I stop unknown callers on Android?",
+    "a": "Use Caller ID and spam filtering in Phone settings, and Blocked numbers, Unknown for private callers where offered."
+   },
+   {
+    "q": "What is 7726 for?",
+    "a": "Forward scam texts free to 7726, or text a scam caller number to 7726 so networks can investigate and block."
+   },
+   {
+    "q": "Does Telephone Preference Service stop scam calls?",
+    "a": "It reduces legitimate sales calls. It does not stop criminals, so filtering and reporting still matter."
+   },
+   {
+    "q": "Should I silence all unknown callers?",
+    "a": "Only if missing unsaved genuine calls is acceptable. Save medical, school and delivery numbers first."
+   },
+   {
+    "q": "Why do blocked scammers call again?",
+    "a": "They spoof or change numbers. Filtering, screening and reporting work better than blocking one number alone."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-block-spam-calls-uk.svg"
+ },
+ {
+  "slug": "how-to-set-up-esim-iphone-android",
+  "category": "android",
+  "subcategory": "settings-basics",
+  "title": "How to Set Up an eSIM on iPhone and Android",
+  "difficulty": "Easy",
+  "time": "5 minutes",
+  "metaDescription": "Set up an eSIM on iPhone, Pixel and Samsung with QR code, label lines, choose data and roaming settings, and fix activation problems safely in the UK.",
+  "excerpt": "Connect to Wi-Fi, scan provider QR code in Add eSIM settings, label the line and choose which line handles data. For travel eSIM, turn data roaming on for that line only when abroad.",
+  "intro": "Quick answer: install on Wi-Fi before you travel or switch. This guide uses United Kingdom English and Apple, Google and Samsung based steps checked on 2 January 2027. Provider menus and confirmation codes vary, so keep provider email open on another screen if possible.",
+  "need": [
+   "eSIM compatible unlocked phone",
+   "Provider QR code or activation details",
+   "Wi-Fi connection and a few minutes"
+  ],
+  "thumbnailAlt": "Illustration of a phone scanning an eSIM QR code with mobile signal bars",
+  "sources": [
+   {
+    "label": "Set up eSIM iPhone Android",
+    "url": "https://bubblely.co.uk/help-install-esim"
+   },
+   {
+    "label": "Activate eSIM UK guide",
+    "url": "https://flexifone.co.uk/guides/how-to-activate-esim-uk/"
+   }
+  ],
+  "related": [
+   "how-to-find-your-wifi-password",
+   "how-to-share-your-location-on-iphone",
+   "how-to-update-apps-on-android"
+  ],
+  "steps": [
+   {
+    "title": "Check phone support and unlock status",
+    "body": "Look for Add eSIM in mobile settings. Most iPhones from XS onward and many recent Android phones support eSIM, but carrier and region variants differ. Phone must be unlocked for another network or travel provider. Keep physical SIM in place until new line works if number is moving. Expected result: you know phone can add eSIM and will not reject provider profile."
+   },
+   {
+    "title": "Connect to Wi-Fi and prepare QR code",
+    "body": "Join Wi-Fi or trusted hotspot, because eSIM profile downloads over internet. Open provider QR code on laptop, tablet or printed page so phone camera can scan it. If QR code is in email on same iPhone, newer iOS may let you press and hold code and choose Add eSIM. Do not share QR code publicly. It is a key to your line. Expected result: code ready to scan without juggling apps."
+   },
+   {
+    "title": "Add eSIM on iPhone",
+    "body": "Open Camera and scan QR code, tap Mobile Plan Detected, Continue and Add Mobile Plan. Or open Settings, Mobile Data, Add eSIM, Use QR Code. Enter confirmation code if provider gave one. Label line clearly, such as UK Main or Travel Data. Choose default line for calls, messages and mobile data. Expected result: new line appears in Mobile Data settings and can be turned on."
+   },
+   {
+    "title": "Add eSIM on Pixel and Samsung",
+    "body": "On Pixel, open Settings, Network and internet, SIMs, Add SIM or Set up an eSIM, then scan QR code. On Samsung Galaxy, open Settings, Connections, SIM manager, Add eSIM, Scan QR code. Enter activation code manually only if scanning fails, copying SM-DP+ address exactly from provider. Expected result: profile downloads, line is named and preferred SIM choices are set."
+   },
+   {
+    "title": "Choose data, calls and roaming deliberately",
+    "body": "For UK network eSIM replacing physical SIM, set it as default for calls, texts and data after activation. For travel data eSIM, keep UK line for calls and texts if needed, set mobile data to travel line and turn data roaming on for travel line only when abroad. Turn roaming off for UK line to avoid charges unless your plan includes destination. Expected result: data uses intended line and surprise roaming is avoided."
+   },
+   {
+    "title": "Test before travel or number move",
+    "body": "Make a call, send a text and load a web page on mobile data with Wi-Fi off, if plan is active in United Kingdom. Travel eSIM may only connect at destination, so check provider activation rules before deleting anything. If moving number, text PAC process and timing come from providers. Do not cancel old contract early. Expected result: line works, or you know it activates on arrival and old line remains safe."
+   },
+   {
+    "title": "Fix activation problems safely",
+    "body": "Restart phone, toggle line off and on, check Wi-Fi, date and time automatic, and software updates. Rescan QR code only if provider says code can be reused, because some codes are one time. Never delete eSIM while you still need plan unless provider instructs, as reissue may cost or take time. Contact provider with error message screenshot, not QR code shared publicly. Expected result: activation completes or provider reissues profile with evidence."
+   },
+   {
+    "title": "Worked example: travel data without roaming shock",
+    "body": "Illustrative trip: install travel eSIM at home on Wi-Fi, label Travel Data, keep UK line for texts. On arrival, set mobile data to Travel Data, turn data roaming on for travel line only, turn UK line roaming off. Test maps and messages. Screenshot provider support details offline. Expected result: data works abroad and UK line does not quietly roam at high cost."
+   },
+   {
+    "title": "Number move without losing service",
+    "body": "If eSIM replaces UK SIM and number moves, follow provider PAC timing and keep old SIM active until transfer completes. Back up contacts and WhatsApp before switch. Test calls, texts, banking codes and voicemail after activation. Some services send codes by text, so do not change number casually. Expected result: number, codes and messaging survive the move."
+   }
+  ],
+  "tips": [
+   "Install travel eSIM at home on Wi-Fi, activate data on arrival.",
+   "Label lines clearly before choosing defaults.",
+   "QR code is private. Do not post screenshots of it.",
+   "Deleting eSIM can require provider reissue."
+  ],
+  "troubleshooting": [
+   "Add eSIM missing: phone may not support eSIM or carrier restricts it.",
+   "QR code will not scan: brighten other screen, clean camera, use manual entry.",
+   "No service abroad: select travel line for data and enable its data roaming.",
+   "UK line roaming charges risk: turn UK line data roaming off abroad.",
+   "Code already used: ask provider to reissue profile."
+  ],
+  "faqs": [
+   {
+    "q": "How do I set up an eSIM on iPhone?",
+    "a": "Connect to Wi-Fi, scan provider QR code or use Settings, Mobile Data, Add eSIM, then label line and choose defaults."
+   },
+   {
+    "q": "How do I add eSIM on Samsung?",
+    "a": "Settings, Connections, SIM manager, Add eSIM, Scan QR code, then choose preferred SIM for calls and data."
+   },
+   {
+    "q": "Do I need Wi-Fi to install eSIM?",
+    "a": "Yes, profile downloads over internet. Use Wi-Fi or trusted hotspot, especially before travel."
+   },
+   {
+    "q": "Should data roaming be on for travel eSIM?",
+    "a": "Yes for travel line when abroad, if provider instructs. Keep UK line roaming off unless plan includes destination."
+   },
+   {
+    "q": "Can I delete and reinstall eSIM?",
+    "a": "Sometimes, but many QR codes are one time. Ask provider before deleting a line you still need."
+   },
+   {
+    "q": "Will eSIM replace my number?",
+    "a": "Only if provider moves number to it. Travel data eSIM usually adds data line while UK number stays on main line."
+   }
+  ],
+  "published": "2027-01-02",
+  "thumbnail": "/thumbnails/how-to-set-up-esim-iphone-android.svg"
+ }
+]
