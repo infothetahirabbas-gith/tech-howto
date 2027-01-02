@@ -11,12 +11,13 @@ import glossaryJson from "./data/glossary.json";
 export type Subcategory = { slug: string; name: string; description: string; tasks: string[] };
 export type Category = { slug: string; name: string; icon: string; tagline: string; description: string; subcategories: Subcategory[] };
 export type CodeBlock = { lang: string; text: string; output?: string };
-export type Step = { title: string; body: string; code?: CodeBlock };
+export type StepTable = { caption: string; headers: string[]; rows: string[][] };
+export type Step = { title: string; body: string; code?: CodeBlock; table?: StepTable };
 export type Article = {
   slug: string; title: string; category: string; subcategory: string; type?: string;
   excerpt: string; metaDescription?: string; intro: string; need: string[]; time: string; difficulty: string;
   steps: Step[]; tips: string[]; troubleshooting: string[]; faqs: { q: string; a: string }[];
-  thumbnail?: string; thumbnailAlt?: string; published?: string;
+  thumbnail?: string; thumbnailAlt?: string; published?: string; updated?: string;
   sources?: { label: string; url: string }[]; related?: string[];
 };
 export type GlossaryTerm = { term: string; slug: string; short: string; detail: string; example: string; related: string[] };
@@ -154,6 +155,9 @@ export const PUBLISHED = "2026-12-26";
 export const publishedOf = (a: Article) => a.published || PUBLISHED;
 export const publishedLabel = (a: Article) =>
   new Date(publishedOf(a) + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+export const updatedOf = (a: Article) => a.updated || publishedOf(a);
+export const updatedLabel = (a: Article) =>
+  new Date(updatedOf(a) + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 export const AUTHOR = "Tech / How-to Editorial Team";
 export const sourcesFor = (a: Article): { label: string; url: string }[] => {
   if (a.sources && a.sources.length) return a.sources;

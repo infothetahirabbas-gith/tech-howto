@@ -8,7 +8,7 @@
   "time": "5 minutes",
   "metaDescription": "Check laptop battery health on Windows with powercfg battery report and on Mac in Battery settings, then read capacity, cycle count and service warnings.",
   "excerpt": "On Windows, run powercfg /batteryreport and divide full charge capacity by design capacity. On a Mac, open System Settings, Battery, Battery Health. Below about 80 percent, expect shorter runtime.",
-  "intro": "Quick answer: Windows hides health in a battery report, Mac shows it in Settings. This guide uses United Kingdom English and Windows 11, Windows 10 and recent macOS menu names. Checked against Microsoft and Apple based guidance on 2 January 2027. Health is an estimate, not a laboratory measurement, so judge trend and runtime together.",
+  "intro": "Quick answer: Windows hides health in a battery report, Mac shows it in Settings. This guide uses United Kingdom English and Windows 11, Windows 10 and recent macOS menu names, checked against Microsoft and Apple guidance on 3 January 2027. Apple Support battery guidance used here includes the Service Recommended article published 13 May 2026 and battery health management guidance published 14 September 2026. Microsoft notes support for Windows 10 ended on 14 October 2025, so Windows 10 steps are labelled as legacy where they differ. Health is an estimate, so judge capacity, cycles, symptoms and runtime together. Safety signs override any percentage.",
   "need": [
    "Windows laptop or MacBook, plugged in if battery is low",
    "Five minutes and a calculator",
@@ -17,12 +17,24 @@
   "thumbnailAlt": "Illustration of a laptop showing battery health percentage, capacity bars and cycle count",
   "sources": [
    {
-    "label": "Laptop battery health guide",
-    "url": "https://thetechwonder.com/post/check-laptop-battery-health"
+    "label": "Microsoft Support: How to use the PC Health Check app, battery capacity report",
+    "url": "https://support.microsoft.com/topic/9c8abd9b-03ba-4e67-81ef-36f37caa7844"
    },
    {
-    "label": "Battery health on Windows and Mac",
-    "url": "https://technestbase.com/how-to-check-laptop-battery-health/"
+    "label": "Microsoft Support: Power settings in Windows 11",
+    "url": "https://support.microsoft.com/en-au/windows/experience/power-battery/power-settings-in-windows-11"
+   },
+   {
+    "label": "Apple Support: If you see battery Service Recommended on your Mac laptop (published 13 May 2026)",
+    "url": "https://support.apple.com/en-ie/108376"
+   },
+   {
+    "label": "Apple Support: About battery health management in Mac laptops (published 14 September 2026)",
+    "url": "https://support.apple.com/en-us/102589"
+   },
+   {
+    "label": "Apple Support UK: Change Battery settings on a Mac laptop",
+    "url": "https://support.apple.com/en-gb/guide/mac-help/mchlfc3b7879/mac"
    }
   ],
   "related": [
@@ -36,12 +48,58 @@
     "body": "Select Start, type Command Prompt, right click it and choose Run as administrator. Select Yes if Windows asks. Type powercfg /batteryreport with a space before the slash, then press Enter. Windows saves an HTML report and prints its file path. Open that folder in File Explorer and double click battery-report.html. Expected result: a report opens in your browser with Installed batteries near the top. Nothing is installed and no personal files are changed."
    },
    {
+    "title": "Health, charge and runtime are three different numbers",
+    "body": "Charge level is how full the battery is now. It changes daily and says nothing about wear. Health, called maximum capacity on a Mac, is how much it holds at full versus when new. Runtime is hours of your real work, affected by brightness, calls, tabs, updates and temperature as well as health. Think fuel gauge, tank size and miles per journey. A laptop can show 100 percent charge and die by lunch because the tank it filled is smaller than it was. Expected result: you measure capacity directly instead of treating the taskbar percentage as health.",
+    "table": {
+     "caption": "Three battery numbers that must not be mixed up",
+     "headers": [
+      "Number",
+      "What it means",
+      "Common mistake"
+     ],
+     "rows": [
+      [
+       "Charge level",
+       "How full the battery is right now",
+       "Calling 100 percent charge a healthy battery"
+      ],
+      [
+       "Health or maximum capacity",
+       "Full capacity now versus when new",
+       "Expecting it to change daily"
+      ],
+      [
+       "Cycle count",
+       "Cumulative full charges used over life",
+       "Treating every plug-in as one cycle"
+      ],
+      [
+       "Runtime",
+       "Hours of your real work per charge",
+       "Judging health from one heavy video-call day"
+      ]
+     ]
+    }
+   },
+   {
     "title": "Read design and full charge capacity",
     "body": "Find Design Capacity, what the battery held when new, and Full Charge Capacity, what it holds now. Both are usually in milliwatt hours. Divide full charge by design and multiply by 100. For an illustrative example, 38,000 divided by 50,000 equals 76 percent. That battery has lost about a quarter of original capacity. Cycle Count may also appear if the battery reports it. Expected result: you can state health as a percentage and explain the two numbers behind it."
    },
    {
+    "title": "Read the whole Windows report, not one line",
+    "body": "Installed batteries gives name, manufacturer, chemistry, design capacity, full charge capacity and often cycle count. If the story does not add up, read further. Recent usage shows mains and battery periods, Battery usage shows drain, Battery capacity history shows whether wear is slow or sudden, and Battery life estimates compare observed runtime with design expectations. Two batteries means two separate health calculations, never one average. Windows prints the exact report path, so trust it. The report reads recorded data only. It does not test, drain, calibrate, repair or upload anything. On a managed work laptop, ask IT for the report rather than bypassing policy. Expected result: a headline percentage backed by history."
+   },
+   {
+    "title": "Windows 11, Windows 10 and PC Health Check differences",
+    "body": "Windows 11 Settings, System, Power and battery controls power mode, energy saver, timers and app usage. On most laptops it does not show a health percentage, so use the battery report. Microsoft PC Health Check is a second route on supported computers. Microsoft Support says its battery capacity report covers devices with one or two batteries and is available for devices older than three years. A missing option on a newer machine is an app limit, not a fault. Windows 10 uses the same powercfg report and maths, but Microsoft states support ended 14 October 2025, so pair battery decisions with a move to a supported system. Energy settings improve runtime, they do not restore capacity. Expected result: Settings for behaviour, report for capacity."
+   },
+   {
     "title": "Check Battery Health on a Mac",
     "body": "Choose Apple menu, System Settings, then Battery in the sidebar. Look at Battery Health and select the info button beside it. Recent Macs show condition, Normal or Service Recommended, and Maximum Capacity compared with when new. Apple designs Mac laptop batteries to retain up to 80 percent of original capacity at maximum cycle count under normal use. Expected result: you know condition and maximum capacity without third party apps, which Apple warns may be inaccurate."
+   },
+   {
+    "title": "Mac versions: where the same answer hides",
+    "body": "macOS Ventura and later: Apple menu, System Settings, Battery, then the info button beside Battery Health for condition, maximum capacity and longevity options depending on model. Big Sur and Monterey: System Preferences, Battery, Battery Health button. Catalina and earlier: hold Option and click the battery menu, which may say Replace Soon, Replace Now or Service Battery. Apple silicon Macs run battery health management automatically. Apple Support, 14 September 2026, says it may temporarily reduce maximum charge to slow ageing, so stopping below 100 percent while plugged in can be protection, not failure. Apple advises trusting macOS figures over third-party apps. Expected result: correct menu for your version, charging pauses explained."
    },
    {
     "title": "Find Mac cycle count",
@@ -52,8 +110,46 @@
     "body": "Dell, HP and Lenovo ship their own battery checks. Dell Power Manager or Optimizer shows battery information. HP Support Assistant can run a battery check. Lenovo Vantage shows condition and cycle count under power settings. Menus vary by model. If maker app and operating system disagree by a few points, trust the trend over weeks. If they disagree wildly or warn of failure, follow maker diagnostics. Expected result: two readings agree closely, or you have a clear fault code to quote to support."
    },
    {
+    "title": "Worked examples: three laptops, three decisions",
+    "body": "Illustrative examples only. One: design 60,000 milliwatt hours, full charge 55,200, health 92 percent, 210 cycles, normal runtime. Keep it and recheck in six months. Two: design 50,000, full charge 38,000, health 76 percent, 620 cycles, runtime down from seven hours to five. Steady wear. Desk users can continue with a charge limit, commuters should plan replacement. Three: design 45,000, full charge 27,000, health 60 percent after a fast one-month drop with shutdowns. Speed of fall matters, so seek diagnostics. Any percentage plus swelling means stop charging and get service. For warranty, Apple states one-year cover includes a defective battery, and AppleCare replaces below 80 percent at no charge. Maker terms vary, so keep dated figures and symptoms. Expected result: keep, plan or service decided by trend and symptoms.",
+    "table": {
+     "caption": "Illustrative battery readings and sensible decisions",
+     "headers": [
+      "Illustrative reading",
+      "Pattern",
+      "Decision"
+     ],
+     "rows": [
+      [
+       "92 percent, 210 cycles",
+       "Slow wear, normal runtime",
+       "Keep, record baseline, recheck in six months"
+      ],
+      [
+       "76 percent, 620 cycles",
+       "Steady wear, shorter runtime",
+       "Desk use can continue, commuters plan replacement"
+      ],
+      [
+       "60 percent after a fast drop",
+       "Sudden fall plus shutdowns",
+       "Maker diagnostics or service, back up first"
+      ],
+      [
+       "Any percentage plus swelling",
+       "Case lifting or trackpad raised",
+       "Stop charging, seek professional service"
+      ]
+     ]
+    }
+   },
+   {
     "title": "Decide whether replacement makes sense",
     "body": "Above about 80 percent with normal runtime, keep using the battery and review in a few months. Between 70 and 80 percent, plan replacement if you work away from sockets. Below 70 percent, sudden shutdowns, swelling, a lifting trackpad or a case gap means stop and seek service. A swollen battery is a safety issue. Do not press, puncture or keep charging it. Back up files before any repair. Expected result: decision based on capacity, symptoms and how you use the laptop, not fear."
+   },
+   {
+    "title": "Buying used, replacing safely and recycling in the UK",
+    "body": "For a used laptop, ask the seller to show the Windows report or Mac Battery Health screen live, with date visible. Pair capacity and cycle count with a short unplugged test. Match the exact replacement battery model. Apple states built-in Mac batteries should be replaced only by an Apple Authorised Service Provider, Apple Store, or Independent Repair Provider using genuine parts. In the United Kingdom buy from reputable sellers, keep invoice and warranty, and recycle the old pack through council, retailer or repairer routes, never household rubbish. Swollen battery: do not press, puncture or keep charging. Expected result: evidence-based purchase, safe replacement, proper recycling."
    },
    {
     "title": "Slow future wear without superstition",
@@ -72,14 +168,18 @@
    "Record date, capacity and cycle count together. Trend beats one reading.",
    "Full charge capacity can move slightly after updates or recalibration.",
    "Settings charge percentage is not battery health.",
-   "Back up before battery replacement or service."
+   "Back up before battery replacement or service.",
+   "Charge level is the fuel gauge, health is the tank size. Never report one as the other.",
+   "Two batteries in the report means two health calculations, not one average."
   ],
   "troubleshooting": [
    "powercfg not recognised: check spelling and the space before the slash.",
    "Report path not shown: search File Explorer for battery-report.html.",
    "No cycle count on Windows: some batteries do not report it. Capacity still works.",
    "Mac shows Service Recommended: you can keep using it, but plan service if runtime hurts work.",
-   "Battery swollen or case lifting: stop charging and seek professional service."
+   "Battery swollen or case lifting: stop charging and seek professional service.",
+   "PC Health Check shows no battery capacity: Microsoft limits it to supported devices older than three years. Use the report.",
+   "Mac stops charging below 100 percent while plugged in: battery health management or optimised charging may be protecting it."
   ],
   "faqs": [
    {
@@ -105,10 +205,23 @@
    {
     "q": "Why did health change after an update?",
     "a": "Systems can recalibrate capacity estimates after software updates. Small moves are normal. Watch the trend."
+   },
+   {
+    "q": "Can battery health be over 100 percent?",
+    "a": "Yes, slightly. A new battery can report full charge capacity a little above design capacity. Treat a small excess as normal variation, not extra life you can bank on."
+   },
+   {
+    "q": "What if my laptop has two batteries?",
+    "a": "Calculate health for each battery separately from its own design and full charge capacity. One worn pack can cause short runtime even if the other is healthy."
+   },
+   {
+    "q": "Does an 80 percent charge limit mean health is 80 percent?",
+    "a": "No. A charge limit stops charging early to slow ageing. Health is maximum capacity versus when new. The two 80 percent figures mean different things."
    }
   ],
   "published": "2027-01-02",
-  "thumbnail": "/thumbnails/how-to-check-laptop-battery-health.svg"
+  "thumbnail": "/thumbnails/how-to-check-laptop-battery-health.svg",
+  "updated": "2027-01-03"
  },
  {
   "slug": "how-to-find-lost-iphone-find-my",
@@ -119,7 +232,7 @@
   "time": "5 minutes",
   "metaDescription": "Find a lost iPhone with Find My or iCloud Find Devices, play a sound, turn on Lost Mode, protect Apple Pay and avoid scams asking for codes.",
   "excerpt": "Open Find My on another Apple device or iCloud Find Devices, select your iPhone, play a sound if nearby, then turn on Lost Mode. Apple will never ask for your passcode or verification code.",
-  "intro": "Quick answer: locate first, lock second, erase only as a last step. This guide uses United Kingdom English and current Apple Support steps checked on 2 January 2027. Find My must have been turned on before the iPhone was lost for location and Lost Mode to work.",
+  "intro": "Quick answer: locate first, lock second, erase only as a last step. This guide uses United Kingdom English and Apple Support steps checked on 3 January 2027, including Apple Support guidance published 22 December 2026 for using Find My and the United Kingdom stolen iPhone guidance published 30 June 2026. Find My must have been turned on before the iPhone was lost for location, Lost Mode and remote erase to work. The guide separates three different jobs that people often mix up: seeing where the phone last reported, locking it so nobody can use it, and erasing it when recovery is unlikely. United Kingdom police, network and insurance steps are included, with older iOS limits labelled.",
   "need": [
    "Another Apple device, family member device, or web browser",
    "Your Apple Account sign in details, entered only on Apple sites",
@@ -128,12 +241,16 @@
   "thumbnailAlt": "Illustration of a phone on a map with a location pin and Lost Mode lock",
   "sources": [
    {
-    "label": "Apple Support Find My",
-    "url": "https://support.apple.com/en-us/104978"
+    "label": "Apple Support: Use Find My to locate your lost Apple device (published 22 December 2026)",
+    "url": "https://support.apple.com/en-asia/104978"
    },
    {
-    "label": "Apple Support lost iPhone",
+    "label": "Apple Support: How to find your lost iPhone or iPad",
     "url": "https://support.apple.com/en-ae/101593"
+   },
+   {
+    "label": "Apple Support UK: If your iPhone or iPad has been stolen (published 30 June 2026)",
+    "url": "https://support.apple.com/en-gb/120837"
    }
   ],
   "related": [
@@ -147,8 +264,46 @@
     "body": "On another iPhone, iPad or Mac, open Find My and choose Devices. Select the missing iPhone to see it on a map. Without an Apple device, use iCloud Find Devices in a browser and sign in only on the official Apple site. Family Sharing members may see the device under their list. Expected result: you see current location, last known location, or a message that location is unavailable. Apple says last known location can show for up to seven days in Find My."
    },
    {
+    "title": "Read the map like evidence, not a live tracker",
+    "body": "A map pin is a report from a moment in time, not proof of where the iPhone is now. Read the time shown, check whether it is a current or last known location, and note the accuracy circle. Apple Support, checked 3 January 2027, says the Find My app can show last known location for up to seven days if the battery has run out. A pin moving along roads suggests a vehicle. A fixed pin at an unfamiliar address needs police, not a visit. Screenshot place and time, then again later if it moves. Expected result: you know when it last reported and whether it is moving."
+   },
+   {
     "title": "Play a sound if it may be nearby",
     "body": "If the map places the iPhone at home, work or another safe place, choose Play Sound. Search cushions, coat pockets, car seats and bags while it rings. Do not go to an unfamiliar address alone if the location suggests theft. Contact police with the location and device details instead. Expected result: nearby phone found by sound, or you move to Lost Mode without putting yourself at risk."
+   },
+   {
+    "title": "Choose the Lost Mode message: lost, stolen or unsure",
+    "body": "If you left the iPhone in a cafe, taxi or office, show a short message and a safe second number, not the lost phone number and never your home address. If it was stolen, Apple Support advises showing no contact information, because a thief can use it for scam calls that try to extract your password or codes. Unsure? Show no number, but still call the places you visited. You can update the message later. Lost Mode only appears active when the iPhone is on and connected to Wi-Fi or mobile data. Pending is normal for a flat or offline phone. Expected result: an honest finder can reach you, a thief gets no new attack route.",
+    "table": {
+     "caption": "Lost Mode message choice by situation",
+     "headers": [
+      "Situation",
+      "Show contact number?",
+      "First calls to make"
+     ],
+     "rows": [
+      [
+       "Left in a known place",
+       "Yes, a safe second number",
+       "Venue, taxi firm or transport operator"
+      ],
+      [
+       "Stolen or snatched",
+       "No, Apple advises against it",
+       "Police, then mobile network"
+      ],
+      [
+       "Unsure",
+       "No, until you know more",
+       "Venues you visited, then police if it moves oddly"
+      ],
+      [
+       "Phone offline or flat",
+       "Set Lost Mode anyway, it stays pending",
+       "Check again later, keep screenshots of last location"
+      ]
+     ]
+    }
    },
    {
     "title": "Turn on Lost Mode",
@@ -159,8 +314,46 @@
     "body": "From a trusted device, change important passwords if the iPhone had no strong passcode, review Apple Account devices and check bank apps for unusual activity. Contact your mobile network to suspend the SIM or eSIM if theft is likely, and note the IMEI from original packaging or account records if police ask. In the United Kingdom, report theft to police and get a crime reference for insurance. Expected result: money and accounts are protected even if the handset is not recovered."
    },
    {
+    "title": "If Find My was off or the device is not listed",
+    "body": "Check the boring causes first. Are you signed in with the same Apple Account that was on the iPhone, not an old or work account? If you use Family Sharing, look under a family member list. On the web, type the iCloud Find Devices address yourself. Apple says no verification code is needed there, and if one is requested, choose the Find Devices option. Hard limit: Apple states that if Find My was not on before the loss, the device will not appear and cannot be marked lost or erased that way. Then protect accounts, contact your network about the SIM or eSIM, and report theft with the serial number from packaging, receipts or account records. If Stolen Device Protection was on and the password was changed in an unfamiliar place, the map may be blank on iCloud, but you can still mark it lost. Expected result: correct account found, or account protection instead of a map hunt."
+   },
+   {
     "title": "Refuse recovery scams",
     "body": "Apple will never contact you to say your iPhone has been found, and will never ask for passcode, password or verification codes. Messages claiming Find My located your phone and asking you to sign in through a link are a common trap. Type Apple addresses yourself or use the Find My app. Never enter codes sent to you into a site someone else sent. Expected result: scammers get nothing, and Lost Mode stays under your control."
+   },
+   {
+    "title": "Activation Lock, erase and insurance: the decision table",
+    "body": "Locate, lock, erase and remove are four different actions. Lost Mode locks the phone and suspends Apple Pay. Erase deletes data. Removing the iPhone from Find My or your Apple Account turns off Activation Lock, which Apple warns makes a stolen phone easier to erase and resell. Safe order: locate, lock, report, decide on erase, almost never remove. Version matters: Apple says with iOS 15 or later you can still locate an iPhone after erasing it. With AppleCare Theft and Loss, do not remove it from Find My until the claim is fully approved, and check cover in your own country. Expected result: data protected, Activation Lock on, claim unharmed.",
+    "table": {
+     "caption": "What each Find My action really does",
+     "headers": [
+      "Action",
+      "What happens",
+      "When to use it"
+     ],
+     "rows": [
+      [
+       "Play Sound",
+       "Phone rings so you can search nearby",
+       "Map shows home, work or another safe place"
+      ],
+      [
+       "Lost Mode",
+       "Locks phone, suspends Apple Pay, optional message",
+       "As soon as you cannot find it"
+      ],
+      [
+       "Erase",
+       "Deletes data on the device",
+       "Recovery unlikely, after police and insurer checks"
+      ],
+      [
+       "Remove from account",
+       "Turns off Activation Lock",
+       "Only when you truly give up ownership, not for theft"
+      ]
+     ]
+    }
    },
    {
     "title": "Erase only when recovery is unlikely",
@@ -175,6 +368,10 @@
     "body": "Illustrative case: map shows iPhone moving along a main road, then stopping at a depot. Play Sound will not help. Turn on Lost Mode with a contact number only if theft is not suspected. Call taxi firm with time, route and vehicle details. Screenshot location with timestamp. Do not follow the dot yourself. If location moves to a residential address and firm cannot help, give police the timeline. Expected result: safe recovery route through firm or police, not confrontation."
    },
    {
+    "title": "Set up Find My properly on every iPhone you own",
+    "body": "Do this while the phone is in your hand. Open Settings, tap your name, tap Find My, tap Find My iPhone and turn it on. On the same screen turn on the Find My network and Send Last Location where your model and iOS version offer them. The network helps locate an offline device, and Send Last Location sends a final position when battery is critically low. Then check Settings, Face ID and Passcode, for Stolen Device Protection where available. Apple says it requires Face ID or Touch ID to turn off Lost Mode, even if someone knows the passcode. Expected result: location, lock and backup ready before panic."
+   },
+   {
     "title": "After recovery, secure and review",
     "body": "When iPhone returns, turn off Lost Mode with passcode, check Apple Pay cards, messages, photos and account sign ins. Change passcode if anyone may have seen it. Review Find My sharing, trusted devices and iCloud backup date. If phone was erased, restore from backup and check banking apps separately. Thank finder without sharing codes or account details. Expected result: device back in use with accounts reviewed, not assumed safe."
    }
@@ -183,14 +380,19 @@
    "Last known location is not live location. Note the time shown.",
    "Lost Mode pending means the phone has not connected yet.",
    "Do not remove the device from your account if you want Activation Lock protection.",
-   "Screenshot location and time for police or insurance."
+   "Screenshot location and time for police or insurance.",
+   "Screenshot the location with its time before you call anyone. Two timed screenshots beat one memory.",
+   "Unsure whether it was lost or stolen? Show no contact number, but still call the places you visited.",
+   "Never remove a stolen iPhone from Find My. That turns off Activation Lock and helps resale."
   ],
   "troubleshooting": [
    "Device not listed: Find My may have been off, or you are signed into the wrong account.",
    "Location unavailable: battery may be flat. Use last known location and Lost Mode.",
    "Verification code requested on web: choose Find Devices option as Apple directs.",
    "Someone messages saying they found it: do not share codes or sign in through their link.",
-   "Phone offline: Lost Mode and erase commands wait until it connects."
+   "Phone offline: Lost Mode and erase commands wait until it connects.",
+   "Lost Mode says pending: the iPhone has not connected yet. Keep it on and check again later.",
+   "Password changed in an unfamiliar place and map is blank: you can still mark it as lost to lock it."
   ],
   "faqs": [
    {
@@ -216,10 +418,23 @@
    {
     "q": "What if Find My was turned off?",
     "a": "The iPhone will not appear in Find My and cannot be marked lost or erased that way. Contact network, police and protect accounts."
+   },
+   {
+    "q": "Can a thief who knows my passcode turn off Lost Mode?",
+    "a": "With Stolen Device Protection on, Apple says Face ID or Touch ID is required to turn off Lost Mode, so knowing the passcode alone is not enough. Set it up before a loss, where your iPhone offers it."
+   },
+   {
+    "q": "Where do I find the serial number without the iPhone?",
+    "a": "Check original packaging, receipts, your mobile network account, or your Apple Account device list on a trusted device. Police and insurers may ask for the serial number and IMEI."
+   },
+   {
+    "q": "Should I share the live location publicly to get help?",
+    "a": "No. Share timed screenshots only with police, the venue, your network or trusted people. Public posts can warn a thief and expose your contact details to scams."
    }
   ],
   "published": "2027-01-02",
-  "thumbnail": "/thumbnails/how-to-find-lost-iphone-find-my.svg"
+  "thumbnail": "/thumbnails/how-to-find-lost-iphone-find-my.svg",
+  "updated": "2027-01-03"
  },
  {
   "slug": "how-to-convert-heic-to-jpg",
@@ -341,7 +556,7 @@
   "time": "10 minutes",
   "metaDescription": "Check UK broadband speed properly with a wired test, repeat at peak and quiet times, read download, upload and ping, and compare with your guaranteed speed.",
   "excerpt": "Plug a laptop into the router with Ethernet, pause other activity, run a trusted speed test three times at different times, and record download, upload and ping before blaming your provider.",
-  "intro": "Quick answer: a phone test over Wi-Fi measures Wi-Fi as well as broadband. This guide uses United Kingdom English and Ofcom based advice checked on 2 January 2027. One fast or slow result proves little. Pattern, wiring and time of day prove the case.",
+  "intro": "Quick answer: a phone test over Wi-Fi measures Wi-Fi as well as broadband. This guide uses United Kingdom English and Ofcom guidance checked on 3 January 2027. Ofcom says the most accurate home test uses a computer or tablet connected to the router with an Ethernet cable, because Wi-Fi can slow the signal, and that busy times for home services are 8pm to 10pm. One fast or slow result proves little. Wiring, time of day, repeat tests and the minimum guaranteed speed in your contract prove the case. The guide separates line speed at the router from Wi-Fi coverage in the room, download from upload and ping, and advertised speed from the personal guarantee you can actually hold a provider to. United Kingdom rules only.",
   "need": [
    "Laptop or computer, Ethernet cable if possible",
    "Your broadband package and minimum guaranteed speed if known",
@@ -350,12 +565,12 @@
   "thumbnailAlt": "Illustration of a broadband speedometer showing download upload and ping",
   "sources": [
    {
-    "label": "Test broadband speed in the UK",
-    "url": "https://webtechtips.co.uk/how-to-test-broadband-speed-in-the-uk/"
+    "label": "Ofcom: Broadband speeds, what you need to know",
+    "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/broadband-speeds-code-practice"
    },
    {
-    "label": "Measure internet speed UK guide",
-    "url": "https://orbus.uk/broadband/guides/measure-my-internet-speed/"
+    "label": "Ofcom: Broadband customers can now get personalised speed estimates",
+    "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/personalised-speed-estimates"
    }
   ],
   "related": [
@@ -369,20 +584,70 @@
     "body": "Connect a laptop to the router with an Ethernet cable and turn laptop Wi-Fi off so the test must use the cable. Ofcom advice favours wired testing because Wi-Fi can slow results through distance, walls and interference. Close downloads, cloud backups, game updates and streaming on other devices. Expected result: the test measures your broadband line as fairly as home equipment allows, not the weakest bedroom signal."
    },
    {
+    "title": "The three speeds in your contract, and which one counts",
+    "body": "Advertised speed is the headline package figure. Ofcom explains adverts must show the average speed at least 50 percent of customers receive at peak time, 8pm to 10pm for home services, so missing the advert alone is not a fault. Estimated speed is the expected range for your line, including busy times. Minimum guaranteed speed is the personal figure that counts. Providers signed to Ofcom codes must give it before sign-up. Ofcom states that if speed falls below it due to the provider network and they cannot fix it within 30 days, they must offer exit without penalty. Find it in your order confirmation, contract summary or account, or ask the provider in writing. Expected result: judge tests against guarantee first, estimate second, advert last.",
+    "table": {
+     "caption": "Advertised, estimated and minimum guaranteed speed compared",
+     "headers": [
+      "Figure",
+      "What it means",
+      "What you can do with it"
+     ],
+     "rows": [
+      [
+       "Advertised speed",
+       "Average at least half of customers get at peak time",
+       "Compare packages, not prove a fault alone"
+      ],
+      [
+       "Estimated speed",
+       "Expected range for your line, including busy times",
+       "Judge whether service matches what was sold"
+      ],
+      [
+       "Minimum guaranteed speed",
+       "Personal floor for your line from code providers",
+       "Demand a fix, and exit rights if not fixed in 30 days"
+      ],
+      [
+       "Your wired test result",
+       "Speed measured at the router at a stated time",
+       "Evidence, when repeated and logged properly"
+      ]
+     ]
+    }
+   },
+   {
     "title": "Choose a trusted checker",
     "body": "Use Ofcom broadband performance checker, Speedtest by Ookla, or your provider checker. Run the same checker for comparison tests, then try a second checker if results look odd. Avoid sites that push downloads, VPN sales or scary warnings before showing numbers. Note date, time, device, wired or Wi-Fi, download, upload and ping. Expected result: a small log you can show your provider instead of a memory of one bad evening."
+   },
+   {
+    "title": "Prepare a fair test: remove the false causes first",
+    "body": "Pause cloud backups, game downloads, updates, streaming and large uploads. One saturated upload can make calls and tests look broken. Turn VPN off for the line test, then test with it on separately if that is your normal use. Check the test device: old laptop, full disk, busy browser, security scan or cheap USB Ethernet adapter can cap results. A result stuck at the same ceiling every time deserves a second computer or adapter. Keep checker, device, cable and server steady for comparisons. Test at the router for line speed, rooms separately for Wi-Fi. Expected result: a clean test a provider cannot dismiss."
    },
    {
     "title": "Read download, upload and ping",
     "body": "Download speed is data coming to you for streaming, web pages and downloads. Upload speed is data leaving you for video calls, cloud backup and sending files. Ping, or latency, is round trip delay in milliseconds. Lower ping feels snappier for calls and gaming. Speeds are in megabits per second, Mbps, not megabytes. Divide Mbps by eight for rough megabytes per second. Expected result: you can explain which number matches your problem."
    },
    {
+    "title": "Upload, ping and jitter: the numbers calls and games feel",
+    "body": "Upload carries your voice, video, cloud files and backups. A line can stream films and still freeze on calls if upload is weak or saturated. Ping is round-trip delay in milliseconds, lower is better, and distance matters, so a bigger package may not fix a faraway server. Jitter is variation in delay. It causes robotic voices and uneven games even when download looks fine. Classic cause: a backup fills upload and call packets queue behind it. Illustrative reading: download 210, upload 18, ping 12 milliseconds, then ping swinging to 180 when photo backup starts. That is an upload queue, not a slow line. Pause uploads for calls and wire the work computer where possible. Expected result: symptom matched to the right number."
+   },
+   {
     "title": "Repeat at quiet and peak times",
     "body": "Run tests morning, evening peak around 8pm to 10pm, and another day. Broadband can slow when many people are online, and Wi-Fi neighbours add interference. Take the range, not the best single score. If wired results stay below minimum guaranteed speed, that matters. If only Wi-Fi in one room is slow, router position or mesh coverage matters. Expected result: you separate line fault, peak congestion and home Wi-Fi weakness."
    },
    {
+    "title": "Worked example: is 69 megabits per second a fault?",
+    "body": "Illustrative contract only: advertised 150 megabits per second, estimated peak 120 to 145, minimum guaranteed 75. Wired at the router, VPN off, backups paused, three peak evenings give 68, 71 and 69. Mean 69.3, which is 5.7 below guarantee, about 7.6 percent under the floor. Quiet-time wired test gives 92. That repeated peak miss is worth reporting with dated log, guarantee and method. Ask for a fault reference and run the provider checker if asked. Contrast a bedroom phone test at 28 while wired gives 140. That is Wi-Fi coverage, not a line fault, and guarantee logic will not fix walls. Expected result: provider fault separated from home Wi-Fi, shortfall stated with arithmetic."
+   },
+   {
     "title": "Test Wi-Fi room by room after the line test",
     "body": "Once wired speed is known, test on your phone beside the router, then in the problem room with doors in normal positions. A big drop points to walls, distance, router placement or interference. Move router out of cupboards, away from thick walls and metal, and higher where possible. Do not judge a whole house by a test behind a closed door at the far end. Expected result: a map of where Wi-Fi fails, not just a complaint that internet is slow."
+   },
+   {
+    "title": "Mobile data, hotspots and tests outside the UK",
+    "body": "Do not judge a fixed guarantee with a mobile test. Phone 4G or 5G, hotspots and home routers are different networks. Mobile speed varies with signal, building materials, cell load and indoor position. If mobile is your home connection, test where the device will sit, at work times, over several days. Speed tests use data, so check capped or roaming allowance before repeat testing. Locality matters: Ofcom code, minimum guarantee and 30-day fix-or-exit logic are United Kingdom arrangements. Testing method travels, legal rights do not. Also separate provider network from in-home wiring and Wi-Fi. The guarantee covers speed to the router, not every room. Expected result: right network tested, allowance respected, UK rights not claimed abroad."
    },
    {
     "title": "Compare with your contract fairly",
@@ -399,20 +664,59 @@
    {
     "title": "Log template for provider evidence",
     "body": "Record date, time, wired or Wi-Fi, room, checker, download, upload, ping and what else was running. Three wired evening tests below minimum guarantee carry weight. One phone screenshot at midnight does not. Keep contract minimum speed beside log. Ask provider to note fault reference and test from their side. Expected result: clear evidence, faster fault handling and no repeated basic questions."
+   },
+   {
+    "title": "What to send your provider: the evidence pack",
+    "body": "Send one tidy pack, not a stream of screenshots. Include account reference, package, advertised and estimated speeds, minimum guaranteed speed, and dated log with time, wired or Wi-Fi, room, device, checker, download, upload and ping. State wired tests were at the router, VPN off, backups paused. Say whether it is all day or peak only, and which activities suffer. Ask in writing: do you follow the Ofcom code, what guarantee do you hold for my line, what is the fault reference and when does the 30-day period start? Keep copies. If wired speed is fine and only rooms fail, say so and ask about hub or mesh options. Never exaggerate or hide VPN use. Expected result: evidence that starts the clock and survives support handoffs.",
+    "table": {
+     "caption": "Provider evidence pack checklist",
+     "headers": [
+      "Include this",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Minimum guaranteed speed and package",
+       "Sets the figure results are judged against"
+      ],
+      [
+       "Three or more dated wired peak tests",
+       "Shows a pattern, not one bad moment"
+      ],
+      [
+       "Test method: wired, VPN off, backups paused",
+       "Removes the usual dismissal reasons"
+      ],
+      [
+       "Upload and ping beside download",
+       "Matches calls and gaming symptoms to numbers"
+      ],
+      [
+       "Fault reference and start date",
+       "Starts and proves the 30-day fix period"
+      ]
+     ]
+    }
    }
   ],
   "tips": [
    "Mbps divided by eight gives rough MB per second download rate.",
    "Pause cloud backup before testing. Upload saturation raises ping.",
    "Evening peak tests matter for UK broadband complaints.",
-   "Router in a cupboard is a Wi-Fi problem waiting to happen."
+   "Router in a cupboard is a Wi-Fi problem waiting to happen.",
+   "Judge results against minimum guaranteed speed first, estimate second, advert last.",
+   "Speed tests use data. Check capped mobile or roaming allowance before repeat testing.",
+   "Keep the checker, device, cable and server steady when comparing results over days."
   ],
   "troubleshooting": [
    "Wired fast, phone slow: home Wi-Fi coverage or interference, not line speed.",
    "All tests slow at 8pm only: peak congestion or local fault. Log several evenings.",
    "Ping high but speed fine: check uploads, VPN and server distance.",
    "One laptop slow everywhere: device, driver, storage or security software check.",
-   "Results vary by checker: use same checker for trend, second checker for sanity."
+   "Results vary by checker: use same checker for trend, second checker for sanity.",
+   "Ping swings wildly while download looks fine: check upload saturation from backups or camera uploads.",
+   "Wired result stuck at the same ceiling: try another laptop or Ethernet adapter before reporting a fault.",
+   "Provider checker disagrees with yours: log both, same time and method, and ask which figure they hold for your line."
   ],
   "faqs": [
    {
@@ -438,10 +742,23 @@
    {
     "q": "Does a VPN affect speed tests?",
     "a": "Yes. VPN routing can lower speed and raise ping. Test with VPN off for line speed, on for real use."
+   },
+   {
+    "q": "What is jitter in a speed test?",
+    "a": "Jitter is variation in ping delay. Steady delay feels like slight lag, while high jitter causes robotic voices, frozen video and uneven game movement even when download speed looks fine."
+   },
+   {
+    "q": "Does a speed test use my data allowance?",
+    "a": "Yes, tests transfer data to measure speed. On capped mobile plans or roaming, repeated tests can use allowance, so check your plan before running a long series."
+   },
+   {
+    "q": "Why does my provider ask me to use their own checker?",
+    "a": "Support teams often work from their own line test to the router. Run it as asked, but keep your independent dated log too, with method and times stated."
    }
   ],
   "published": "2027-01-02",
-  "thumbnail": "/thumbnails/how-to-check-internet-speed-properly.svg"
+  "thumbnail": "/thumbnails/how-to-check-internet-speed-properly.svg",
+  "updated": "2027-01-03"
  },
  {
   "slug": "how-to-connect-laptop-to-tv-hdmi",

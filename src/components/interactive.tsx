@@ -64,6 +64,19 @@ export function StepList({ article }: { article: Article }) {
               <div className="flex-1 min-w-0">
                 <h3 className="font-display font-bold text-xl">{s.title}</h3>
                 <p className="mt-2">{s.body}</p>
+                {s.table && (
+                  <div className="mt-4 overflow-x-auto card">
+                    <table className="w-full min-w-[480px] border-collapse text-left text-sm">
+                      <caption className="p-4 text-left font-display font-bold">{s.table.caption}</caption>
+                      <thead><tr style={{ borderBottom: "1px solid var(--border)" }}>{s.table.headers.map((h) => <th key={h} scope="col" className="p-4">{h}</th>)}</tr></thead>
+                      <tbody>{s.table.rows.map((row, ri) => (
+                        <tr key={ri} style={{ borderBottom: "1px solid var(--border)" }}>{row.map((cell, ci) => ci === 0
+                          ? <th key={ci} scope="row" className="p-4">{cell}</th>
+                          : <td key={ci} className="p-4">{cell}</td>)}</tr>
+                      ))}</tbody>
+                    </table>
+                  </div>
+                )}
                 {s.code && <CodeView code={s.code} />}
                 <button onClick={() => toggle(i)} aria-pressed={done.includes(i)}
                   className="chip mt-4 no-print" style={done.includes(i) ? { color: "var(--success)", borderColor: "var(--success)" } : undefined}>

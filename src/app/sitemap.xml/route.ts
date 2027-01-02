@@ -1,4 +1,4 @@
-import { articles, categories, hubs, howToSubs, tools, glossary, learningPaths, articlePath, publishedOf, HUB_OF_CATEGORY } from "@/lib/content";
+import { articles, categories, hubs, howToSubs, tools, glossary, learningPaths, articlePath, publishedOf, updatedOf, HUB_OF_CATEGORY } from "@/lib/content";
 import { abs } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -8,7 +8,7 @@ export function GET() {
   for (const h of hubs) urls.add(`/${h.slug}/`);
   for (const s of howToSubs) urls.add(`/how-to/${s.slug}/`);
   const lastmod = new Map<string, string>();
-  for (const a of articles) { urls.add(articlePath(a)); lastmod.set(articlePath(a), publishedOf(a)); }
+  for (const a of articles) { urls.add(articlePath(a)); lastmod.set(articlePath(a), updatedOf(a)); }
   for (const c of categories) {
     const hub = HUB_OF_CATEGORY[c.slug];
     urls.add(`/${hub}/${c.slug}/`);
